@@ -1,0 +1,1501 @@
+booking_id,guest_name,check_in,check_out,room_type,num_guests,price_per_night,total_price,booking_source,hotel_id,hotel_name,is_cancelled,nights,revenue_per_guest
+BK-0001,Nancy Franklin,2025-04-20,2025-04-23,Master,2,200.9,602.7,Direct,HT-01,Miami,Yes,3,301.35
+BK-0002,Helen Johnson,2025-10-04,2025-10-10,Standard,4,129.5,777.0,Travel Agency,HT-01,Miami,Yes,6,194.25
+BK-0003,David Wagner,2025-08-17,2025-08-19,Junior,4,173.6,347.2,Direct,HT-04,Los Angeles,Yes,2,86.8
+BK-0004,Robin Ford,2025-09-01,2025-09-03,Master,2,200.9,401.8,Travel Agency,HT-02,Cancun,No,2,200.9
+BK-0005,Robert Barnes,2025-10-26,2025-11-01,Junior,4,173.6,1041.6,Direct,HT-03,Dubai,Yes,6,260.4
+BK-0006,Felicia Garcia DDS,2025-11-12,2025-11-25,Standard,3,129.5,1683.5,Phone,HT-04,Los Angeles,Yes,13,561.17
+BK-0007,Timothy Little,2026-01-17,2026-01-26,Master,1,200.9,1808.1,Phone,HT-01,Miami,Yes,9,1808.1
+BK-0008,David Gutierrez,2025-06-25,2025-06-26,Standard,1,129.5,129.5,Phone,HT-03,Dubai,No,1,129.5
+BK-0009,Matthew Bell,2026-01-29,2026-02-11,Master,2,200.9,2611.7000000000003,Web,HT-05,Punta Cana,No,13,1305.85
+BK-0010,Carl Young,2026-02-17,2026-03-02,Master,4,200.9,2611.7000000000003,Travel Agency,HT-04,Los Angeles,Yes,13,652.93
+BK-0011,Andrew Vazquez,2025-06-27,2025-07-06,Master,3,200.9,1808.1,Phone,HT-04,Los Angeles,No,9,602.7
+BK-0012,Cassandra Long,2025-08-12,2025-08-22,Junior,2,173.6,1736.0,Travel Agency,HT-01,Miami,No,10,868.0
+BK-0013,Mark Little,2026-02-15,2026-02-23,Standard,3,129.5,1036.0,Direct,HT-03,Dubai,No,8,345.33
+BK-0014,Mary Bowen,2025-07-27,2025-08-02,Junior,1,173.6,1041.6,Direct,HT-03,Dubai,Yes,6,1041.6
+BK-0015,Jeremy Ortiz,2025-10-17,2025-10-31,Junior,4,173.6,2430.4,Direct,HT-01,Miami,Yes,14,607.6
+BK-0016,Sandra Smith,2025-05-17,2025-05-21,Junior,4,173.6,694.4,Travel Agency,HT-03,Dubai,No,4,173.6
+BK-0017,Bryce Williams,2026-02-25,2026-03-10,Standard,2,129.5,1683.5,Web,HT-01,Miami,No,13,841.75
+BK-0018,Angela Mcmillan,2025-07-03,2025-07-17,Standard,2,129.5,1813.0,Web,HT-02,Cancun,No,14,906.5
+BK-0019,Jason Luna,2025-10-08,2025-10-13,Master,1,200.9,1004.5,Web,HT-04,Los Angeles,Yes,5,1004.5
+BK-0020,Tiffany Hubbard,2025-07-28,2025-08-09,Standard,3,129.5,1554.0,Travel Agency,HT-04,Los Angeles,Yes,12,518.0
+BK-0021,Selena Blevins,2025-08-03,2025-08-17,Junior,3,173.6,2430.4,Direct,HT-03,Dubai,No,14,810.13
+BK-0022,Patricia Ewing,2025-04-21,2025-04-25,Standard,2,129.5,518.0,Web,HT-04,Los Angeles,Yes,4,259.0
+BK-0023,Alan Harmon,2025-11-17,2025-11-18,Junior,1,173.6,173.6,Direct,HT-03,Dubai,Yes,1,173.6
+BK-0024,Anthony Hardy,2025-10-31,2025-11-09,Standard,3,129.5,1165.5,Travel Agency,HT-01,Miami,No,9,388.5
+BK-0025,Dorothy Cruz,2025-05-22,2025-06-02,Master,4,200.9,2209.9,Direct,HT-05,Punta Cana,No,11,552.48
+BK-0026,Lauren Archer DDS,2026-01-13,2026-01-14,Master,4,200.9,200.9,Web,HT-05,Punta Cana,Yes,1,50.22
+BK-0027,Joseph Carter,2026-01-29,2026-02-06,Standard,4,129.5,1036.0,Direct,HT-05,Punta Cana,Yes,8,259.0
+BK-0028,Heather Ward,2025-10-22,2025-10-31,Standard,4,129.5,1165.5,Direct,HT-05,Punta Cana,Yes,9,291.38
+BK-0029,Christian Lane,2025-11-08,2025-11-15,Junior,2,173.6,1215.2,Phone,HT-02,Cancun,No,7,607.6
+BK-0030,Rebecca Ward,2025-12-08,2025-12-17,Master,2,200.9,1808.1,Web,HT-05,Punta Cana,Yes,9,904.05
+BK-0031,Kenneth Mathis,2025-11-30,2025-12-06,Standard,3,129.5,777.0,Direct,HT-02,Cancun,No,6,259.0
+BK-0032,Emily Stevens,2025-08-25,2025-09-02,Master,4,200.9,1607.2,Direct,HT-04,Los Angeles,No,8,401.8
+BK-0033,Daniel Payne,2025-05-30,2025-06-02,Standard,2,129.5,388.5,Direct,HT-05,Punta Cana,Yes,3,194.25
+BK-0034,Pamela Carrillo,2026-02-23,2026-03-07,Master,1,200.9,2410.8,Phone,HT-05,Punta Cana,Yes,12,2410.8
+BK-0035,Ryan Ferguson,2025-08-19,2025-08-23,Standard,2,129.5,518.0,Web,HT-05,Punta Cana,No,4,259.0
+BK-0036,Darlene Johnson,2025-08-19,2025-08-29,Standard,1,129.5,1295.0,Web,HT-04,Los Angeles,No,10,1295.0
+BK-0037,Bradley Harmon,2025-09-16,2025-09-18,Master,4,200.9,401.8,Phone,HT-03,Dubai,Yes,2,100.45
+BK-0038,John Patterson,2026-02-25,2026-03-05,Junior,4,173.6,1388.8,Web,HT-04,Los Angeles,No,8,347.2
+BK-0039,Matthew Harvey,2025-04-29,2025-05-09,Master,1,200.9,2009.0,Web,HT-03,Dubai,No,10,2009.0
+BK-0040,Sara Ray,2026-03-17,2026-03-27,Junior,1,173.6,1736.0,Phone,HT-02,Cancun,No,10,1736.0
+BK-0041,Emily Hensley,2025-12-12,2025-12-19,Junior,3,173.6,1215.2,Web,HT-04,Los Angeles,Yes,7,405.07
+BK-0042,Jessica Thomas,2026-01-21,2026-01-23,Junior,4,173.6,347.2,Web,HT-04,Los Angeles,Yes,2,86.8
+BK-0043,Julie Savage,2025-05-15,2025-05-22,Junior,4,173.6,1215.2,Web,HT-02,Cancun,Yes,7,303.8
+BK-0044,Samantha Jones,2025-03-24,2025-03-27,Master,4,200.9,602.7,Phone,HT-04,Los Angeles,No,3,150.68
+BK-0045,Troy Taylor,2025-08-18,2025-08-30,Master,1,200.9,2410.8,Direct,HT-04,Los Angeles,Yes,12,2410.8
+BK-0046,Bryce Cooley,2025-09-07,2025-09-08,Standard,2,129.5,129.5,Direct,HT-05,Punta Cana,Yes,1,64.75
+BK-0047,Eileen Ramirez,2025-07-21,2025-07-27,Junior,4,173.6,1041.6,Travel Agency,HT-02,Cancun,No,6,260.4
+BK-0048,Jason Kennedy,2026-02-08,2026-02-20,Junior,1,173.6,2083.2,Travel Agency,HT-03,Dubai,No,12,2083.2
+BK-0049,Theresa Carroll,2025-12-22,2025-12-24,Junior,1,173.6,347.2,Web,HT-01,Miami,Yes,2,347.2
+BK-0050,Rhonda Rose,2026-03-08,2026-03-14,Master,4,200.9,1205.4,Direct,HT-01,Miami,No,6,301.35
+BK-0051,Gary Lucero,2025-11-04,2025-11-08,Master,1,200.9,803.6,Phone,HT-05,Punta Cana,No,4,803.6
+BK-0052,Donald Clark,2025-07-01,2025-07-07,Standard,2,129.5,777.0,Direct,HT-01,Miami,No,6,388.5
+BK-0053,Christopher Woods,2025-07-15,2025-07-26,Standard,2,129.5,1424.5,Web,HT-02,Cancun,Yes,11,712.25
+BK-0054,Savannah Wagner,2025-11-09,2025-11-19,Standard,1,129.5,1295.0,Phone,HT-03,Dubai,Yes,10,1295.0
+BK-0055,Jamie Thompson,2026-03-04,2026-03-14,Junior,2,173.6,1736.0,Phone,HT-01,Miami,Yes,10,868.0
+BK-0056,John Dawson,2025-10-04,2025-10-08,Master,1,200.9,803.6,Travel Agency,HT-05,Punta Cana,Yes,4,803.6
+BK-0057,Ian Wilson,2025-10-03,2025-10-16,Junior,2,173.6,2256.8,Travel Agency,HT-01,Miami,Yes,13,1128.4
+BK-0058,Robert Decker,2025-05-10,2025-05-11,Master,3,200.9,200.9,Direct,HT-03,Dubai,Yes,1,66.97
+BK-0059,Jacob Newton,2025-06-30,2025-07-09,Master,3,200.9,1808.1,Travel Agency,HT-03,Dubai,Yes,9,602.7
+BK-0060,Julie Edwards DVM,2025-12-28,2026-01-10,Standard,2,129.5,1683.5,Web,HT-05,Punta Cana,Yes,13,841.75
+BK-0061,Colleen Garcia,2025-09-29,2025-10-07,Master,3,200.9,1607.2,Phone,HT-03,Dubai,Yes,8,535.73
+BK-0062,Brianna Johnson,2025-04-27,2025-04-28,Master,1,200.9,200.9,Direct,HT-05,Punta Cana,Yes,1,200.9
+BK-0063,Edward Randall,2026-02-19,2026-03-05,Standard,1,129.5,1813.0,Direct,HT-01,Miami,No,14,1813.0
+BK-0064,Grace Ramsey,2025-12-27,2025-12-29,Junior,2,173.6,347.2,Travel Agency,HT-04,Los Angeles,No,2,173.6
+BK-0065,Cody Tran,2025-11-10,2025-11-20,Master,1,200.9,2009.0,Direct,HT-03,Dubai,Yes,10,2009.0
+BK-0066,Charles Jimenez,2026-02-13,2026-02-17,Junior,3,173.6,694.4,Web,HT-02,Cancun,No,4,231.47
+BK-0067,Bailey Norton,2026-02-08,2026-02-13,Master,3,200.9,1004.5,Web,HT-04,Los Angeles,Yes,5,334.83
+BK-0068,Jeremy Alvarez,2025-11-01,2025-11-13,Junior,4,173.6,2083.2,Travel Agency,HT-01,Miami,No,12,520.8
+BK-0069,Michelle Middleton,2025-09-13,2025-09-17,Standard,3,129.5,518.0,Direct,HT-01,Miami,Yes,4,172.67
+BK-0070,Jason White,2025-06-21,2025-06-23,Master,2,200.9,401.8,Web,HT-02,Cancun,No,2,200.9
+BK-0071,Jesus Maxwell,2026-02-01,2026-02-07,Junior,1,173.6,1041.6,Travel Agency,HT-02,Cancun,No,6,1041.6
+BK-0072,Nicole Sampson,2025-09-23,2025-09-26,Standard,2,129.5,388.5,Phone,HT-05,Punta Cana,No,3,194.25
+BK-0073,Heather Baker,2025-10-10,2025-10-22,Master,2,200.9,2410.8,Phone,HT-02,Cancun,No,12,1205.4
+BK-0074,Kayla Kelly,2025-09-25,2025-09-26,Master,3,200.9,200.9,Direct,HT-04,Los Angeles,No,1,66.97
+BK-0075,Suzanne Schultz,2026-03-15,2026-03-22,Standard,1,129.5,906.5,Direct,HT-05,Punta Cana,No,7,906.5
+BK-0076,Carrie Cochran,2025-03-30,2025-03-31,Master,2,200.9,200.9,Phone,HT-04,Los Angeles,No,1,100.45
+BK-0077,Kelsey Williams,2025-09-12,2025-09-24,Master,3,200.9,2410.8,Web,HT-03,Dubai,No,12,803.6
+BK-0078,Dominique Lyons,2025-10-29,2025-11-12,Junior,2,173.6,2430.4,Phone,HT-03,Dubai,Yes,14,1215.2
+BK-0079,Jennifer Salazar,2026-03-12,2026-03-17,Master,2,200.9,1004.5,Phone,HT-01,Miami,No,5,502.25
+BK-0080,Grace Allen,2026-01-09,2026-01-16,Junior,1,173.6,1215.2,Direct,HT-04,Los Angeles,No,7,1215.2
+BK-0081,Steven Jackson,2025-07-20,2025-07-21,Master,3,200.9,200.9,Phone,HT-03,Dubai,No,1,66.97
+BK-0082,Amanda Edwards,2025-06-14,2025-06-17,Standard,2,129.5,388.5,Phone,HT-03,Dubai,Yes,3,194.25
+BK-0083,Breanna Flores,2026-02-11,2026-02-12,Standard,1,129.5,129.5,Direct,HT-01,Miami,No,1,129.5
+BK-0084,Sandra Lewis,2025-11-29,2025-12-08,Junior,4,173.6,1562.4,Phone,HT-02,Cancun,No,9,390.6
+BK-0085,Daniel Fischer,2025-06-13,2025-06-22,Master,4,200.9,1808.1,Travel Agency,HT-01,Miami,No,9,452.02
+BK-0086,Mathew Jackson,2025-07-12,2025-07-23,Junior,1,173.6,1909.6,Direct,HT-05,Punta Cana,No,11,1909.6
+BK-0087,Lynn Johnson,2025-05-25,2025-05-27,Master,2,200.9,401.8,Phone,HT-03,Dubai,Yes,2,200.9
+BK-0088,Taylor Hughes,2025-07-27,2025-08-02,Junior,1,173.6,1041.6,Travel Agency,HT-01,Miami,Yes,6,1041.6
+BK-0089,Crystal Oneal,2025-09-09,2025-09-12,Master,3,200.9,602.7,Phone,HT-04,Los Angeles,No,3,200.9
+BK-0090,Daniel Rogers,2025-03-23,2025-04-05,Standard,4,129.5,1683.5,Direct,HT-05,Punta Cana,Yes,13,420.88
+BK-0091,Paula Dixon,2025-09-09,2025-09-11,Master,1,200.9,401.8,Web,HT-01,Miami,Yes,2,401.8
+BK-0092,Craig Mercado,2026-01-20,2026-01-28,Master,3,200.9,1607.2,Direct,HT-05,Punta Cana,No,8,535.73
+BK-0093,Evan Harper,2025-04-07,2025-04-14,Junior,3,173.6,1215.2,Phone,HT-03,Dubai,No,7,405.07
+BK-0094,Jacob Reyes,2025-04-05,2025-04-07,Standard,1,129.5,259.0,Direct,HT-05,Punta Cana,No,2,259.0
+BK-0095,Jake Clark,2025-04-10,2025-04-16,Junior,3,173.6,1041.6,Travel Agency,HT-01,Miami,No,6,347.2
+BK-0096,Margaret Johnson,2025-10-15,2025-10-27,Standard,1,129.5,1554.0,Travel Agency,HT-01,Miami,Yes,12,1554.0
+BK-0097,Calvin Mcclain,2026-02-22,2026-03-01,Standard,2,129.5,906.5,Direct,HT-01,Miami,Yes,7,453.25
+BK-0098,Ricardo Guerrero,2025-06-28,2025-07-07,Master,1,200.9,1808.1,Web,HT-03,Dubai,No,9,1808.1
+BK-0099,Stephanie George,2025-07-10,2025-07-15,Master,1,200.9,1004.5,Direct,HT-03,Dubai,Yes,5,1004.5
+BK-0100,Jesse Daniels,2025-07-24,2025-07-30,Master,2,200.9,1205.4,Travel Agency,HT-04,Los Angeles,No,6,602.7
+BK-0101,Edward Ramirez,2025-05-24,2025-05-25,Standard,3,129.5,129.5,Phone,HT-03,Dubai,Yes,1,43.17
+BK-0102,Michael Zhang,2025-11-04,2025-11-12,Standard,4,129.5,1036.0,Direct,HT-03,Dubai,Yes,8,259.0
+BK-0103,Cynthia Martin,2025-07-07,2025-07-14,Master,2,200.9,1406.3,Direct,HT-02,Cancun,Yes,7,703.15
+BK-0104,Angela Anderson,2025-07-29,2025-08-05,Master,1,200.9,1406.3,Web,HT-02,Cancun,Yes,7,1406.3
+BK-0105,Brandon Williams,2026-02-14,2026-02-16,Master,1,200.9,401.8,Web,HT-03,Dubai,Yes,2,401.8
+BK-0106,Adam Valencia,2025-05-12,2025-05-15,Master,2,200.9,602.7,Travel Agency,HT-05,Punta Cana,Yes,3,301.35
+BK-0107,William Gonzalez,2026-01-14,2026-01-20,Standard,1,129.5,777.0,Web,HT-05,Punta Cana,Yes,6,777.0
+BK-0108,Melissa Gilbert,2025-11-28,2025-12-07,Master,3,200.9,1808.1,Phone,HT-04,Los Angeles,No,9,602.7
+BK-0109,Ivan Burke,2026-02-08,2026-02-18,Master,3,200.9,2009.0,Direct,HT-04,Los Angeles,No,10,669.67
+BK-0110,Pedro Osborne,2025-11-02,2025-11-07,Junior,1,173.6,868.0,Web,HT-04,Los Angeles,Yes,5,868.0
+BK-0111,James Gonzalez,2026-02-27,2026-02-28,Master,1,200.9,200.9,Direct,HT-01,Miami,No,1,200.9
+BK-0112,Patrick Burton,2026-01-01,2026-01-03,Junior,4,173.6,347.2,Phone,HT-05,Punta Cana,No,2,86.8
+BK-0113,Cathy Fleming,2025-12-03,2025-12-14,Master,4,200.9,2209.9,Travel Agency,HT-02,Cancun,Yes,11,552.48
+BK-0114,Jorge Floyd,2025-05-30,2025-06-06,Junior,4,173.6,1215.2,Direct,HT-02,Cancun,Yes,7,303.8
+BK-0115,Robin Keller PhD,2025-10-22,2025-10-27,Standard,4,129.5,647.5,Web,HT-03,Dubai,Yes,5,161.88
+BK-0116,Edward Williams,2025-11-06,2025-11-12,Master,4,200.9,1205.4,Web,HT-04,Los Angeles,No,6,301.35
+BK-0117,Denise Chandler,2025-06-18,2025-06-20,Standard,1,129.5,259.0,Web,HT-03,Dubai,No,2,259.0
+BK-0118,Joseph Pittman,2025-10-27,2025-11-02,Master,1,200.9,1205.4,Travel Agency,HT-01,Miami,Yes,6,1205.4
+BK-0119,Veronica Cobb,2025-07-31,2025-08-14,Master,2,200.9,2812.6,Direct,HT-03,Dubai,No,14,1406.3
+BK-0120,Ashley Alexander,2025-10-13,2025-10-16,Junior,1,173.6,520.8,Travel Agency,HT-03,Dubai,No,3,520.8
+BK-0121,Oscar Owens,2025-12-29,2026-01-02,Standard,3,129.5,518.0,Direct,HT-03,Dubai,Yes,4,172.67
+BK-0122,Geoffrey Kane,2025-12-20,2025-12-21,Master,4,200.9,200.9,Travel Agency,HT-04,Los Angeles,Yes,1,50.22
+BK-0123,Amanda Brooks,2025-07-18,2025-08-01,Master,1,200.9,2812.6,Web,HT-04,Los Angeles,No,14,2812.6
+BK-0124,Alexandra Thompson,2025-11-12,2025-11-24,Master,4,200.9,2410.8,Travel Agency,HT-02,Cancun,Yes,12,602.7
+BK-0125,Margaret Rhodes,2025-05-30,2025-06-04,Standard,1,129.5,647.5,Direct,HT-01,Miami,Yes,5,647.5
+BK-0126,Joel Le,2025-09-25,2025-10-06,Junior,4,173.6,1909.6,Web,HT-04,Los Angeles,Yes,11,477.4
+BK-0127,Denise Burns,2025-11-06,2025-11-19,Junior,2,173.6,2256.8,Travel Agency,HT-01,Miami,No,13,1128.4
+BK-0128,Ruth Wilson,2025-03-25,2025-04-01,Master,3,200.9,1406.3,Direct,HT-03,Dubai,Yes,7,468.77
+BK-0129,Jose Bradley,2025-08-07,2025-08-17,Master,4,200.9,2009.0,Direct,HT-05,Punta Cana,Yes,10,502.25
+BK-0130,Christopher Small,2025-11-18,2025-11-24,Master,4,200.9,1205.4,Travel Agency,HT-04,Los Angeles,Yes,6,301.35
+BK-0131,Francis Lane,2025-04-20,2025-04-24,Standard,1,129.5,518.0,Travel Agency,HT-03,Dubai,No,4,518.0
+BK-0132,Teresa Williams,2025-09-08,2025-09-17,Standard,2,129.5,1165.5,Web,HT-03,Dubai,Yes,9,582.75
+BK-0133,Michael Taylor,2025-11-22,2025-12-06,Standard,2,129.5,1813.0,Web,HT-04,Los Angeles,No,14,906.5
+BK-0134,Casey King,2025-08-30,2025-08-31,Junior,3,173.6,173.6,Direct,HT-04,Los Angeles,Yes,1,57.87
+BK-0135,Michael Parks,2025-04-08,2025-04-16,Master,1,200.9,1607.2,Web,HT-02,Cancun,No,8,1607.2
+BK-0136,Renee Mcconnell,2025-06-16,2025-06-30,Master,1,200.9,2812.6,Direct,HT-02,Cancun,Yes,14,2812.6
+BK-0137,Christopher Quinn,2025-11-21,2025-11-22,Master,4,200.9,200.9,Web,HT-02,Cancun,Yes,1,50.22
+BK-0138,Aaron Vazquez,2025-11-15,2025-11-28,Standard,1,129.5,1683.5,Direct,HT-01,Miami,No,13,1683.5
+BK-0139,Michael Carpenter,2025-11-01,2025-11-14,Junior,2,173.6,2256.8,Direct,HT-04,Los Angeles,Yes,13,1128.4
+BK-0140,Melissa Ingram MD,2026-01-29,2026-02-05,Junior,3,173.6,1215.2,Travel Agency,HT-04,Los Angeles,No,7,405.07
+BK-0141,John Avila,2025-12-17,2025-12-19,Standard,1,129.5,259.0,Travel Agency,HT-01,Miami,Yes,2,259.0
+BK-0142,Ashley Golden,2025-06-13,2025-06-26,Junior,4,173.6,2256.8,Direct,HT-01,Miami,Yes,13,564.2
+BK-0143,Amy Romero,2025-07-04,2025-07-06,Standard,2,129.5,259.0,Web,HT-05,Punta Cana,Yes,2,129.5
+BK-0144,Marissa Ellis,2025-07-18,2025-07-24,Junior,1,173.6,1041.6,Direct,HT-02,Cancun,Yes,6,1041.6
+BK-0145,Lori Jordan,2025-10-24,2025-11-07,Junior,1,173.6,2430.4,Web,HT-02,Cancun,Yes,14,2430.4
+BK-0146,Kimberly Smith,2026-01-31,2026-02-12,Junior,1,173.6,2083.2,Phone,HT-04,Los Angeles,Yes,12,2083.2
+BK-0147,Elizabeth Moore,2025-08-20,2025-09-03,Junior,4,173.6,2430.4,Travel Agency,HT-03,Dubai,No,14,607.6
+BK-0148,Angela Price,2025-04-27,2025-05-10,Junior,1,173.6,2256.8,Direct,HT-04,Los Angeles,No,13,2256.8
+BK-0149,Brian Murphy,2025-12-25,2026-01-04,Standard,4,129.5,1295.0,Web,HT-03,Dubai,No,10,323.75
+BK-0150,Jennifer Schaefer,2025-10-25,2025-10-31,Master,1,200.9,1205.4,Web,HT-02,Cancun,Yes,6,1205.4
+BK-0151,Lynn Hall,2025-11-06,2025-11-15,Standard,4,129.5,1165.5,Web,HT-03,Dubai,Yes,9,291.38
+BK-0152,Eric Mcmillan,2025-04-03,2025-04-04,Master,4,200.9,200.9,Web,HT-04,Los Angeles,No,1,50.22
+BK-0153,Morgan Wilson,2025-05-05,2025-05-07,Standard,2,129.5,259.0,Web,HT-03,Dubai,No,2,129.5
+BK-0154,Emily Quinn,2025-12-07,2025-12-21,Master,3,200.9,2812.6,Direct,HT-05,Punta Cana,No,14,937.53
+BK-0155,Robert Johnson,2025-04-14,2025-04-21,Standard,4,129.5,906.5,Web,HT-03,Dubai,Yes,7,226.62
+BK-0156,Kurt Schroeder,2026-02-01,2026-02-03,Junior,3,173.6,347.2,Direct,HT-04,Los Angeles,No,2,115.73
+BK-0157,Jay Warren,2025-07-23,2025-08-01,Junior,1,173.6,1562.4,Direct,HT-03,Dubai,Yes,9,1562.4
+BK-0158,Paul Morris,2025-11-27,2025-12-09,Junior,1,173.6,2083.2,Web,HT-05,Punta Cana,No,12,2083.2
+BK-0159,Steven Meadows,2025-04-22,2025-05-01,Junior,4,173.6,1562.4,Web,HT-04,Los Angeles,No,9,390.6
+BK-0160,Erik Smith,2025-04-28,2025-04-29,Junior,1,173.6,173.6,Travel Agency,HT-03,Dubai,No,1,173.6
+BK-0161,Miranda Hancock,2025-06-06,2025-06-07,Master,3,200.9,200.9,Phone,HT-01,Miami,No,1,66.97
+BK-0162,Megan Jackson,2025-07-04,2025-07-14,Master,2,200.9,2009.0,Phone,HT-04,Los Angeles,Yes,10,1004.5
+BK-0163,Mr. Aaron Hernandez PhD,2025-05-10,2025-05-19,Standard,1,129.5,1165.5,Phone,HT-04,Los Angeles,No,9,1165.5
+BK-0164,James Mcclain,2025-06-19,2025-06-29,Standard,1,129.5,1295.0,Phone,HT-02,Cancun,No,10,1295.0
+BK-0165,Natalie Johnson MD,2025-05-27,2025-06-04,Standard,1,129.5,1036.0,Web,HT-03,Dubai,No,8,1036.0
+BK-0166,Willie Reed,2025-11-14,2025-11-17,Junior,3,173.6,520.8,Direct,HT-04,Los Angeles,Yes,3,173.6
+BK-0167,Rodney Jimenez,2026-01-30,2026-02-05,Junior,3,173.6,1041.6,Web,HT-03,Dubai,No,6,347.2
+BK-0168,Hannah Brown,2026-03-14,2026-03-16,Junior,2,173.6,347.2,Direct,HT-02,Cancun,No,2,173.6
+BK-0169,Brittany Green,2025-04-17,2025-04-26,Junior,3,173.6,1562.4,Direct,HT-04,Los Angeles,No,9,520.8
+BK-0170,Jessica Flores,2025-05-07,2025-05-19,Junior,1,173.6,2083.2,Web,HT-01,Miami,No,12,2083.2
+BK-0171,Rhonda Ortiz,2025-07-05,2025-07-10,Master,4,200.9,1004.5,Travel Agency,HT-04,Los Angeles,No,5,251.12
+BK-0172,Amy Smith,2026-02-09,2026-02-20,Master,1,200.9,2209.9,Phone,HT-03,Dubai,Yes,11,2209.9
+BK-0173,Bob Nelson,2026-02-06,2026-02-13,Junior,1,173.6,1215.2,Web,HT-04,Los Angeles,Yes,7,1215.2
+BK-0174,Krystal Booth,2025-12-16,2025-12-28,Standard,4,129.5,1554.0,Travel Agency,HT-03,Dubai,No,12,388.5
+BK-0175,Dwayne Martin,2025-11-25,2025-12-05,Master,1,200.9,2009.0,Travel Agency,HT-04,Los Angeles,Yes,10,2009.0
+BK-0176,Raymond Padilla,2025-08-21,2025-08-28,Standard,4,129.5,906.5,Phone,HT-01,Miami,No,7,226.62
+BK-0177,Ronald Barnes,2025-10-04,2025-10-11,Junior,2,173.6,1215.2,Phone,HT-02,Cancun,Yes,7,607.6
+BK-0178,John Shepherd,2025-12-07,2025-12-20,Master,2,200.9,2611.7000000000003,Phone,HT-01,Miami,Yes,13,1305.85
+BK-0179,Ashley Wheeler,2025-07-02,2025-07-15,Junior,4,173.6,2256.8,Travel Agency,HT-01,Miami,No,13,564.2
+BK-0180,Christian Myers,2025-09-08,2025-09-13,Master,4,200.9,1004.5,Direct,HT-03,Dubai,No,5,251.12
+BK-0181,Tiffany Wright,2025-11-06,2025-11-13,Standard,1,129.5,906.5,Direct,HT-03,Dubai,Yes,7,906.5
+BK-0182,Jessica Smith,2025-03-30,2025-04-03,Standard,3,129.5,518.0,Travel Agency,HT-01,Miami,Yes,4,172.67
+BK-0183,Michelle Gordon,2025-09-11,2025-09-14,Junior,2,173.6,520.8,Web,HT-03,Dubai,No,3,260.4
+BK-0184,Monica Castaneda,2025-03-20,2025-03-27,Master,1,200.9,1406.3,Web,HT-02,Cancun,No,7,1406.3
+BK-0185,Nicole Becker,2025-05-18,2025-05-22,Master,1,200.9,803.6,Direct,HT-03,Dubai,No,4,803.6
+BK-0186,John Jones,2025-05-24,2025-05-25,Master,3,200.9,200.9,Phone,HT-05,Punta Cana,Yes,1,66.97
+BK-0187,Angela Hayes,2025-05-15,2025-05-21,Master,4,200.9,1205.4,Direct,HT-03,Dubai,Yes,6,301.35
+BK-0188,Rachel Esparza,2026-03-07,2026-03-19,Standard,2,129.5,1554.0,Phone,HT-02,Cancun,Yes,12,777.0
+BK-0189,Nicholas Baker,2025-03-28,2025-03-30,Master,2,200.9,401.8,Phone,HT-01,Miami,Yes,2,200.9
+BK-0190,Rodney Solis,2025-12-04,2025-12-14,Master,1,200.9,2009.0,Web,HT-01,Miami,Yes,10,2009.0
+BK-0191,Edward Huffman,2025-10-08,2025-10-21,Junior,1,173.6,2256.8,Web,HT-02,Cancun,No,13,2256.8
+BK-0192,Brooke Rodriguez,2025-06-19,2025-06-27,Standard,2,129.5,1036.0,Travel Agency,HT-05,Punta Cana,Yes,8,518.0
+BK-0193,Mary Foster,2025-05-20,2025-06-03,Junior,3,173.6,2430.4,Direct,HT-02,Cancun,No,14,810.13
+BK-0194,Dylan Sawyer,2025-08-09,2025-08-23,Master,2,200.9,2812.6,Phone,HT-01,Miami,No,14,1406.3
+BK-0195,Mrs. Sarah Jones,2025-11-05,2025-11-07,Junior,2,173.6,347.2,Web,HT-05,Punta Cana,No,2,173.6
+BK-0196,Peter Moore,2025-06-07,2025-06-13,Master,3,200.9,1205.4,Phone,HT-02,Cancun,No,6,401.8
+BK-0197,Melinda Thomas,2025-05-15,2025-05-29,Master,2,200.9,2812.6,Travel Agency,HT-03,Dubai,No,14,1406.3
+BK-0198,Derek Cain,2025-05-31,2025-06-01,Standard,4,129.5,129.5,Direct,HT-03,Dubai,No,1,32.38
+BK-0199,Bryan Baldwin,2025-08-07,2025-08-16,Standard,4,129.5,1165.5,Phone,HT-05,Punta Cana,Yes,9,291.38
+BK-0200,Timothy Meyer,2026-02-11,2026-02-24,Master,2,200.9,2611.7000000000003,Web,HT-04,Los Angeles,Yes,13,1305.85
+BK-0201,Kenneth Pearson,2025-07-09,2025-07-14,Junior,1,173.6,868.0,Travel Agency,HT-02,Cancun,No,5,868.0
+BK-0202,Tina Huber,2025-05-31,2025-06-01,Master,3,200.9,200.9,Travel Agency,HT-04,Los Angeles,No,1,66.97
+BK-0203,Nathaniel Wells,2026-02-18,2026-03-02,Standard,4,129.5,1554.0,Direct,HT-03,Dubai,No,12,388.5
+BK-0204,Sarah Carter,2025-06-13,2025-06-15,Standard,4,129.5,259.0,Direct,HT-02,Cancun,Yes,2,64.75
+BK-0205,Jessica Scott,2025-05-27,2025-05-29,Junior,3,173.6,347.2,Web,HT-04,Los Angeles,No,2,115.73
+BK-0206,Darrell Chen,2025-10-25,2025-11-07,Master,2,200.9,2611.7000000000003,Travel Agency,HT-02,Cancun,Yes,13,1305.85
+BK-0207,Troy Martin,2026-01-18,2026-01-27,Master,4,200.9,1808.1,Travel Agency,HT-05,Punta Cana,Yes,9,452.02
+BK-0208,Michelle Nguyen MD,2025-06-25,2025-07-03,Master,1,200.9,1607.2,Web,HT-01,Miami,Yes,8,1607.2
+BK-0209,Bryan Montgomery,2026-02-07,2026-02-15,Junior,3,173.6,1388.8,Phone,HT-02,Cancun,Yes,8,462.93
+BK-0210,Joseph Vega,2026-02-10,2026-02-24,Standard,1,129.5,1813.0,Web,HT-02,Cancun,No,14,1813.0
+BK-0211,Christopher Mcdaniel,2025-11-08,2025-11-20,Junior,3,173.6,2083.2,Travel Agency,HT-03,Dubai,No,12,694.4
+BK-0212,Ana Cox,2026-03-18,2026-04-01,Junior,4,173.6,2430.4,Direct,HT-02,Cancun,Yes,14,607.6
+BK-0213,Whitney Quinn,2025-11-19,2025-11-21,Master,4,200.9,401.8,Travel Agency,HT-03,Dubai,Yes,2,100.45
+BK-0214,Jacqueline Lindsey,2025-09-14,2025-09-27,Junior,3,173.6,2256.8,Web,HT-03,Dubai,No,13,752.27
+BK-0215,Shelly Cruz,2025-05-11,2025-05-18,Standard,1,129.5,906.5,Phone,HT-05,Punta Cana,No,7,906.5
+BK-0216,Bobby Duncan,2025-06-14,2025-06-18,Junior,3,173.6,694.4,Direct,HT-04,Los Angeles,No,4,231.47
+BK-0217,Benjamin Berger,2025-11-19,2025-11-25,Master,3,200.9,1205.4,Web,HT-03,Dubai,Yes,6,401.8
+BK-0218,Cathy Norton DDS,2026-03-15,2026-03-20,Standard,4,129.5,647.5,Phone,HT-04,Los Angeles,Yes,5,161.88
+BK-0219,Albert Vincent,2025-12-30,2026-01-01,Standard,2,129.5,259.0,Travel Agency,HT-05,Punta Cana,No,2,129.5
+BK-0220,Karen Ellison,2026-02-01,2026-02-08,Standard,3,129.5,906.5,Web,HT-01,Miami,No,7,302.17
+BK-0221,Jessica Douglas,2025-12-02,2025-12-10,Junior,2,173.6,1388.8,Phone,HT-05,Punta Cana,Yes,8,694.4
+BK-0222,Allen Galvan,2025-06-26,2025-06-30,Standard,4,129.5,518.0,Web,HT-05,Punta Cana,Yes,4,129.5
+BK-0223,Mr. Dylan Martin DVM,2026-03-18,2026-04-01,Standard,4,129.5,1813.0,Web,HT-02,Cancun,No,14,453.25
+BK-0224,Kristin Jones,2026-01-03,2026-01-06,Junior,1,173.6,520.8,Phone,HT-01,Miami,Yes,3,520.8
+BK-0225,Scott Valdez,2025-07-02,2025-07-16,Standard,4,129.5,1813.0,Phone,HT-05,Punta Cana,No,14,453.25
+BK-0226,Wyatt Gilbert,2025-09-23,2025-10-06,Standard,2,129.5,1683.5,Phone,HT-01,Miami,No,13,841.75
+BK-0227,Francisco Chase,2026-03-01,2026-03-07,Junior,1,173.6,1041.6,Phone,HT-02,Cancun,No,6,1041.6
+BK-0228,Brittany Proctor,2025-05-22,2025-05-23,Master,1,200.9,200.9,Direct,HT-01,Miami,No,1,200.9
+BK-0229,Charlene Blackwell,2025-11-12,2025-11-19,Junior,2,173.6,1215.2,Travel Agency,HT-01,Miami,No,7,607.6
+BK-0230,Michelle Ali,2026-03-14,2026-03-16,Junior,3,173.6,347.2,Direct,HT-02,Cancun,Yes,2,115.73
+BK-0231,David King,2025-04-18,2025-04-22,Master,4,200.9,803.6,Phone,HT-02,Cancun,Yes,4,200.9
+BK-0232,Jose Holmes,2025-09-13,2025-09-26,Master,2,200.9,2611.7000000000003,Phone,HT-04,Los Angeles,No,13,1305.85
+BK-0233,Lisa Doyle,2025-06-29,2025-07-07,Junior,2,173.6,1388.8,Phone,HT-04,Los Angeles,Yes,8,694.4
+BK-0234,Nicholas Edwards,2025-05-28,2025-05-30,Master,1,200.9,401.8,Direct,HT-04,Los Angeles,Yes,2,401.8
+BK-0235,Nathan Garcia,2026-01-27,2026-02-01,Junior,1,173.6,868.0,Web,HT-01,Miami,No,5,868.0
+BK-0236,Robert Johnson,2026-02-04,2026-02-17,Standard,2,129.5,1683.5,Web,HT-04,Los Angeles,Yes,13,841.75
+BK-0237,Bryan Burke,2025-09-08,2025-09-15,Junior,1,173.6,1215.2,Phone,HT-04,Los Angeles,Yes,7,1215.2
+BK-0238,Tracey Jones,2025-06-05,2025-06-15,Standard,4,129.5,1295.0,Travel Agency,HT-02,Cancun,Yes,10,323.75
+BK-0239,Olivia Foley,2025-12-24,2026-01-02,Master,4,200.9,1808.1,Web,HT-02,Cancun,No,9,452.02
+BK-0240,Alan Palmer,2025-12-24,2026-01-02,Standard,4,129.5,1165.5,Web,HT-05,Punta Cana,Yes,9,291.38
+BK-0241,Steven Crane,2026-03-17,2026-03-22,Master,4,200.9,1004.5,Phone,HT-05,Punta Cana,Yes,5,251.12
+BK-0242,Rodney Gutierrez,2025-03-29,2025-04-12,Junior,2,173.6,2430.4,Web,HT-04,Los Angeles,No,14,1215.2
+BK-0243,Lori Hamilton,2025-09-19,2025-09-20,Junior,4,173.6,173.6,Web,HT-03,Dubai,No,1,43.4
+BK-0244,Michelle Frank,2025-03-30,2025-04-12,Master,1,200.9,2611.7000000000003,Phone,HT-03,Dubai,Yes,13,2611.7
+BK-0245,Pamela Martin,2025-07-15,2025-07-25,Master,3,200.9,2009.0,Travel Agency,HT-03,Dubai,No,10,669.67
+BK-0246,Julie Watkins,2025-05-17,2025-05-31,Junior,4,173.6,2430.4,Phone,HT-02,Cancun,Yes,14,607.6
+BK-0247,Ruben Torres,2025-08-09,2025-08-19,Master,1,200.9,2009.0,Phone,HT-02,Cancun,No,10,2009.0
+BK-0248,Terry King,2025-08-03,2025-08-17,Standard,3,129.5,1813.0,Travel Agency,HT-05,Punta Cana,No,14,604.33
+BK-0249,Kathleen Scott,2025-08-12,2025-08-14,Master,1,200.9,401.8,Phone,HT-04,Los Angeles,No,2,401.8
+BK-0250,Karen Neal,2025-06-13,2025-06-24,Master,4,200.9,2209.9,Phone,HT-01,Miami,No,11,552.48
+BK-0251,Ms. Angelica Rios MD,2025-12-02,2025-12-03,Master,4,200.9,200.9,Travel Agency,HT-01,Miami,No,1,50.22
+BK-0252,Jeffrey Obrien,2026-02-21,2026-02-27,Master,4,200.9,1205.4,Direct,HT-04,Los Angeles,Yes,6,301.35
+BK-0253,Richard Jones,2025-04-02,2025-04-10,Standard,1,129.5,1036.0,Phone,HT-01,Miami,No,8,1036.0
+BK-0254,Sarah Yang,2025-10-15,2025-10-17,Standard,3,129.5,259.0,Travel Agency,HT-02,Cancun,No,2,86.33
+BK-0255,Daniel Singleton,2025-12-02,2025-12-04,Standard,1,129.5,259.0,Phone,HT-02,Cancun,No,2,259.0
+BK-0256,Linda Wade,2026-03-07,2026-03-15,Standard,4,129.5,1036.0,Travel Agency,HT-03,Dubai,Yes,8,259.0
+BK-0257,Michael Williams,2026-02-02,2026-02-12,Junior,4,173.6,1736.0,Travel Agency,HT-04,Los Angeles,Yes,10,434.0
+BK-0258,Yolanda Price,2026-02-17,2026-02-19,Master,2,200.9,401.8,Phone,HT-05,Punta Cana,No,2,200.9
+BK-0259,Pamela Obrien,2025-07-09,2025-07-14,Standard,1,129.5,647.5,Phone,HT-05,Punta Cana,Yes,5,647.5
+BK-0260,Rebecca Brown,2025-09-14,2025-09-23,Master,4,200.9,1808.1,Travel Agency,HT-03,Dubai,No,9,452.02
+BK-0261,Bonnie Fuller,2025-05-16,2025-05-18,Junior,3,173.6,347.2,Web,HT-01,Miami,No,2,115.73
+BK-0262,Kaylee Brown,2025-09-30,2025-10-03,Master,4,200.9,602.7,Web,HT-03,Dubai,No,3,150.68
+BK-0263,Matthew Payne,2026-02-20,2026-02-25,Standard,3,129.5,647.5,Web,HT-05,Punta Cana,No,5,215.83
+BK-0264,Oscar May,2026-02-06,2026-02-11,Master,1,200.9,1004.5,Web,HT-02,Cancun,No,5,1004.5
+BK-0265,Robert Daniels,2025-12-19,2025-12-23,Master,4,200.9,803.6,Direct,HT-05,Punta Cana,No,4,200.9
+BK-0266,Gary Villarreal,2025-04-27,2025-05-07,Standard,3,129.5,1295.0,Travel Agency,HT-04,Los Angeles,No,10,431.67
+BK-0267,Amy Peters,2025-03-27,2025-04-06,Master,2,200.9,2009.0,Web,HT-01,Miami,No,10,1004.5
+BK-0268,Nicole Santana,2025-10-16,2025-10-26,Junior,4,173.6,1736.0,Phone,HT-04,Los Angeles,No,10,434.0
+BK-0269,Sally Reyes,2025-10-03,2025-10-10,Junior,1,173.6,1215.2,Travel Agency,HT-03,Dubai,No,7,1215.2
+BK-0270,Matthew Klein,2025-04-04,2025-04-16,Standard,4,129.5,1554.0,Direct,HT-03,Dubai,Yes,12,388.5
+BK-0271,Amy King,2025-06-02,2025-06-11,Master,1,200.9,1808.1,Phone,HT-03,Dubai,No,9,1808.1
+BK-0272,Yolanda Ryan,2025-03-22,2025-04-01,Master,2,200.9,2009.0,Web,HT-03,Dubai,Yes,10,1004.5
+BK-0273,Kevin Mosley,2026-02-28,2026-03-07,Standard,4,129.5,906.5,Travel Agency,HT-02,Cancun,No,7,226.62
+BK-0274,Adrian Simpson,2025-06-08,2025-06-16,Standard,2,129.5,1036.0,Web,HT-05,Punta Cana,No,8,518.0
+BK-0275,Christopher Macdonald,2026-01-24,2026-01-27,Standard,4,129.5,388.5,Travel Agency,HT-05,Punta Cana,No,3,97.12
+BK-0276,Michelle Young,2025-10-25,2025-10-27,Junior,3,173.6,347.2,Phone,HT-01,Miami,No,2,115.73
+BK-0277,Michele Cook,2025-08-21,2025-08-23,Standard,1,129.5,259.0,Direct,HT-05,Punta Cana,Yes,2,259.0
+BK-0278,Olivia Wright,2025-11-10,2025-11-23,Standard,1,129.5,1683.5,Travel Agency,HT-03,Dubai,Yes,13,1683.5
+BK-0279,Debra Leonard,2025-06-13,2025-06-22,Master,3,200.9,1808.1,Phone,HT-04,Los Angeles,No,9,602.7
+BK-0280,Jessica Todd,2025-11-20,2025-11-24,Junior,3,173.6,694.4,Direct,HT-04,Los Angeles,No,4,231.47
+BK-0281,Olivia Roberts,2026-02-07,2026-02-19,Junior,2,173.6,2083.2,Phone,HT-05,Punta Cana,No,12,1041.6
+BK-0282,Michael Gutierrez,2026-01-20,2026-01-29,Junior,2,173.6,1562.4,Direct,HT-05,Punta Cana,No,9,781.2
+BK-0283,Marcus Simmons,2026-03-08,2026-03-09,Standard,2,129.5,129.5,Direct,HT-01,Miami,No,1,64.75
+BK-0284,Carol Cordova,2025-05-28,2025-06-06,Standard,4,129.5,1165.5,Web,HT-01,Miami,No,9,291.38
+BK-0285,Ellen Fields,2025-06-20,2025-07-01,Standard,4,129.5,1424.5,Phone,HT-02,Cancun,Yes,11,356.12
+BK-0286,Joel Richardson,2025-11-03,2025-11-13,Master,1,200.9,2009.0,Web,HT-03,Dubai,No,10,2009.0
+BK-0287,Andrew Cox,2025-04-24,2025-04-25,Master,2,200.9,200.9,Direct,HT-04,Los Angeles,Yes,1,100.45
+BK-0288,David Krueger,2025-07-08,2025-07-17,Standard,3,129.5,1165.5,Web,HT-04,Los Angeles,Yes,9,388.5
+BK-0289,Lauren Morales,2025-11-29,2025-12-01,Standard,3,129.5,259.0,Travel Agency,HT-03,Dubai,Yes,2,86.33
+BK-0290,Michelle Maxwell,2026-01-26,2026-02-01,Standard,2,129.5,777.0,Travel Agency,HT-03,Dubai,No,6,388.5
+BK-0291,Kimberly Booker,2026-01-23,2026-01-28,Master,2,200.9,1004.5,Phone,HT-03,Dubai,Yes,5,502.25
+BK-0292,Brittney Powell,2025-11-18,2025-12-02,Master,2,200.9,2812.6,Direct,HT-04,Los Angeles,No,14,1406.3
+BK-0293,Jennifer Stewart DDS,2025-12-22,2026-01-05,Standard,3,129.5,1813.0,Web,HT-05,Punta Cana,No,14,604.33
+BK-0294,Christopher Jacobs,2025-10-08,2025-10-19,Standard,1,129.5,1424.5,Travel Agency,HT-05,Punta Cana,Yes,11,1424.5
+BK-0295,Gina Wright,2026-01-01,2026-01-14,Master,3,200.9,2611.7000000000003,Direct,HT-04,Los Angeles,Yes,13,870.57
+BK-0296,Mark Robinson,2025-11-29,2025-12-06,Master,4,200.9,1406.3,Phone,HT-01,Miami,No,7,351.58
+BK-0297,Tammy Cameron,2026-01-13,2026-01-19,Junior,4,173.6,1041.6,Phone,HT-02,Cancun,No,6,260.4
+BK-0298,Emily Wilson,2025-07-06,2025-07-15,Master,4,200.9,1808.1,Direct,HT-04,Los Angeles,Yes,9,452.02
+BK-0299,Jacob Contreras,2026-02-23,2026-02-25,Standard,4,129.5,259.0,Direct,HT-01,Miami,Yes,2,64.75
+BK-0300,Suzanne Cole,2025-08-02,2025-08-13,Master,3,200.9,2209.9,Direct,HT-01,Miami,No,11,736.63
+BK-0301,Derek Preston,2025-11-13,2025-11-26,Junior,4,173.6,2256.8,Phone,HT-01,Miami,Yes,13,564.2
+BK-0302,Erik Mahoney,2026-02-01,2026-02-05,Junior,4,173.6,694.4,Phone,HT-04,Los Angeles,No,4,173.6
+BK-0303,Thomas Browning,2026-01-19,2026-01-28,Standard,1,129.5,1165.5,Direct,HT-04,Los Angeles,Yes,9,1165.5
+BK-0304,Elizabeth Lee DVM,2025-08-09,2025-08-13,Junior,2,173.6,694.4,Phone,HT-03,Dubai,No,4,347.2
+BK-0305,Joann Becker,2025-06-22,2025-06-25,Master,3,200.9,602.7,Travel Agency,HT-01,Miami,Yes,3,200.9
+BK-0306,Melanie Reynolds,2026-02-02,2026-02-08,Junior,1,173.6,1041.6,Web,HT-03,Dubai,No,6,1041.6
+BK-0307,Kristy Williams,2026-01-09,2026-01-22,Master,4,200.9,2611.7000000000003,Direct,HT-02,Cancun,Yes,13,652.93
+BK-0308,Chad Bartlett,2025-07-28,2025-08-09,Junior,3,173.6,2083.2,Direct,HT-04,Los Angeles,Yes,12,694.4
+BK-0309,Cindy Horton,2025-07-22,2025-07-26,Standard,2,129.5,518.0,Web,HT-02,Cancun,Yes,4,259.0
+BK-0310,Ricky Gardner,2025-11-02,2025-11-08,Junior,1,173.6,1041.6,Phone,HT-04,Los Angeles,No,6,1041.6
+BK-0311,Derek Medina,2025-10-30,2025-11-05,Standard,3,129.5,777.0,Direct,HT-01,Miami,No,6,259.0
+BK-0312,Ronnie Young,2025-08-22,2025-08-24,Master,4,200.9,401.8,Direct,HT-04,Los Angeles,Yes,2,100.45
+BK-0313,Courtney Kirby,2026-02-26,2026-03-12,Master,1,200.9,2812.6,Travel Agency,HT-03,Dubai,Yes,14,2812.6
+BK-0314,Paul Hill,2025-05-26,2025-06-05,Master,2,200.9,2009.0,Web,HT-05,Punta Cana,Yes,10,1004.5
+BK-0315,Miranda Wright,2025-09-05,2025-09-10,Standard,1,129.5,647.5,Direct,HT-05,Punta Cana,Yes,5,647.5
+BK-0316,Mark Smith,2025-09-15,2025-09-17,Master,2,200.9,401.8,Web,HT-02,Cancun,Yes,2,200.9
+BK-0317,James Hernandez,2025-09-16,2025-09-18,Junior,4,173.6,347.2,Direct,HT-04,Los Angeles,No,2,86.8
+BK-0318,Matthew Wells,2025-09-25,2025-10-08,Junior,1,173.6,2256.8,Travel Agency,HT-01,Miami,No,13,2256.8
+BK-0319,Ashley Miller,2025-09-08,2025-09-13,Junior,2,173.6,868.0,Travel Agency,HT-05,Punta Cana,No,5,434.0
+BK-0320,David Wolfe,2025-11-29,2025-12-02,Master,2,200.9,602.7,Phone,HT-02,Cancun,Yes,3,301.35
+BK-0321,Kimberly Gibson,2025-04-23,2025-05-03,Standard,1,129.5,1295.0,Travel Agency,HT-04,Los Angeles,No,10,1295.0
+BK-0322,Kayla Villarreal,2025-11-08,2025-11-14,Junior,2,173.6,1041.6,Phone,HT-03,Dubai,No,6,520.8
+BK-0323,Gina Hall,2025-10-10,2025-10-15,Standard,2,129.5,647.5,Web,HT-03,Dubai,Yes,5,323.75
+BK-0324,Melissa Jackson,2025-12-26,2026-01-06,Standard,3,129.5,1424.5,Web,HT-03,Dubai,No,11,474.83
+BK-0325,Sara Hooper,2025-07-09,2025-07-16,Junior,2,173.6,1215.2,Direct,HT-05,Punta Cana,No,7,607.6
+BK-0326,Daniel Huffman,2025-12-27,2026-01-02,Master,1,200.9,1205.4,Phone,HT-05,Punta Cana,Yes,6,1205.4
+BK-0327,Jasmine Jensen,2025-06-14,2025-06-15,Master,1,200.9,200.9,Travel Agency,HT-03,Dubai,Yes,1,200.9
+BK-0328,Timothy Donaldson,2025-08-02,2025-08-03,Master,1,200.9,200.9,Direct,HT-05,Punta Cana,Yes,1,200.9
+BK-0329,Christopher Phillips,2025-09-29,2025-10-09,Master,3,200.9,2009.0,Travel Agency,HT-05,Punta Cana,Yes,10,669.67
+BK-0330,Kevin Fox,2026-02-26,2026-03-05,Junior,1,173.6,1215.2,Travel Agency,HT-04,Los Angeles,Yes,7,1215.2
+BK-0331,Jessica Hill,2025-07-23,2025-07-24,Master,3,200.9,200.9,Travel Agency,HT-02,Cancun,Yes,1,66.97
+BK-0332,Amanda Barker,2025-08-14,2025-08-16,Junior,1,173.6,347.2,Travel Agency,HT-05,Punta Cana,No,2,347.2
+BK-0333,Judith Mitchell,2026-01-13,2026-01-23,Standard,4,129.5,1295.0,Direct,HT-04,Los Angeles,No,10,323.75
+BK-0334,Jeffrey Brown,2025-11-14,2025-11-25,Standard,3,129.5,1424.5,Phone,HT-03,Dubai,Yes,11,474.83
+BK-0335,Erica Burns,2026-01-24,2026-01-28,Standard,2,129.5,518.0,Web,HT-04,Los Angeles,No,4,259.0
+BK-0336,Tanya Brady,2025-08-28,2025-09-03,Master,3,200.9,1205.4,Phone,HT-04,Los Angeles,Yes,6,401.8
+BK-0337,Crystal Cunningham,2026-02-09,2026-02-19,Standard,2,129.5,1295.0,Web,HT-03,Dubai,Yes,10,647.5
+BK-0338,Sylvia Smith,2026-03-15,2026-03-17,Junior,2,173.6,347.2,Phone,HT-02,Cancun,Yes,2,173.6
+BK-0339,David Brown,2025-06-28,2025-07-09,Master,2,200.9,2209.9,Web,HT-01,Miami,No,11,1104.95
+BK-0340,Martin Johns,2026-02-03,2026-02-16,Junior,4,173.6,2256.8,Web,HT-05,Punta Cana,No,13,564.2
+BK-0341,Jennifer Schmidt,2025-06-03,2025-06-04,Master,2,200.9,200.9,Travel Agency,HT-05,Punta Cana,Yes,1,100.45
+BK-0342,Ashley Williams,2025-05-09,2025-05-20,Standard,3,129.5,1424.5,Travel Agency,HT-03,Dubai,No,11,474.83
+BK-0343,Richard Hays,2025-07-21,2025-07-28,Standard,4,129.5,906.5,Web,HT-02,Cancun,No,7,226.62
+BK-0344,Diana Shepard,2025-09-20,2025-09-25,Standard,4,129.5,647.5,Phone,HT-01,Miami,No,5,161.88
+BK-0345,Brian Johnson,2025-09-06,2025-09-13,Junior,4,173.6,1215.2,Direct,HT-05,Punta Cana,No,7,303.8
+BK-0346,Marie Sullivan,2025-03-22,2025-03-31,Master,4,200.9,1808.1,Web,HT-03,Dubai,No,9,452.02
+BK-0347,Eric Shannon,2025-06-23,2025-06-24,Junior,4,173.6,173.6,Direct,HT-05,Punta Cana,No,1,43.4
+BK-0348,Julie Williams,2025-10-01,2025-10-14,Master,4,200.9,2611.7000000000003,Direct,HT-05,Punta Cana,No,13,652.93
+BK-0349,Joseph Rivera,2025-10-21,2025-10-31,Standard,2,129.5,1295.0,Phone,HT-01,Miami,No,10,647.5
+BK-0350,Amanda Watson,2026-02-09,2026-02-14,Junior,1,173.6,868.0,Phone,HT-02,Cancun,No,5,868.0
+BK-0351,Linda Torres,2025-07-09,2025-07-22,Master,4,200.9,2611.7000000000003,Web,HT-02,Cancun,Yes,13,652.93
+BK-0352,Kelly Rodriguez,2025-08-27,2025-09-04,Master,2,200.9,1607.2,Direct,HT-02,Cancun,Yes,8,803.6
+BK-0353,Katherine Walker,2025-07-20,2025-07-25,Standard,4,129.5,647.5,Phone,HT-03,Dubai,Yes,5,161.88
+BK-0354,Lee Wong,2025-07-12,2025-07-21,Master,1,200.9,1808.1,Direct,HT-04,Los Angeles,No,9,1808.1
+BK-0355,Antonio Jensen DDS,2025-11-30,2025-12-14,Master,3,200.9,2812.6,Phone,HT-02,Cancun,Yes,14,937.53
+BK-0356,Maria Pierce,2026-02-02,2026-02-15,Junior,3,173.6,2256.8,Direct,HT-04,Los Angeles,Yes,13,752.27
+BK-0357,Mary Roberts,2025-08-06,2025-08-09,Junior,1,173.6,520.8,Travel Agency,HT-02,Cancun,Yes,3,520.8
+BK-0358,Karen Hernandez,2026-01-27,2026-02-02,Junior,4,173.6,1041.6,Phone,HT-02,Cancun,No,6,260.4
+BK-0359,Steven Tucker,2025-11-10,2025-11-23,Master,3,200.9,2611.7000000000003,Phone,HT-04,Los Angeles,No,13,870.57
+BK-0360,David Brown,2025-08-04,2025-08-12,Standard,3,129.5,1036.0,Travel Agency,HT-02,Cancun,Yes,8,345.33
+BK-0361,Allison Sanchez,2026-02-04,2026-02-16,Standard,1,129.5,1554.0,Travel Agency,HT-03,Dubai,Yes,12,1554.0
+BK-0362,Robert Thompson,2025-04-11,2025-04-25,Master,2,200.9,2812.6,Phone,HT-05,Punta Cana,No,14,1406.3
+BK-0363,Jeremy Santos,2025-10-30,2025-11-08,Master,1,200.9,1808.1,Travel Agency,HT-02,Cancun,No,9,1808.1
+BK-0364,Daniel Watson,2025-08-10,2025-08-22,Standard,2,129.5,1554.0,Web,HT-01,Miami,No,12,777.0
+BK-0365,Mrs. Amy Short,2025-05-26,2025-06-05,Junior,4,173.6,1736.0,Web,HT-01,Miami,No,10,434.0
+BK-0366,Monica Black,2026-01-23,2026-02-01,Master,4,200.9,1808.1,Phone,HT-05,Punta Cana,No,9,452.02
+BK-0367,Mark Mcbride,2025-08-26,2025-08-27,Junior,4,173.6,173.6,Travel Agency,HT-05,Punta Cana,Yes,1,43.4
+BK-0368,Joshua Rodriguez,2025-05-28,2025-06-07,Standard,1,129.5,1295.0,Phone,HT-03,Dubai,No,10,1295.0
+BK-0369,Kathleen Allen,2025-05-25,2025-05-27,Standard,1,129.5,259.0,Web,HT-05,Punta Cana,Yes,2,259.0
+BK-0370,Caleb Rodriguez,2025-08-19,2025-08-27,Junior,2,173.6,1388.8,Travel Agency,HT-05,Punta Cana,Yes,8,694.4
+BK-0371,Martha Moore,2025-10-23,2025-11-04,Standard,3,129.5,1554.0,Phone,HT-03,Dubai,No,12,518.0
+BK-0372,Matthew Singleton,2025-10-16,2025-10-24,Standard,4,129.5,1036.0,Travel Agency,HT-04,Los Angeles,Yes,8,259.0
+BK-0373,Daniel Ramos,2025-10-17,2025-10-31,Junior,1,173.6,2430.4,Travel Agency,HT-05,Punta Cana,No,14,2430.4
+BK-0374,Beverly Watson,2025-04-14,2025-04-24,Junior,3,173.6,1736.0,Phone,HT-03,Dubai,No,10,578.67
+BK-0375,Cristian Miller,2025-03-28,2025-04-05,Master,3,200.9,1607.2,Direct,HT-05,Punta Cana,Yes,8,535.73
+BK-0376,Jordan Cook,2025-06-11,2025-06-19,Standard,2,129.5,1036.0,Phone,HT-03,Dubai,Yes,8,518.0
+BK-0377,David Lawrence,2025-06-16,2025-06-25,Standard,2,129.5,1165.5,Phone,HT-04,Los Angeles,Yes,9,582.75
+BK-0378,Roger Weaver,2025-03-21,2025-04-04,Master,3,200.9,2812.6,Web,HT-05,Punta Cana,Yes,14,937.53
+BK-0379,John Cunningham,2025-10-25,2025-11-03,Junior,4,173.6,1562.4,Travel Agency,HT-04,Los Angeles,No,9,390.6
+BK-0380,Cheryl Diaz,2025-08-07,2025-08-19,Junior,1,173.6,2083.2,Web,HT-03,Dubai,No,12,2083.2
+BK-0381,Jennifer White,2025-06-01,2025-06-03,Standard,4,129.5,259.0,Phone,HT-02,Cancun,No,2,64.75
+BK-0382,Dale Mann,2025-06-06,2025-06-16,Junior,1,173.6,1736.0,Phone,HT-05,Punta Cana,No,10,1736.0
+BK-0383,Jessica Peterson,2025-08-29,2025-09-05,Standard,2,129.5,906.5,Travel Agency,HT-05,Punta Cana,No,7,453.25
+BK-0384,Kelly Hubbard,2025-04-06,2025-04-09,Junior,2,173.6,520.8,Web,HT-03,Dubai,Yes,3,260.4
+BK-0385,Jeffrey Griffin,2025-04-17,2025-04-24,Master,4,200.9,1406.3,Direct,HT-01,Miami,Yes,7,351.58
+BK-0386,Amber Lopez,2026-02-14,2026-02-21,Master,1,200.9,1406.3,Direct,HT-01,Miami,No,7,1406.3
+BK-0387,Eric Martinez,2026-02-19,2026-02-27,Standard,4,129.5,1036.0,Direct,HT-03,Dubai,No,8,259.0
+BK-0388,Brianna Smith,2025-12-25,2026-01-05,Master,2,200.9,2209.9,Web,HT-02,Cancun,No,11,1104.95
+BK-0389,Kimberly Murphy,2025-11-25,2025-11-26,Junior,4,173.6,173.6,Direct,HT-02,Cancun,No,1,43.4
+BK-0390,Michael Larson,2025-06-04,2025-06-12,Master,3,200.9,1607.2,Direct,HT-04,Los Angeles,Yes,8,535.73
+BK-0391,Gina Williams,2025-03-21,2025-03-30,Standard,4,129.5,1165.5,Direct,HT-01,Miami,Yes,9,291.38
+BK-0392,Ryan Flores,2025-07-26,2025-08-01,Junior,1,173.6,1041.6,Direct,HT-05,Punta Cana,No,6,1041.6
+BK-0393,Joseph Mosley,2025-12-13,2025-12-22,Standard,4,129.5,1165.5,Web,HT-05,Punta Cana,No,9,291.38
+BK-0394,Samantha Ford,2025-10-11,2025-10-22,Master,2,200.9,2209.9,Phone,HT-03,Dubai,Yes,11,1104.95
+BK-0395,Carrie Lambert,2025-05-05,2025-05-15,Standard,3,129.5,1295.0,Web,HT-04,Los Angeles,Yes,10,431.67
+BK-0396,Curtis Silva,2025-09-13,2025-09-16,Standard,2,129.5,388.5,Phone,HT-02,Cancun,Yes,3,194.25
+BK-0397,David Burnett,2026-02-07,2026-02-21,Junior,1,173.6,2430.4,Direct,HT-05,Punta Cana,Yes,14,2430.4
+BK-0398,Robin Carter,2025-12-16,2025-12-17,Master,4,200.9,200.9,Web,HT-02,Cancun,Yes,1,50.22
+BK-0399,Jeffrey Walls,2026-03-03,2026-03-11,Master,2,200.9,1607.2,Direct,HT-03,Dubai,Yes,8,803.6
+BK-0400,Anna Wright,2026-01-02,2026-01-08,Master,4,200.9,1205.4,Travel Agency,HT-04,Los Angeles,Yes,6,301.35
+BK-0401,Richard Charles,2026-03-06,2026-03-17,Junior,2,173.6,1909.6,Phone,HT-04,Los Angeles,Yes,11,954.8
+BK-0402,Amanda Williams,2025-12-04,2025-12-06,Junior,1,173.6,347.2,Web,HT-01,Miami,Yes,2,347.2
+BK-0403,Frank Nguyen,2025-04-17,2025-04-26,Junior,4,173.6,1562.4,Web,HT-04,Los Angeles,No,9,390.6
+BK-0404,Michelle Potts,2025-04-25,2025-05-07,Standard,1,129.5,1554.0,Web,HT-02,Cancun,Yes,12,1554.0
+BK-0405,Nicole Cunningham,2025-05-25,2025-06-01,Junior,3,173.6,1215.2,Web,HT-04,Los Angeles,Yes,7,405.07
+BK-0406,David Johnson,2025-09-13,2025-09-24,Master,1,200.9,2209.9,Direct,HT-05,Punta Cana,No,11,2209.9
+BK-0407,Rhonda Smith,2025-08-24,2025-09-03,Junior,3,173.6,1736.0,Phone,HT-05,Punta Cana,Yes,10,578.67
+BK-0408,James Wilson,2025-09-30,2025-10-12,Standard,2,129.5,1554.0,Travel Agency,HT-05,Punta Cana,No,12,777.0
+BK-0409,Jerome Gregory,2025-04-22,2025-05-01,Master,1,200.9,1808.1,Travel Agency,HT-05,Punta Cana,No,9,1808.1
+BK-0410,John Becker,2025-04-11,2025-04-18,Master,3,200.9,1406.3,Web,HT-04,Los Angeles,No,7,468.77
+BK-0411,Christopher Bradford,2025-07-02,2025-07-16,Standard,3,129.5,1813.0,Travel Agency,HT-04,Los Angeles,Yes,14,604.33
+BK-0412,Virginia Oneill,2025-05-06,2025-05-14,Master,1,200.9,1607.2,Web,HT-02,Cancun,No,8,1607.2
+BK-0413,Lisa Garcia,2025-11-14,2025-11-28,Master,3,200.9,2812.6,Web,HT-03,Dubai,No,14,937.53
+BK-0414,Joy Lopez,2025-10-05,2025-10-14,Standard,4,129.5,1165.5,Travel Agency,HT-04,Los Angeles,No,9,291.38
+BK-0415,Lauren Smith,2025-07-02,2025-07-15,Master,4,200.9,2611.7000000000003,Web,HT-04,Los Angeles,No,13,652.93
+BK-0416,Heather Sanchez,2026-01-11,2026-01-19,Standard,1,129.5,1036.0,Travel Agency,HT-01,Miami,Yes,8,1036.0
+BK-0417,Matthew Barron,2025-11-26,2025-12-09,Standard,4,129.5,1683.5,Travel Agency,HT-02,Cancun,No,13,420.88
+BK-0418,Alicia Moore,2025-07-06,2025-07-20,Master,4,200.9,2812.6,Travel Agency,HT-01,Miami,Yes,14,703.15
+BK-0419,Jessica Combs,2025-09-29,2025-10-03,Junior,1,173.6,694.4,Phone,HT-02,Cancun,Yes,4,694.4
+BK-0420,Pamela Anderson,2025-06-23,2025-06-25,Master,2,200.9,401.8,Direct,HT-02,Cancun,Yes,2,200.9
+BK-0421,Robert Mullins,2025-09-12,2025-09-18,Standard,2,129.5,777.0,Phone,HT-03,Dubai,No,6,388.5
+BK-0422,Gary Tucker,2026-01-27,2026-01-31,Junior,1,173.6,694.4,Phone,HT-03,Dubai,Yes,4,694.4
+BK-0423,Amanda Davis,2025-10-15,2025-10-20,Junior,4,173.6,868.0,Direct,HT-02,Cancun,Yes,5,217.0
+BK-0424,Samuel Smith,2025-04-30,2025-05-02,Master,2,200.9,401.8,Web,HT-05,Punta Cana,Yes,2,200.9
+BK-0425,Kimberly Tucker,2025-07-16,2025-07-30,Junior,1,173.6,2430.4,Phone,HT-05,Punta Cana,No,14,2430.4
+BK-0426,Eric Anderson,2025-11-09,2025-11-19,Master,4,200.9,2009.0,Phone,HT-04,Los Angeles,Yes,10,502.25
+BK-0427,Johnny Davis,2025-12-03,2025-12-09,Master,1,200.9,1205.4,Travel Agency,HT-02,Cancun,No,6,1205.4
+BK-0428,Autumn Harris,2025-03-29,2025-04-06,Standard,2,129.5,1036.0,Phone,HT-05,Punta Cana,No,8,518.0
+BK-0429,Shannon Reed,2025-04-11,2025-04-17,Junior,4,173.6,1041.6,Web,HT-05,Punta Cana,Yes,6,260.4
+BK-0430,Chase Ferguson,2025-10-31,2025-11-02,Master,2,200.9,401.8,Web,HT-05,Punta Cana,No,2,200.9
+BK-0431,Tina Sanchez,2025-04-13,2025-04-19,Master,4,200.9,1205.4,Web,HT-04,Los Angeles,No,6,301.35
+BK-0432,Joseph Ellis,2025-12-05,2025-12-11,Junior,3,173.6,1041.6,Travel Agency,HT-04,Los Angeles,Yes,6,347.2
+BK-0433,Samantha Brown,2025-04-12,2025-04-16,Master,1,200.9,803.6,Web,HT-05,Punta Cana,Yes,4,803.6
+BK-0434,Heather Porter,2025-11-21,2025-11-29,Standard,1,129.5,1036.0,Web,HT-05,Punta Cana,Yes,8,1036.0
+BK-0435,Karen Gardner,2025-04-09,2025-04-17,Master,3,200.9,1607.2,Web,HT-03,Dubai,No,8,535.73
+BK-0436,Cody Duncan,2025-07-23,2025-07-27,Junior,1,173.6,694.4,Direct,HT-05,Punta Cana,Yes,4,694.4
+BK-0437,Hector Herrera,2026-02-28,2026-03-14,Master,1,200.9,2812.6,Travel Agency,HT-03,Dubai,Yes,14,2812.6
+BK-0438,Anthony Gallagher,2025-09-13,2025-09-15,Standard,1,129.5,259.0,Direct,HT-02,Cancun,Yes,2,259.0
+BK-0439,Ashley Johnson,2025-12-27,2026-01-07,Junior,4,173.6,1909.6,Phone,HT-02,Cancun,No,11,477.4
+BK-0440,Jonathan Cobb,2026-01-23,2026-02-04,Standard,3,129.5,1554.0,Direct,HT-02,Cancun,Yes,12,518.0
+BK-0441,Nathan Thomas,2025-09-20,2025-09-26,Master,2,200.9,1205.4,Travel Agency,HT-04,Los Angeles,No,6,602.7
+BK-0442,Mark Smith,2025-05-12,2025-05-20,Junior,4,173.6,1388.8,Phone,HT-05,Punta Cana,Yes,8,347.2
+BK-0443,Amy Edwards,2025-04-30,2025-05-05,Master,4,200.9,1004.5,Web,HT-04,Los Angeles,No,5,251.12
+BK-0444,Lori Walker,2025-06-02,2025-06-13,Master,1,200.9,2209.9,Travel Agency,HT-01,Miami,Yes,11,2209.9
+BK-0445,Heidi Stephenson,2026-03-09,2026-03-17,Standard,4,129.5,1036.0,Phone,HT-05,Punta Cana,No,8,259.0
+BK-0446,Caitlin Smith,2026-02-17,2026-03-01,Junior,1,173.6,2083.2,Phone,HT-03,Dubai,Yes,12,2083.2
+BK-0447,Mrs. Tina Price,2026-01-05,2026-01-11,Junior,1,173.6,1041.6,Direct,HT-01,Miami,Yes,6,1041.6
+BK-0448,Charlotte Moran,2025-10-03,2025-10-06,Standard,3,129.5,388.5,Travel Agency,HT-04,Los Angeles,No,3,129.5
+BK-0449,Nicholas Wilson,2025-08-16,2025-08-24,Master,2,200.9,1607.2,Travel Agency,HT-01,Miami,No,8,803.6
+BK-0450,Michael Mendoza,2025-08-04,2025-08-05,Master,4,200.9,200.9,Direct,HT-01,Miami,No,1,50.22
+BK-0451,Larry Anderson,2026-03-05,2026-03-12,Standard,4,129.5,906.5,Direct,HT-02,Cancun,Yes,7,226.62
+BK-0452,John Oliver,2025-12-04,2025-12-18,Master,3,200.9,2812.6,Phone,HT-01,Miami,No,14,937.53
+BK-0453,Michael Allison,2025-09-13,2025-09-22,Junior,4,173.6,1562.4,Direct,HT-05,Punta Cana,Yes,9,390.6
+BK-0454,Hannah Phillips,2025-05-19,2025-05-21,Standard,2,129.5,259.0,Direct,HT-03,Dubai,Yes,2,129.5
+BK-0455,Jordan Thomas,2026-02-23,2026-03-06,Standard,3,129.5,1424.5,Travel Agency,HT-01,Miami,No,11,474.83
+BK-0456,Amanda Perry,2025-05-19,2025-05-25,Master,3,200.9,1205.4,Phone,HT-01,Miami,Yes,6,401.8
+BK-0457,Stephanie Jones,2025-11-04,2025-11-17,Junior,3,173.6,2256.8,Travel Agency,HT-01,Miami,Yes,13,752.27
+BK-0458,Martha Young,2026-01-30,2026-02-06,Master,1,200.9,1406.3,Direct,HT-02,Cancun,No,7,1406.3
+BK-0459,Linda Palmer,2025-04-16,2025-04-18,Junior,3,173.6,347.2,Travel Agency,HT-04,Los Angeles,No,2,115.73
+BK-0460,Danielle Johnston,2026-01-09,2026-01-23,Junior,1,173.6,2430.4,Web,HT-03,Dubai,No,14,2430.4
+BK-0461,Linda Stephens,2025-06-09,2025-06-19,Junior,3,173.6,1736.0,Direct,HT-01,Miami,No,10,578.67
+BK-0462,Courtney Griffin,2025-11-25,2025-12-03,Standard,1,129.5,1036.0,Web,HT-05,Punta Cana,No,8,1036.0
+BK-0463,Matthew Meyers,2025-07-02,2025-07-11,Master,1,200.9,1808.1,Phone,HT-04,Los Angeles,Yes,9,1808.1
+BK-0464,Anthony Jackson,2025-12-11,2025-12-19,Master,3,200.9,1607.2,Travel Agency,HT-01,Miami,No,8,535.73
+BK-0465,Megan Bond,2025-09-16,2025-09-19,Junior,3,173.6,520.8,Travel Agency,HT-03,Dubai,No,3,173.6
+BK-0466,Benjamin Pierce,2025-05-19,2025-05-27,Junior,2,173.6,1388.8,Phone,HT-03,Dubai,Yes,8,694.4
+BK-0467,John Morales,2025-09-15,2025-09-28,Junior,4,173.6,2256.8,Travel Agency,HT-05,Punta Cana,Yes,13,564.2
+BK-0468,Mrs. Amber Myers,2025-06-17,2025-06-24,Standard,4,129.5,906.5,Phone,HT-01,Miami,No,7,226.62
+BK-0469,John Ramos,2025-04-06,2025-04-15,Junior,3,173.6,1562.4,Phone,HT-02,Cancun,Yes,9,520.8
+BK-0470,Kevin Smith,2026-02-22,2026-02-27,Standard,3,129.5,647.5,Travel Agency,HT-02,Cancun,No,5,215.83
+BK-0471,Alexis Wyatt,2025-12-01,2025-12-04,Master,3,200.9,602.7,Direct,HT-03,Dubai,Yes,3,200.9
+BK-0472,Robert Walker,2025-11-09,2025-11-18,Junior,3,173.6,1562.4,Web,HT-05,Punta Cana,No,9,520.8
+BK-0473,Heather Smith,2025-07-05,2025-07-15,Master,3,200.9,2009.0,Phone,HT-03,Dubai,Yes,10,669.67
+BK-0474,Andrea Myers,2025-07-08,2025-07-10,Standard,1,129.5,259.0,Travel Agency,HT-03,Dubai,No,2,259.0
+BK-0475,Wesley Gibson,2025-09-05,2025-09-11,Junior,2,173.6,1041.6,Direct,HT-02,Cancun,No,6,520.8
+BK-0476,Cynthia Mckenzie,2025-05-06,2025-05-20,Junior,3,173.6,2430.4,Direct,HT-01,Miami,Yes,14,810.13
+BK-0477,John Williams,2025-09-27,2025-10-10,Junior,2,173.6,2256.8,Phone,HT-02,Cancun,No,13,1128.4
+BK-0478,Karen Adams,2025-07-30,2025-08-06,Junior,3,173.6,1215.2,Web,HT-04,Los Angeles,Yes,7,405.07
+BK-0479,Brandon Solis,2025-09-20,2025-09-25,Master,1,200.9,1004.5,Travel Agency,HT-03,Dubai,Yes,5,1004.5
+BK-0480,Jeffrey Lee,2025-10-20,2025-10-31,Junior,4,173.6,1909.6,Web,HT-05,Punta Cana,No,11,477.4
+BK-0481,Elizabeth Smith,2025-04-12,2025-04-26,Standard,4,129.5,1813.0,Web,HT-04,Los Angeles,Yes,14,453.25
+BK-0482,Daisy Young,2025-07-06,2025-07-12,Standard,2,129.5,777.0,Travel Agency,HT-02,Cancun,Yes,6,388.5
+BK-0483,Robert Harvey,2025-08-16,2025-08-20,Junior,2,173.6,694.4,Direct,HT-01,Miami,No,4,347.2
+BK-0484,Robert Johnson,2025-07-26,2025-08-04,Master,4,200.9,1808.1,Travel Agency,HT-05,Punta Cana,Yes,9,452.02
+BK-0485,Natalie Nichols,2025-04-27,2025-05-11,Junior,3,173.6,2430.4,Phone,HT-02,Cancun,Yes,14,810.13
+BK-0486,Samantha Nelson,2026-03-05,2026-03-16,Standard,1,129.5,1424.5,Web,HT-04,Los Angeles,Yes,11,1424.5
+BK-0487,Michelle Bowers,2025-12-10,2025-12-21,Standard,1,129.5,1424.5,Web,HT-03,Dubai,Yes,11,1424.5
+BK-0488,Glen Townsend,2026-03-01,2026-03-02,Master,2,200.9,200.9,Direct,HT-04,Los Angeles,No,1,100.45
+BK-0489,Sydney Jones,2025-08-12,2025-08-15,Standard,2,129.5,388.5,Phone,HT-02,Cancun,No,3,194.25
+BK-0490,David Freeman,2025-12-16,2025-12-19,Master,3,200.9,602.7,Web,HT-03,Dubai,No,3,200.9
+BK-0491,Jennifer Wilson,2025-11-11,2025-11-22,Master,2,200.9,2209.9,Web,HT-01,Miami,Yes,11,1104.95
+BK-0492,Matthew West,2025-07-22,2025-07-26,Master,2,200.9,803.6,Direct,HT-03,Dubai,No,4,401.8
+BK-0493,Colleen Flores,2025-12-18,2025-12-23,Master,4,200.9,1004.5,Web,HT-03,Dubai,No,5,251.12
+BK-0494,Jennifer Morales,2025-07-22,2025-07-23,Master,1,200.9,200.9,Direct,HT-03,Dubai,No,1,200.9
+BK-0495,John Watson,2025-04-20,2025-04-23,Junior,3,173.6,520.8,Web,HT-01,Miami,No,3,173.6
+BK-0496,Michael Weber,2025-05-25,2025-06-03,Master,4,200.9,1808.1,Direct,HT-04,Los Angeles,Yes,9,452.02
+BK-0497,Jessica Long,2025-05-16,2025-05-19,Master,1,200.9,602.7,Direct,HT-03,Dubai,Yes,3,602.7
+BK-0498,Kimberly Lester,2025-05-02,2025-05-14,Master,1,200.9,2410.8,Travel Agency,HT-02,Cancun,Yes,12,2410.8
+BK-0499,Aaron Johnson,2025-05-21,2025-05-23,Master,4,200.9,401.8,Travel Agency,HT-03,Dubai,No,2,100.45
+BK-0500,James Wolfe,2026-01-05,2026-01-19,Standard,3,129.5,1813.0,Web,HT-03,Dubai,No,14,604.33
+BK-0501,Jerry Harvey,2025-09-28,2025-10-01,Master,3,200.9,602.7,Web,HT-04,Los Angeles,Yes,3,200.9
+BK-0502,Amy Martin,2025-05-10,2025-05-14,Master,4,200.9,803.6,Travel Agency,HT-04,Los Angeles,Yes,4,200.9
+BK-0503,Benjamin Barnes,2025-11-11,2025-11-19,Standard,2,129.5,1036.0,Direct,HT-05,Punta Cana,No,8,518.0
+BK-0504,Tamara Norris,2025-08-15,2025-08-18,Junior,2,173.6,520.8,Web,HT-03,Dubai,Yes,3,260.4
+BK-0505,Scott Johnson,2025-10-14,2025-10-24,Standard,4,129.5,1295.0,Phone,HT-02,Cancun,No,10,323.75
+BK-0506,Bradley Carter,2025-09-13,2025-09-14,Master,3,200.9,200.9,Phone,HT-03,Dubai,No,1,66.97
+BK-0507,Ashley Thomas,2025-04-22,2025-04-27,Junior,4,173.6,868.0,Direct,HT-01,Miami,No,5,217.0
+BK-0508,Mrs. Amanda Mooney,2025-11-23,2025-12-03,Junior,2,173.6,1736.0,Web,HT-01,Miami,No,10,868.0
+BK-0509,Kristin Reed,2025-10-20,2025-10-31,Standard,1,129.5,1424.5,Travel Agency,HT-04,Los Angeles,No,11,1424.5
+BK-0510,Anthony Turner,2026-02-28,2026-03-12,Standard,2,129.5,1554.0,Phone,HT-04,Los Angeles,Yes,12,777.0
+BK-0511,James Stafford,2025-08-10,2025-08-16,Standard,1,129.5,777.0,Travel Agency,HT-01,Miami,No,6,777.0
+BK-0512,Courtney Brown,2026-01-01,2026-01-14,Master,3,200.9,2611.7000000000003,Travel Agency,HT-04,Los Angeles,No,13,870.57
+BK-0513,Brittany Davis,2025-04-20,2025-04-23,Master,4,200.9,602.7,Phone,HT-04,Los Angeles,Yes,3,150.68
+BK-0514,Jennifer Singh,2025-04-12,2025-04-22,Master,3,200.9,2009.0,Phone,HT-02,Cancun,No,10,669.67
+BK-0515,Heather Hansen,2025-09-19,2025-09-29,Master,1,200.9,2009.0,Phone,HT-01,Miami,No,10,2009.0
+BK-0516,Sue Clayton DVM,2025-11-04,2025-11-08,Master,1,200.9,803.6,Travel Agency,HT-04,Los Angeles,No,4,803.6
+BK-0517,Tammy Franco,2025-07-09,2025-07-10,Junior,1,173.6,173.6,Phone,HT-04,Los Angeles,No,1,173.6
+BK-0518,Stanley Rivera,2026-01-30,2026-02-08,Junior,2,173.6,1562.4,Direct,HT-05,Punta Cana,Yes,9,781.2
+BK-0519,Tyler Garcia,2025-11-24,2025-12-02,Junior,1,173.6,1388.8,Web,HT-04,Los Angeles,Yes,8,1388.8
+BK-0520,Patricia Martin,2025-07-13,2025-07-14,Standard,4,129.5,129.5,Phone,HT-02,Cancun,Yes,1,32.38
+BK-0521,Brian Davis,2025-07-10,2025-07-14,Junior,2,173.6,694.4,Direct,HT-04,Los Angeles,No,4,347.2
+BK-0522,Paula Baker,2026-01-08,2026-01-16,Junior,4,173.6,1388.8,Travel Agency,HT-04,Los Angeles,Yes,8,347.2
+BK-0523,Carl Nixon,2025-08-05,2025-08-09,Master,4,200.9,803.6,Travel Agency,HT-03,Dubai,No,4,200.9
+BK-0524,Felicia Cross,2025-10-10,2025-10-13,Standard,3,129.5,388.5,Travel Agency,HT-04,Los Angeles,Yes,3,129.5
+BK-0525,Daniel Johnson,2025-07-27,2025-08-09,Master,3,200.9,2611.7000000000003,Web,HT-04,Los Angeles,No,13,870.57
+BK-0526,Amber Mccarthy,2025-09-02,2025-09-14,Standard,4,129.5,1554.0,Web,HT-02,Cancun,Yes,12,388.5
+BK-0527,Elizabeth Hoffman,2025-03-30,2025-04-11,Junior,1,173.6,2083.2,Direct,HT-05,Punta Cana,Yes,12,2083.2
+BK-0528,Jared Barnes,2025-06-08,2025-06-11,Standard,3,129.5,388.5,Phone,HT-03,Dubai,Yes,3,129.5
+BK-0529,Eric Jackson MD,2025-10-11,2025-10-24,Master,3,200.9,2611.7000000000003,Web,HT-04,Los Angeles,No,13,870.57
+BK-0530,Richard Moody,2025-09-11,2025-09-16,Standard,2,129.5,647.5,Direct,HT-02,Cancun,Yes,5,323.75
+BK-0531,Alexandria Mcdowell,2025-10-20,2025-10-24,Standard,4,129.5,518.0,Web,HT-02,Cancun,Yes,4,129.5
+BK-0532,Mrs. Sabrina Galloway DDS,2025-09-12,2025-09-24,Standard,2,129.5,1554.0,Phone,HT-04,Los Angeles,No,12,777.0
+BK-0533,Clayton Anderson,2025-08-14,2025-08-20,Junior,1,173.6,1041.6,Travel Agency,HT-05,Punta Cana,Yes,6,1041.6
+BK-0534,Angela Johnson,2025-03-21,2025-04-04,Standard,2,129.5,1813.0,Web,HT-04,Los Angeles,Yes,14,906.5
+BK-0535,James Miller,2025-04-14,2025-04-28,Master,1,200.9,2812.6,Web,HT-01,Miami,Yes,14,2812.6
+BK-0536,Anthony Wyatt,2025-06-11,2025-06-12,Master,4,200.9,200.9,Direct,HT-04,Los Angeles,Yes,1,50.22
+BK-0537,Cindy Weaver,2025-06-04,2025-06-12,Master,3,200.9,1607.2,Web,HT-01,Miami,No,8,535.73
+BK-0538,Samuel Petersen,2026-01-13,2026-01-27,Junior,1,173.6,2430.4,Travel Agency,HT-05,Punta Cana,Yes,14,2430.4
+BK-0539,Michelle Edwards,2025-03-21,2025-03-26,Standard,3,129.5,647.5,Phone,HT-04,Los Angeles,Yes,5,215.83
+BK-0540,Ernest Roth II,2026-01-22,2026-02-04,Junior,1,173.6,2256.8,Web,HT-05,Punta Cana,No,13,2256.8
+BK-0541,Robert Allen,2026-01-21,2026-01-22,Junior,3,173.6,173.6,Phone,HT-03,Dubai,No,1,57.87
+BK-0542,Allison Maxwell,2026-02-03,2026-02-09,Junior,4,173.6,1041.6,Web,HT-05,Punta Cana,No,6,260.4
+BK-0543,Andrew Castillo,2025-09-11,2025-09-22,Master,2,200.9,2209.9,Travel Agency,HT-02,Cancun,No,11,1104.95
+BK-0544,James Rivera,2025-03-19,2025-03-31,Junior,1,173.6,2083.2,Web,HT-02,Cancun,Yes,12,2083.2
+BK-0545,Leonard Williams,2025-08-14,2025-08-16,Junior,3,173.6,347.2,Phone,HT-01,Miami,No,2,115.73
+BK-0546,Mary French,2025-10-11,2025-10-13,Junior,2,173.6,347.2,Web,HT-05,Punta Cana,No,2,173.6
+BK-0547,Shannon Stevens,2025-11-03,2025-11-14,Junior,1,173.6,1909.6,Web,HT-02,Cancun,No,11,1909.6
+BK-0548,Scott Joyce,2025-05-10,2025-05-21,Master,4,200.9,2209.9,Travel Agency,HT-05,Punta Cana,No,11,552.48
+BK-0549,Amy Chambers DDS,2025-04-28,2025-05-02,Master,4,200.9,803.6,Phone,HT-03,Dubai,No,4,200.9
+BK-0550,Joseph Fox,2025-04-24,2025-05-07,Master,3,200.9,2611.7000000000003,Direct,HT-03,Dubai,No,13,870.57
+BK-0551,Aaron Lopez,2025-11-01,2025-11-05,Junior,3,173.6,694.4,Travel Agency,HT-01,Miami,Yes,4,231.47
+BK-0552,Erik Walter,2025-06-07,2025-06-16,Standard,1,129.5,1165.5,Travel Agency,HT-03,Dubai,Yes,9,1165.5
+BK-0553,Jennifer Norton,2025-06-29,2025-07-04,Master,2,200.9,1004.5,Direct,HT-02,Cancun,Yes,5,502.25
+BK-0554,Vanessa Hunt,2025-09-10,2025-09-14,Standard,3,129.5,518.0,Phone,HT-01,Miami,Yes,4,172.67
+BK-0555,Deanna Luna,2025-09-15,2025-09-26,Junior,4,173.6,1909.6,Travel Agency,HT-05,Punta Cana,No,11,477.4
+BK-0556,Lori Rodriguez,2025-07-19,2025-07-26,Master,2,200.9,1406.3,Phone,HT-04,Los Angeles,No,7,703.15
+BK-0557,Tonya Farrell,2026-01-03,2026-01-13,Standard,1,129.5,1295.0,Direct,HT-04,Los Angeles,No,10,1295.0
+BK-0558,Melanie Stafford,2025-09-02,2025-09-08,Junior,3,173.6,1041.6,Direct,HT-04,Los Angeles,No,6,347.2
+BK-0559,Robert Kane,2025-05-31,2025-06-03,Junior,1,173.6,520.8,Phone,HT-01,Miami,No,3,520.8
+BK-0560,Michael Barnett,2025-09-07,2025-09-20,Junior,1,173.6,2256.8,Travel Agency,HT-01,Miami,Yes,13,2256.8
+BK-0561,Laura Weaver,2026-01-13,2026-01-24,Standard,1,129.5,1424.5,Web,HT-05,Punta Cana,Yes,11,1424.5
+BK-0562,Sean Campbell,2025-06-02,2025-06-12,Junior,1,173.6,1736.0,Direct,HT-03,Dubai,Yes,10,1736.0
+BK-0563,Sharon Mason,2025-04-10,2025-04-11,Junior,4,173.6,173.6,Direct,HT-02,Cancun,Yes,1,43.4
+BK-0564,Mitchell Foster,2025-06-02,2025-06-14,Master,3,200.9,2410.8,Direct,HT-02,Cancun,No,12,803.6
+BK-0565,Benjamin Greene,2026-02-22,2026-03-05,Master,1,200.9,2209.9,Travel Agency,HT-02,Cancun,No,11,2209.9
+BK-0566,Jennifer Taylor,2026-02-23,2026-02-26,Junior,2,173.6,520.8,Phone,HT-05,Punta Cana,No,3,260.4
+BK-0567,Stephen Jones,2025-07-01,2025-07-05,Standard,3,129.5,518.0,Travel Agency,HT-02,Cancun,No,4,172.67
+BK-0568,Melanie Ruiz,2025-04-30,2025-05-08,Standard,1,129.5,1036.0,Phone,HT-01,Miami,No,8,1036.0
+BK-0569,Travis Smith,2025-07-02,2025-07-12,Standard,3,129.5,1295.0,Web,HT-03,Dubai,Yes,10,431.67
+BK-0570,Hannah Walsh,2025-10-07,2025-10-15,Junior,3,173.6,1388.8,Phone,HT-02,Cancun,Yes,8,462.93
+BK-0571,Denise Rodriguez,2025-10-06,2025-10-16,Standard,3,129.5,1295.0,Direct,HT-01,Miami,Yes,10,431.67
+BK-0572,Anna Brown,2025-04-11,2025-04-15,Standard,4,129.5,518.0,Web,HT-02,Cancun,No,4,129.5
+BK-0573,Cassandra Schaefer,2025-04-20,2025-04-27,Junior,3,173.6,1215.2,Web,HT-02,Cancun,No,7,405.07
+BK-0574,Rodney Rogers,2026-02-06,2026-02-18,Junior,1,173.6,2083.2,Travel Agency,HT-04,Los Angeles,No,12,2083.2
+BK-0575,Katrina Scott,2025-11-04,2025-11-05,Junior,1,173.6,173.6,Direct,HT-03,Dubai,Yes,1,173.6
+BK-0576,Donald Hall,2025-12-11,2025-12-25,Junior,3,173.6,2430.4,Direct,HT-04,Los Angeles,Yes,14,810.13
+BK-0577,Timothy Cervantes,2025-09-22,2025-10-05,Standard,3,129.5,1683.5,Phone,HT-03,Dubai,Yes,13,561.17
+BK-0578,Clayton Garcia,2025-08-27,2025-09-02,Master,2,200.9,1205.4,Web,HT-05,Punta Cana,No,6,602.7
+BK-0579,Joann Chavez,2025-06-27,2025-06-29,Master,4,200.9,401.8,Web,HT-02,Cancun,Yes,2,100.45
+BK-0580,Jennifer Townsend,2025-11-28,2025-12-07,Master,3,200.9,1808.1,Web,HT-05,Punta Cana,No,9,602.7
+BK-0581,Alicia Williams,2026-01-08,2026-01-19,Junior,3,173.6,1909.6,Web,HT-03,Dubai,Yes,11,636.53
+BK-0582,Joseph Jefferson,2026-03-03,2026-03-15,Junior,4,173.6,2083.2,Web,HT-05,Punta Cana,Yes,12,520.8
+BK-0583,Shelby Bates,2025-12-18,2025-12-30,Master,2,200.9,2410.8,Direct,HT-02,Cancun,No,12,1205.4
+BK-0584,Alexis Schneider,2025-12-17,2025-12-24,Junior,1,173.6,1215.2,Direct,HT-03,Dubai,No,7,1215.2
+BK-0585,Sarah Lowery,2025-06-28,2025-07-03,Junior,2,173.6,868.0,Direct,HT-01,Miami,Yes,5,434.0
+BK-0586,David Cook,2026-03-19,2026-03-31,Junior,2,173.6,2083.2,Web,HT-02,Cancun,Yes,12,1041.6
+BK-0587,Dr. Stephen Cook DDS,2025-07-09,2025-07-13,Master,1,200.9,803.6,Web,HT-03,Dubai,Yes,4,803.6
+BK-0588,James White,2025-05-29,2025-06-12,Master,2,200.9,2812.6,Travel Agency,HT-05,Punta Cana,Yes,14,1406.3
+BK-0589,Andrew Williams,2026-03-08,2026-03-14,Junior,3,173.6,1041.6,Travel Agency,HT-05,Punta Cana,No,6,347.2
+BK-0590,Mitchell Williams,2025-10-31,2025-11-08,Junior,4,173.6,1388.8,Web,HT-03,Dubai,Yes,8,347.2
+BK-0591,Alan Thomas,2025-09-14,2025-09-23,Junior,4,173.6,1562.4,Travel Agency,HT-05,Punta Cana,No,9,390.6
+BK-0592,Robert Joseph,2025-08-03,2025-08-08,Standard,1,129.5,647.5,Travel Agency,HT-01,Miami,Yes,5,647.5
+BK-0593,Taylor Cole,2025-06-29,2025-07-13,Master,1,200.9,2812.6,Phone,HT-05,Punta Cana,Yes,14,2812.6
+BK-0594,Heidi Avila,2025-09-26,2025-09-28,Master,4,200.9,401.8,Travel Agency,HT-04,Los Angeles,No,2,100.45
+BK-0595,Elizabeth Stewart,2025-11-04,2025-11-17,Standard,3,129.5,1683.5,Direct,HT-05,Punta Cana,No,13,561.17
+BK-0596,Sharon Thomas,2025-08-19,2025-08-30,Junior,4,173.6,1909.6,Travel Agency,HT-03,Dubai,No,11,477.4
+BK-0597,Zachary Fuentes,2026-03-02,2026-03-09,Master,3,200.9,1406.3,Direct,HT-03,Dubai,No,7,468.77
+BK-0598,James Hardy,2025-06-26,2025-07-07,Junior,4,173.6,1909.6,Web,HT-02,Cancun,No,11,477.4
+BK-0599,Theresa Mendoza,2025-12-27,2026-01-07,Standard,4,129.5,1424.5,Phone,HT-05,Punta Cana,No,11,356.12
+BK-0600,Jason Gould,2025-03-21,2025-03-30,Junior,4,173.6,1562.4,Travel Agency,HT-04,Los Angeles,No,9,390.6
+BK-0601,Tammy Mcdonald,2025-04-15,2025-04-29,Master,2,200.9,2812.6,Phone,HT-02,Cancun,No,14,1406.3
+BK-0602,John Roth,2025-09-30,2025-10-03,Junior,4,173.6,520.8,Phone,HT-01,Miami,Yes,3,130.2
+BK-0603,Eric Kirk,2025-09-16,2025-09-21,Standard,3,129.5,647.5,Web,HT-05,Punta Cana,No,5,215.83
+BK-0604,Amanda Johnson,2025-09-24,2025-10-07,Master,3,200.9,2611.7000000000003,Phone,HT-01,Miami,No,13,870.57
+BK-0605,Mary Barrett,2025-12-20,2025-12-31,Junior,3,173.6,1909.6,Phone,HT-02,Cancun,No,11,636.53
+BK-0606,Mr. Michael Powell,2025-05-22,2025-05-29,Master,4,200.9,1406.3,Travel Agency,HT-04,Los Angeles,No,7,351.58
+BK-0607,Brandy Cardenas,2025-06-18,2025-06-21,Standard,2,129.5,388.5,Phone,HT-01,Miami,No,3,194.25
+BK-0608,William Ford,2026-02-13,2026-02-19,Standard,1,129.5,777.0,Web,HT-03,Dubai,Yes,6,777.0
+BK-0609,Elizabeth Mendez,2025-07-29,2025-07-30,Standard,3,129.5,129.5,Travel Agency,HT-01,Miami,No,1,43.17
+BK-0610,Jerry Pineda,2025-08-18,2025-08-21,Standard,4,129.5,388.5,Web,HT-03,Dubai,Yes,3,97.12
+BK-0611,Lauren Bautista,2026-03-16,2026-03-23,Junior,2,173.6,1215.2,Travel Agency,HT-04,Los Angeles,No,7,607.6
+BK-0612,Susan Matthews,2025-08-06,2025-08-09,Standard,1,129.5,388.5,Travel Agency,HT-03,Dubai,Yes,3,388.5
+BK-0613,Scott Velez,2025-06-07,2025-06-17,Master,2,200.9,2009.0,Direct,HT-04,Los Angeles,No,10,1004.5
+BK-0614,Susan Smith,2025-07-24,2025-07-26,Standard,2,129.5,259.0,Phone,HT-02,Cancun,No,2,129.5
+BK-0615,Angela Henderson,2026-02-02,2026-02-10,Standard,4,129.5,1036.0,Direct,HT-01,Miami,Yes,8,259.0
+BK-0616,Sandra Jimenez,2026-03-12,2026-03-21,Junior,4,173.6,1562.4,Phone,HT-02,Cancun,Yes,9,390.6
+BK-0617,Janet Williams,2025-05-17,2025-05-23,Standard,4,129.5,777.0,Direct,HT-04,Los Angeles,No,6,194.25
+BK-0618,Alexis Williams,2025-10-17,2025-10-20,Master,4,200.9,602.7,Web,HT-02,Cancun,Yes,3,150.68
+BK-0619,David Watson,2025-10-30,2025-11-13,Standard,1,129.5,1813.0,Direct,HT-05,Punta Cana,Yes,14,1813.0
+BK-0620,Amanda Logan,2025-05-06,2025-05-14,Junior,2,173.6,1388.8,Web,HT-02,Cancun,Yes,8,694.4
+BK-0621,Robert Torres,2026-02-10,2026-02-22,Junior,4,173.6,2083.2,Direct,HT-03,Dubai,No,12,520.8
+BK-0622,Jacqueline Arias,2025-10-03,2025-10-05,Standard,2,129.5,259.0,Direct,HT-05,Punta Cana,Yes,2,129.5
+BK-0623,Crystal Wilson,2025-06-24,2025-06-30,Master,2,200.9,1205.4,Web,HT-05,Punta Cana,No,6,602.7
+BK-0624,Michelle Ellis,2025-05-31,2025-06-05,Standard,1,129.5,647.5,Phone,HT-04,Los Angeles,Yes,5,647.5
+BK-0625,Jacqueline Tyler,2025-05-14,2025-05-24,Junior,2,173.6,1736.0,Direct,HT-05,Punta Cana,Yes,10,868.0
+BK-0626,Dana Perez,2025-06-08,2025-06-20,Standard,2,129.5,1554.0,Direct,HT-05,Punta Cana,No,12,777.0
+BK-0627,Sara Burton,2025-04-19,2025-04-30,Master,3,200.9,2209.9,Travel Agency,HT-03,Dubai,No,11,736.63
+BK-0628,William Ortiz,2025-10-12,2025-10-14,Standard,3,129.5,259.0,Phone,HT-05,Punta Cana,Yes,2,86.33
+BK-0629,Sandra Hunt,2026-02-08,2026-02-13,Standard,4,129.5,647.5,Travel Agency,HT-04,Los Angeles,Yes,5,161.88
+BK-0630,Emily Johnson,2025-06-01,2025-06-08,Master,1,200.9,1406.3,Travel Agency,HT-03,Dubai,Yes,7,1406.3
+BK-0631,Jack Alvarez,2025-06-12,2025-06-22,Master,2,200.9,2009.0,Direct,HT-03,Dubai,Yes,10,1004.5
+BK-0632,Jonathan Berry,2025-08-19,2025-08-29,Standard,2,129.5,1295.0,Web,HT-04,Los Angeles,Yes,10,647.5
+BK-0633,Kelly Luna,2025-03-21,2025-04-03,Master,1,200.9,2611.7000000000003,Travel Agency,HT-03,Dubai,Yes,13,2611.7
+BK-0634,Matthew Johnston Jr.,2025-06-14,2025-06-15,Standard,4,129.5,129.5,Travel Agency,HT-03,Dubai,No,1,32.38
+BK-0635,Joshua Gillespie,2025-08-30,2025-09-10,Standard,4,129.5,1424.5,Travel Agency,HT-05,Punta Cana,Yes,11,356.12
+BK-0636,Dr. Steven Bryant,2025-07-31,2025-08-12,Junior,1,173.6,2083.2,Web,HT-03,Dubai,Yes,12,2083.2
+BK-0637,Katie Thomas,2025-04-21,2025-05-02,Junior,3,173.6,1909.6,Travel Agency,HT-03,Dubai,No,11,636.53
+BK-0638,Sarah Peters,2025-06-23,2025-07-01,Standard,1,129.5,1036.0,Web,HT-04,Los Angeles,Yes,8,1036.0
+BK-0639,Scott Lawson,2025-10-11,2025-10-12,Junior,1,173.6,173.6,Travel Agency,HT-05,Punta Cana,No,1,173.6
+BK-0640,Justin Gonzalez,2025-04-15,2025-04-21,Junior,2,173.6,1041.6,Web,HT-04,Los Angeles,No,6,520.8
+BK-0641,Ashley Richardson,2025-11-04,2025-11-06,Standard,1,129.5,259.0,Web,HT-03,Dubai,No,2,259.0
+BK-0642,Michele Wright,2025-06-10,2025-06-19,Standard,3,129.5,1165.5,Web,HT-01,Miami,Yes,9,388.5
+BK-0643,Justin Gonzalez,2025-06-10,2025-06-17,Standard,4,129.5,906.5,Travel Agency,HT-04,Los Angeles,Yes,7,226.62
+BK-0644,Sarah Bailey,2026-02-26,2026-03-05,Standard,2,129.5,906.5,Phone,HT-03,Dubai,No,7,453.25
+BK-0645,Kerry Huerta,2025-11-10,2025-11-24,Master,3,200.9,2812.6,Phone,HT-01,Miami,Yes,14,937.53
+BK-0646,Joseph Carey,2025-05-10,2025-05-18,Junior,3,173.6,1388.8,Phone,HT-02,Cancun,Yes,8,462.93
+BK-0647,Jason Sanders,2026-03-04,2026-03-07,Standard,2,129.5,388.5,Web,HT-01,Miami,No,3,194.25
+BK-0648,Sophia Simpson,2026-01-05,2026-01-13,Junior,2,173.6,1388.8,Direct,HT-04,Los Angeles,Yes,8,694.4
+BK-0649,Jennifer Ellis,2026-01-01,2026-01-05,Standard,1,129.5,518.0,Phone,HT-03,Dubai,No,4,518.0
+BK-0650,Catherine Martin,2026-01-19,2026-01-28,Standard,2,129.5,1165.5,Direct,HT-04,Los Angeles,Yes,9,582.75
+BK-0651,Brian Weber,2025-05-11,2025-05-16,Junior,2,173.6,868.0,Web,HT-04,Los Angeles,Yes,5,434.0
+BK-0652,Danielle Payne,2025-03-28,2025-03-29,Master,3,200.9,200.9,Travel Agency,HT-05,Punta Cana,Yes,1,66.97
+BK-0653,Craig Moore,2026-01-25,2026-02-02,Standard,4,129.5,1036.0,Direct,HT-01,Miami,Yes,8,259.0
+BK-0654,Laura Nicholson,2025-12-10,2025-12-12,Standard,2,129.5,259.0,Phone,HT-05,Punta Cana,No,2,129.5
+BK-0655,Russell Larson,2025-09-13,2025-09-15,Master,2,200.9,401.8,Travel Agency,HT-02,Cancun,Yes,2,200.9
+BK-0656,Briana Cain,2025-05-23,2025-05-31,Standard,4,129.5,1036.0,Phone,HT-03,Dubai,No,8,259.0
+BK-0657,Patricia Washington,2025-04-17,2025-04-20,Standard,1,129.5,388.5,Phone,HT-02,Cancun,Yes,3,388.5
+BK-0658,William Douglas,2025-04-03,2025-04-10,Junior,4,173.6,1215.2,Direct,HT-02,Cancun,No,7,303.8
+BK-0659,Brittney Ashley,2025-10-30,2025-11-11,Junior,3,173.6,2083.2,Web,HT-04,Los Angeles,No,12,694.4
+BK-0660,Sean Walls,2025-07-05,2025-07-12,Standard,3,129.5,906.5,Phone,HT-04,Los Angeles,No,7,302.17
+BK-0661,Cheyenne Brewer,2025-09-29,2025-10-02,Standard,4,129.5,388.5,Travel Agency,HT-05,Punta Cana,No,3,97.12
+BK-0662,Richard Boyd,2025-10-09,2025-10-14,Master,4,200.9,1004.5,Phone,HT-05,Punta Cana,No,5,251.12
+BK-0663,Samuel Murray,2026-01-14,2026-01-15,Master,4,200.9,200.9,Direct,HT-04,Los Angeles,Yes,1,50.22
+BK-0664,Wesley Nielsen,2025-06-04,2025-06-18,Master,2,200.9,2812.6,Phone,HT-01,Miami,No,14,1406.3
+BK-0665,Steven Espinoza,2025-09-08,2025-09-09,Standard,4,129.5,129.5,Web,HT-04,Los Angeles,Yes,1,32.38
+BK-0666,Nicholas Turner,2025-10-29,2025-11-09,Junior,3,173.6,1909.6,Web,HT-04,Los Angeles,No,11,636.53
+BK-0667,James Brown,2025-05-03,2025-05-05,Standard,2,129.5,259.0,Direct,HT-05,Punta Cana,No,2,129.5
+BK-0668,Anthony Figueroa,2026-02-03,2026-02-15,Standard,1,129.5,1554.0,Web,HT-01,Miami,Yes,12,1554.0
+BK-0669,Eric Crosby,2025-05-26,2025-06-01,Standard,3,129.5,777.0,Direct,HT-02,Cancun,No,6,259.0
+BK-0670,Danielle Chapman,2025-12-05,2025-12-07,Standard,1,129.5,259.0,Direct,HT-02,Cancun,Yes,2,259.0
+BK-0671,Corey Wilson,2025-05-20,2025-05-28,Junior,3,173.6,1388.8,Travel Agency,HT-05,Punta Cana,Yes,8,462.93
+BK-0672,Emily Miller,2025-04-05,2025-04-07,Junior,3,173.6,347.2,Phone,HT-02,Cancun,Yes,2,115.73
+BK-0673,Julia Snow,2026-01-16,2026-01-24,Standard,2,129.5,1036.0,Direct,HT-05,Punta Cana,Yes,8,518.0
+BK-0674,Craig Fisher,2025-05-13,2025-05-25,Junior,4,173.6,2083.2,Direct,HT-02,Cancun,Yes,12,520.8
+BK-0675,Joseph Avila,2025-04-03,2025-04-15,Junior,4,173.6,2083.2,Direct,HT-03,Dubai,No,12,520.8
+BK-0676,Calvin Robinson,2025-11-09,2025-11-23,Master,2,200.9,2812.6,Direct,HT-01,Miami,Yes,14,1406.3
+BK-0677,Jesus Greene,2025-09-10,2025-09-19,Junior,3,173.6,1562.4,Travel Agency,HT-01,Miami,Yes,9,520.8
+BK-0678,Natalie Hensley,2025-07-18,2025-07-25,Junior,2,173.6,1215.2,Web,HT-01,Miami,Yes,7,607.6
+BK-0679,Rachel Levine,2025-05-14,2025-05-20,Master,4,200.9,1205.4,Direct,HT-04,Los Angeles,Yes,6,301.35
+BK-0680,Terry Hays,2025-06-21,2025-06-29,Junior,3,173.6,1388.8,Web,HT-04,Los Angeles,Yes,8,462.93
+BK-0681,Timothy Roman,2025-08-23,2025-09-05,Master,3,200.9,2611.7000000000003,Travel Agency,HT-02,Cancun,Yes,13,870.57
+BK-0682,Molly Faulkner,2026-01-20,2026-01-30,Master,2,200.9,2009.0,Direct,HT-03,Dubai,Yes,10,1004.5
+BK-0683,Adam Maxwell,2025-03-20,2025-03-28,Junior,4,173.6,1388.8,Direct,HT-01,Miami,No,8,347.2
+BK-0684,Aaron Edwards,2025-11-13,2025-11-24,Master,2,200.9,2209.9,Phone,HT-03,Dubai,Yes,11,1104.95
+BK-0685,Scott Gardner,2025-09-19,2025-09-21,Junior,4,173.6,347.2,Travel Agency,HT-02,Cancun,Yes,2,86.8
+BK-0686,Cynthia Johnson,2025-05-09,2025-05-13,Master,4,200.9,803.6,Web,HT-01,Miami,No,4,200.9
+BK-0687,Pedro Compton,2025-09-04,2025-09-06,Master,3,200.9,401.8,Direct,HT-04,Los Angeles,Yes,2,133.93
+BK-0688,Billy Newman,2025-06-07,2025-06-09,Junior,2,173.6,347.2,Direct,HT-01,Miami,Yes,2,173.6
+BK-0689,Brian Erickson,2025-07-30,2025-08-08,Master,3,200.9,1808.1,Direct,HT-01,Miami,Yes,9,602.7
+BK-0690,John Bryant,2025-09-06,2025-09-07,Standard,2,129.5,129.5,Direct,HT-04,Los Angeles,No,1,64.75
+BK-0691,Dr. Catherine Powell,2026-01-28,2026-02-01,Junior,3,173.6,694.4,Web,HT-05,Punta Cana,Yes,4,231.47
+BK-0692,Katherine Diaz,2025-09-20,2025-09-24,Standard,3,129.5,518.0,Web,HT-03,Dubai,Yes,4,172.67
+BK-0693,David Whitaker,2025-07-27,2025-08-06,Junior,3,173.6,1736.0,Direct,HT-03,Dubai,Yes,10,578.67
+BK-0694,Omar Mckay,2025-11-04,2025-11-15,Junior,2,173.6,1909.6,Phone,HT-04,Los Angeles,No,11,954.8
+BK-0695,Laura Boyer,2025-12-02,2025-12-05,Standard,3,129.5,388.5,Phone,HT-05,Punta Cana,Yes,3,129.5
+BK-0696,Sarah Salazar,2025-06-22,2025-06-25,Standard,2,129.5,388.5,Travel Agency,HT-02,Cancun,No,3,194.25
+BK-0697,Kayla Evans,2026-01-03,2026-01-04,Master,1,200.9,200.9,Phone,HT-03,Dubai,No,1,200.9
+BK-0698,Janice Peters,2026-02-10,2026-02-23,Junior,1,173.6,2256.8,Phone,HT-02,Cancun,No,13,2256.8
+BK-0699,Nicholas Hart,2025-12-19,2025-12-25,Standard,2,129.5,777.0,Web,HT-05,Punta Cana,Yes,6,388.5
+BK-0700,Ariel Burns,2026-01-04,2026-01-11,Master,4,200.9,1406.3,Travel Agency,HT-01,Miami,No,7,351.58
+BK-0701,Olivia Robertson,2026-01-28,2026-02-11,Junior,3,173.6,2430.4,Travel Agency,HT-04,Los Angeles,No,14,810.13
+BK-0702,Erin Brown,2025-08-20,2025-08-25,Standard,1,129.5,647.5,Travel Agency,HT-05,Punta Cana,Yes,5,647.5
+BK-0703,Linda Sullivan,2025-10-25,2025-11-06,Standard,4,129.5,1554.0,Web,HT-01,Miami,No,12,388.5
+BK-0704,Lucas Conley,2026-01-31,2026-02-11,Standard,1,129.5,1424.5,Direct,HT-01,Miami,Yes,11,1424.5
+BK-0705,Jeremy Williams,2025-04-14,2025-04-26,Junior,1,173.6,2083.2,Web,HT-05,Punta Cana,No,12,2083.2
+BK-0706,Tony Riley,2025-12-21,2025-12-24,Master,1,200.9,602.7,Travel Agency,HT-03,Dubai,Yes,3,602.7
+BK-0707,Sarah Dalton,2025-04-23,2025-04-27,Junior,4,173.6,694.4,Travel Agency,HT-02,Cancun,No,4,173.6
+BK-0708,Michelle Montes,2025-12-30,2026-01-13,Standard,4,129.5,1813.0,Phone,HT-02,Cancun,Yes,14,453.25
+BK-0709,Mark Stewart,2025-04-19,2025-04-22,Junior,1,173.6,520.8,Direct,HT-01,Miami,No,3,520.8
+BK-0710,Tracy Wright,2026-02-10,2026-02-11,Junior,2,173.6,173.6,Phone,HT-04,Los Angeles,No,1,86.8
+BK-0711,Leon Ross,2026-03-15,2026-03-24,Master,2,200.9,1808.1,Travel Agency,HT-05,Punta Cana,Yes,9,904.05
+BK-0712,Michelle Moore,2025-11-16,2025-11-25,Junior,1,173.6,1562.4,Direct,HT-05,Punta Cana,No,9,1562.4
+BK-0713,Taylor Wiggins,2025-08-05,2025-08-08,Standard,3,129.5,388.5,Direct,HT-02,Cancun,No,3,129.5
+BK-0714,Andrew Gutierrez,2025-09-28,2025-10-10,Master,3,200.9,2410.8,Web,HT-04,Los Angeles,No,12,803.6
+BK-0715,Hannah Sloan,2025-10-07,2025-10-14,Standard,1,129.5,906.5,Phone,HT-02,Cancun,No,7,906.5
+BK-0716,Darrell Santiago,2026-02-11,2026-02-15,Junior,2,173.6,694.4,Web,HT-01,Miami,No,4,347.2
+BK-0717,Robert Hall,2025-03-30,2025-04-08,Standard,4,129.5,1165.5,Travel Agency,HT-01,Miami,No,9,291.38
+BK-0718,Thomas Miller,2025-09-30,2025-10-11,Standard,4,129.5,1424.5,Web,HT-05,Punta Cana,No,11,356.12
+BK-0719,Sheila Wiley,2025-04-15,2025-04-21,Master,4,200.9,1205.4,Phone,HT-04,Los Angeles,Yes,6,301.35
+BK-0720,Rebecca Christensen,2026-02-12,2026-02-22,Junior,1,173.6,1736.0,Direct,HT-03,Dubai,Yes,10,1736.0
+BK-0721,Jesse Lambert,2026-01-09,2026-01-13,Master,3,200.9,803.6,Phone,HT-02,Cancun,No,4,267.87
+BK-0722,Gregory Jacobs,2025-12-13,2025-12-20,Standard,1,129.5,906.5,Direct,HT-01,Miami,No,7,906.5
+BK-0723,Rebecca Steele,2025-09-04,2025-09-18,Master,4,200.9,2812.6,Phone,HT-02,Cancun,No,14,703.15
+BK-0724,Sergio Moore,2025-10-20,2025-10-22,Master,3,200.9,401.8,Travel Agency,HT-03,Dubai,No,2,133.93
+BK-0725,Ebony Nunez,2026-02-07,2026-02-10,Master,1,200.9,602.7,Web,HT-03,Dubai,No,3,602.7
+BK-0726,Kristina Anderson,2025-07-21,2025-08-01,Master,4,200.9,2209.9,Web,HT-02,Cancun,Yes,11,552.48
+BK-0727,Cassandra Gordon,2025-11-18,2025-11-28,Master,3,200.9,2009.0,Travel Agency,HT-01,Miami,No,10,669.67
+BK-0728,Shelby Cantrell,2025-07-11,2025-07-17,Master,2,200.9,1205.4,Direct,HT-05,Punta Cana,No,6,602.7
+BK-0729,Nicole Mann,2026-01-17,2026-01-26,Standard,1,129.5,1165.5,Phone,HT-04,Los Angeles,Yes,9,1165.5
+BK-0730,Micheal Warner,2026-01-21,2026-01-25,Standard,3,129.5,518.0,Direct,HT-04,Los Angeles,No,4,172.67
+BK-0731,Christopher Pierce,2025-12-24,2025-12-25,Master,2,200.9,200.9,Direct,HT-05,Punta Cana,Yes,1,100.45
+BK-0732,Jennifer Chen,2025-09-05,2025-09-16,Master,2,200.9,2209.9,Direct,HT-01,Miami,No,11,1104.95
+BK-0733,Sheila White,2026-03-15,2026-03-18,Junior,3,173.6,520.8,Travel Agency,HT-04,Los Angeles,Yes,3,173.6
+BK-0734,Jerome Duffy,2025-07-11,2025-07-18,Master,4,200.9,1406.3,Direct,HT-02,Cancun,No,7,351.58
+BK-0735,Rebecca Morrison,2025-06-06,2025-06-17,Standard,1,129.5,1424.5,Direct,HT-02,Cancun,Yes,11,1424.5
+BK-0736,Mr. Daniel Mcguire DDS,2025-09-26,2025-10-04,Standard,2,129.5,1036.0,Web,HT-03,Dubai,Yes,8,518.0
+BK-0737,Dr. Roy Hall,2025-10-11,2025-10-14,Standard,3,129.5,388.5,Web,HT-04,Los Angeles,Yes,3,129.5
+BK-0738,Ronald Sosa,2025-04-23,2025-04-24,Standard,4,129.5,129.5,Direct,HT-05,Punta Cana,Yes,1,32.38
+BK-0739,Julia Fuentes,2025-08-11,2025-08-16,Master,3,200.9,1004.5,Travel Agency,HT-01,Miami,Yes,5,334.83
+BK-0740,Jennifer Lopez,2025-10-28,2025-11-04,Junior,2,173.6,1215.2,Phone,HT-02,Cancun,No,7,607.6
+BK-0741,Kristie Gonzalez,2025-09-23,2025-09-24,Master,2,200.9,200.9,Phone,HT-03,Dubai,Yes,1,100.45
+BK-0742,Brian Rowe,2026-02-04,2026-02-12,Junior,3,173.6,1388.8,Web,HT-03,Dubai,No,8,462.93
+BK-0743,Tracy Lambert,2026-01-07,2026-01-14,Junior,3,173.6,1215.2,Direct,HT-05,Punta Cana,Yes,7,405.07
+BK-0744,Norma Bauer,2025-05-31,2025-06-07,Master,4,200.9,1406.3,Phone,HT-01,Miami,Yes,7,351.58
+BK-0745,Joseph Phillips,2025-08-01,2025-08-06,Master,3,200.9,1004.5,Web,HT-01,Miami,No,5,334.83
+BK-0746,Kelli Hunt,2025-10-19,2025-10-21,Junior,1,173.6,347.2,Direct,HT-05,Punta Cana,Yes,2,347.2
+BK-0747,Jerry Walker,2025-10-08,2025-10-14,Standard,4,129.5,777.0,Phone,HT-02,Cancun,No,6,194.25
+BK-0748,Johnny Hinton,2025-05-31,2025-06-09,Master,2,200.9,1808.1,Web,HT-05,Punta Cana,Yes,9,904.05
+BK-0749,James Moore,2026-02-18,2026-02-20,Junior,1,173.6,347.2,Direct,HT-01,Miami,No,2,347.2
+BK-0750,Nathan Peters,2026-03-16,2026-03-18,Standard,1,129.5,259.0,Phone,HT-02,Cancun,Yes,2,259.0
+BK-0751,Johnny Farrell,2026-03-02,2026-03-07,Master,3,200.9,1004.5,Direct,HT-02,Cancun,Yes,5,334.83
+BK-0752,Joseph James,2025-09-02,2025-09-08,Standard,2,129.5,777.0,Direct,HT-03,Dubai,Yes,6,388.5
+BK-0753,Gregory Abbott,2026-03-05,2026-03-09,Standard,1,129.5,518.0,Direct,HT-01,Miami,Yes,4,518.0
+BK-0754,Jill Cummings,2025-06-18,2025-06-19,Junior,3,173.6,173.6,Web,HT-03,Dubai,Yes,1,57.87
+BK-0755,Robert Shaw,2026-01-13,2026-01-23,Standard,4,129.5,1295.0,Travel Agency,HT-04,Los Angeles,Yes,10,323.75
+BK-0756,Lauren Wilson,2025-10-17,2025-10-19,Master,4,200.9,401.8,Web,HT-02,Cancun,No,2,100.45
+BK-0757,Dana Spencer,2025-07-05,2025-07-09,Standard,3,129.5,518.0,Phone,HT-05,Punta Cana,Yes,4,172.67
+BK-0758,Joshua Lynch,2025-08-11,2025-08-16,Junior,4,173.6,868.0,Web,HT-01,Miami,Yes,5,217.0
+BK-0759,Evelyn Larsen,2025-09-29,2025-10-03,Master,3,200.9,803.6,Web,HT-01,Miami,No,4,267.87
+BK-0760,Stephanie Berger,2025-09-02,2025-09-14,Standard,4,129.5,1554.0,Travel Agency,HT-05,Punta Cana,No,12,388.5
+BK-0761,Michelle Moran,2025-06-04,2025-06-17,Junior,4,173.6,2256.8,Web,HT-01,Miami,No,13,564.2
+BK-0762,Jacob Lucas,2025-10-29,2025-11-08,Standard,2,129.5,1295.0,Phone,HT-03,Dubai,Yes,10,647.5
+BK-0763,Donna Ramsey,2025-09-28,2025-10-06,Standard,1,129.5,1036.0,Web,HT-03,Dubai,No,8,1036.0
+BK-0764,Carla Hill,2025-06-05,2025-06-16,Standard,3,129.5,1424.5,Web,HT-05,Punta Cana,Yes,11,474.83
+BK-0765,Daniel Bryant,2025-06-10,2025-06-20,Junior,2,173.6,1736.0,Direct,HT-02,Cancun,No,10,868.0
+BK-0766,Michelle Li,2025-10-04,2025-10-15,Standard,4,129.5,1424.5,Web,HT-05,Punta Cana,No,11,356.12
+BK-0767,Robin Garcia,2026-03-10,2026-03-18,Master,4,200.9,1607.2,Web,HT-04,Los Angeles,Yes,8,401.8
+BK-0768,Keith Mcdaniel,2025-12-30,2026-01-12,Master,4,200.9,2611.7000000000003,Direct,HT-01,Miami,Yes,13,652.93
+BK-0769,Antonio Nelson,2025-11-27,2025-12-08,Standard,4,129.5,1424.5,Direct,HT-03,Dubai,Yes,11,356.12
+BK-0770,Dr. Debra Molina DVM,2026-02-07,2026-02-09,Standard,1,129.5,259.0,Web,HT-05,Punta Cana,No,2,259.0
+BK-0771,Ashley Montes,2025-06-27,2025-07-07,Standard,1,129.5,1295.0,Travel Agency,HT-05,Punta Cana,No,10,1295.0
+BK-0772,Ashley Vega,2026-01-17,2026-01-23,Junior,1,173.6,1041.6,Direct,HT-04,Los Angeles,No,6,1041.6
+BK-0773,George Castro,2025-10-22,2025-10-26,Junior,4,173.6,694.4,Phone,HT-05,Punta Cana,No,4,173.6
+BK-0774,Carlos Christensen,2026-02-06,2026-02-20,Junior,2,173.6,2430.4,Web,HT-04,Los Angeles,Yes,14,1215.2
+BK-0775,Christopher Wood,2025-05-17,2025-05-26,Standard,3,129.5,1165.5,Phone,HT-02,Cancun,Yes,9,388.5
+BK-0776,Valerie Howard,2025-06-13,2025-06-27,Junior,2,173.6,2430.4,Travel Agency,HT-02,Cancun,No,14,1215.2
+BK-0777,Denise Franklin,2026-02-12,2026-02-17,Junior,4,173.6,868.0,Direct,HT-01,Miami,No,5,217.0
+BK-0778,William Short,2025-12-26,2025-12-30,Junior,3,173.6,694.4,Web,HT-05,Punta Cana,Yes,4,231.47
+BK-0779,Katie Franco,2026-02-19,2026-03-05,Master,2,200.9,2812.6,Phone,HT-01,Miami,Yes,14,1406.3
+BK-0780,Jason Jackson,2025-03-30,2025-04-10,Master,4,200.9,2209.9,Travel Agency,HT-01,Miami,Yes,11,552.48
+BK-0781,Angel Richardson,2026-01-29,2026-02-09,Junior,4,173.6,1909.6,Travel Agency,HT-04,Los Angeles,Yes,11,477.4
+BK-0782,Eric Hanson,2025-10-01,2025-10-02,Master,1,200.9,200.9,Web,HT-05,Punta Cana,Yes,1,200.9
+BK-0783,Matthew Lin,2025-08-07,2025-08-12,Master,1,200.9,1004.5,Phone,HT-05,Punta Cana,No,5,1004.5
+BK-0784,Thomas Davis,2025-12-20,2025-12-21,Standard,4,129.5,129.5,Phone,HT-03,Dubai,Yes,1,32.38
+BK-0785,Erika Hernandez,2025-07-03,2025-07-13,Master,1,200.9,2009.0,Phone,HT-02,Cancun,Yes,10,2009.0
+BK-0786,Jason Pearson,2026-01-31,2026-02-01,Master,1,200.9,200.9,Phone,HT-01,Miami,No,1,200.9
+BK-0787,Victoria Ramsey,2025-08-07,2025-08-17,Standard,1,129.5,1295.0,Phone,HT-05,Punta Cana,No,10,1295.0
+BK-0788,Brandon Parker,2025-07-20,2025-08-01,Standard,2,129.5,1554.0,Phone,HT-05,Punta Cana,No,12,777.0
+BK-0789,Blake Johnson,2025-09-19,2025-09-28,Standard,1,129.5,1165.5,Direct,HT-01,Miami,No,9,1165.5
+BK-0790,James Williams,2026-01-30,2026-02-02,Junior,4,173.6,520.8,Web,HT-01,Miami,No,3,130.2
+BK-0791,Samantha Hughes,2025-12-27,2026-01-07,Junior,2,173.6,1909.6,Phone,HT-02,Cancun,Yes,11,954.8
+BK-0792,Dawn Allen,2025-05-22,2025-05-24,Standard,4,129.5,259.0,Direct,HT-01,Miami,Yes,2,64.75
+BK-0793,Jesse Blackburn,2025-11-08,2025-11-13,Standard,2,129.5,647.5,Travel Agency,HT-05,Punta Cana,No,5,323.75
+BK-0794,Tonya Smith,2025-06-06,2025-06-19,Standard,3,129.5,1683.5,Direct,HT-04,Los Angeles,Yes,13,561.17
+BK-0795,Robert Thomas,2025-12-29,2026-01-02,Master,1,200.9,803.6,Travel Agency,HT-03,Dubai,No,4,803.6
+BK-0796,Maria Smith,2025-08-19,2025-08-26,Junior,3,173.6,1215.2,Travel Agency,HT-05,Punta Cana,Yes,7,405.07
+BK-0797,Jeffrey Smith,2025-10-24,2025-11-03,Master,3,200.9,2009.0,Phone,HT-01,Miami,Yes,10,669.67
+BK-0798,Dennis Lawrence,2025-06-07,2025-06-12,Junior,3,173.6,868.0,Phone,HT-02,Cancun,No,5,289.33
+BK-0799,David Hill,2025-05-02,2025-05-14,Standard,2,129.5,1554.0,Travel Agency,HT-04,Los Angeles,Yes,12,777.0
+BK-0800,Carl Ferguson,2025-12-22,2025-12-27,Junior,4,173.6,868.0,Phone,HT-02,Cancun,Yes,5,217.0
+BK-0801,Jeremy Brown,2026-03-07,2026-03-19,Standard,4,129.5,1554.0,Travel Agency,HT-03,Dubai,No,12,388.5
+BK-0802,Rachel Copeland,2025-10-08,2025-10-18,Standard,3,129.5,1295.0,Web,HT-03,Dubai,No,10,431.67
+BK-0803,Lindsey Alvarez,2025-12-10,2025-12-24,Junior,1,173.6,2430.4,Travel Agency,HT-01,Miami,Yes,14,2430.4
+BK-0804,Kimberly Harris,2025-11-29,2025-12-08,Master,3,200.9,1808.1,Direct,HT-02,Cancun,Yes,9,602.7
+BK-0805,Richard Cox,2025-11-27,2025-12-04,Junior,3,173.6,1215.2,Phone,HT-02,Cancun,No,7,405.07
+BK-0806,Lori Cardenas,2026-01-14,2026-01-20,Junior,1,173.6,1041.6,Travel Agency,HT-03,Dubai,No,6,1041.6
+BK-0807,Karina Anderson,2026-01-15,2026-01-23,Junior,3,173.6,1388.8,Travel Agency,HT-03,Dubai,No,8,462.93
+BK-0808,Sheena Kennedy,2025-10-22,2025-10-29,Standard,2,129.5,906.5,Web,HT-01,Miami,Yes,7,453.25
+BK-0809,Stephanie Phillips,2025-05-26,2025-06-05,Master,2,200.9,2009.0,Direct,HT-01,Miami,No,10,1004.5
+BK-0810,Samantha Russell,2025-08-18,2025-08-31,Junior,4,173.6,2256.8,Travel Agency,HT-04,Los Angeles,No,13,564.2
+BK-0811,Abigail Brown,2026-02-16,2026-02-26,Junior,4,173.6,1736.0,Web,HT-04,Los Angeles,No,10,434.0
+BK-0812,Sarah Hughes,2025-08-24,2025-09-06,Master,3,200.9,2611.7000000000003,Travel Agency,HT-01,Miami,No,13,870.57
+BK-0813,Alexander Wall,2026-02-08,2026-02-18,Standard,4,129.5,1295.0,Web,HT-03,Dubai,Yes,10,323.75
+BK-0814,April Elliott,2025-04-28,2025-05-01,Master,1,200.9,602.7,Travel Agency,HT-05,Punta Cana,Yes,3,602.7
+BK-0815,Henry Sanchez,2025-04-26,2025-05-02,Junior,2,173.6,1041.6,Web,HT-04,Los Angeles,No,6,520.8
+BK-0816,Melissa Simmons,2025-04-24,2025-05-01,Standard,1,129.5,906.5,Web,HT-04,Los Angeles,No,7,906.5
+BK-0817,Tracey Barker,2026-02-07,2026-02-08,Junior,4,173.6,173.6,Web,HT-03,Dubai,Yes,1,43.4
+BK-0818,Thomas Reid,2025-04-16,2025-04-28,Standard,3,129.5,1554.0,Phone,HT-05,Punta Cana,Yes,12,518.0
+BK-0819,Bryan Torres,2025-03-22,2025-03-27,Junior,3,173.6,868.0,Web,HT-05,Punta Cana,Yes,5,289.33
+BK-0820,Andrea Burnett,2025-09-25,2025-10-08,Master,1,200.9,2611.7000000000003,Phone,HT-03,Dubai,No,13,2611.7
+BK-0821,Amy Roach,2025-05-01,2025-05-09,Junior,4,173.6,1388.8,Direct,HT-01,Miami,No,8,347.2
+BK-0822,Amanda Winters,2025-06-19,2025-06-27,Junior,2,173.6,1388.8,Direct,HT-02,Cancun,No,8,694.4
+BK-0823,Jose Mcgee,2025-08-25,2025-08-31,Master,4,200.9,1205.4,Travel Agency,HT-02,Cancun,No,6,301.35
+BK-0824,Nancy Douglas,2026-02-22,2026-03-03,Master,1,200.9,1808.1,Direct,HT-03,Dubai,Yes,9,1808.1
+BK-0825,Anna Velasquez,2025-05-26,2025-06-06,Master,3,200.9,2209.9,Direct,HT-04,Los Angeles,Yes,11,736.63
+BK-0826,Luis Mcgrath,2025-11-27,2025-12-08,Master,1,200.9,2209.9,Phone,HT-05,Punta Cana,No,11,2209.9
+BK-0827,Pamela Johnson,2025-05-09,2025-05-16,Master,1,200.9,1406.3,Phone,HT-04,Los Angeles,No,7,1406.3
+BK-0828,Joseph Nguyen,2025-12-05,2025-12-10,Standard,2,129.5,647.5,Web,HT-04,Los Angeles,No,5,323.75
+BK-0829,Brittney Sanders,2025-03-26,2025-04-09,Master,3,200.9,2812.6,Web,HT-01,Miami,No,14,937.53
+BK-0830,Shannon Flores,2025-06-13,2025-06-16,Master,4,200.9,602.7,Direct,HT-02,Cancun,No,3,150.68
+BK-0831,Lee Sanchez,2025-11-19,2025-11-30,Junior,3,173.6,1909.6,Web,HT-04,Los Angeles,No,11,636.53
+BK-0832,Donald Jimenez,2025-11-11,2025-11-18,Standard,2,129.5,906.5,Web,HT-05,Punta Cana,No,7,453.25
+BK-0833,Adam Patel,2025-06-27,2025-07-07,Standard,1,129.5,1295.0,Direct,HT-02,Cancun,No,10,1295.0
+BK-0834,Emily Montoya,2025-11-06,2025-11-13,Master,1,200.9,1406.3,Phone,HT-04,Los Angeles,No,7,1406.3
+BK-0835,Brooke Nguyen,2025-03-30,2025-04-08,Junior,2,173.6,1562.4,Travel Agency,HT-03,Dubai,No,9,781.2
+BK-0836,Thomas Sandoval,2025-05-24,2025-06-05,Junior,2,173.6,2083.2,Travel Agency,HT-01,Miami,Yes,12,1041.6
+BK-0837,Jennifer Hogan,2025-07-03,2025-07-04,Standard,2,129.5,129.5,Web,HT-03,Dubai,No,1,64.75
+BK-0838,Andrea Boyd,2025-04-02,2025-04-10,Standard,3,129.5,1036.0,Web,HT-02,Cancun,No,8,345.33
+BK-0839,Nicole Williams,2025-10-09,2025-10-19,Master,4,200.9,2009.0,Travel Agency,HT-01,Miami,Yes,10,502.25
+BK-0840,Sabrina Young,2025-10-14,2025-10-21,Master,1,200.9,1406.3,Direct,HT-01,Miami,No,7,1406.3
+BK-0841,Matthew Lee,2025-12-04,2025-12-17,Standard,1,129.5,1683.5,Web,HT-03,Dubai,Yes,13,1683.5
+BK-0842,Joseph Oconnor,2025-09-06,2025-09-11,Junior,3,173.6,868.0,Phone,HT-04,Los Angeles,Yes,5,289.33
+BK-0843,Ryan Dunlap,2025-09-26,2025-09-30,Standard,4,129.5,518.0,Web,HT-01,Miami,Yes,4,129.5
+BK-0844,Angela Burns,2025-11-19,2025-11-30,Master,3,200.9,2209.9,Phone,HT-04,Los Angeles,No,11,736.63
+BK-0845,Nancy Fry,2025-11-05,2025-11-17,Master,1,200.9,2410.8,Web,HT-01,Miami,No,12,2410.8
+BK-0846,Bryan Rodriguez,2025-06-17,2025-06-18,Standard,3,129.5,129.5,Direct,HT-04,Los Angeles,Yes,1,43.17
+BK-0847,Daniel Miller,2025-10-16,2025-10-18,Standard,1,129.5,259.0,Phone,HT-01,Miami,No,2,259.0
+BK-0848,Ryan Wright,2025-08-13,2025-08-19,Master,1,200.9,1205.4,Web,HT-05,Punta Cana,Yes,6,1205.4
+BK-0849,Steven Morales,2025-08-31,2025-09-14,Standard,4,129.5,1813.0,Phone,HT-02,Cancun,No,14,453.25
+BK-0850,Alejandro Murillo,2026-03-04,2026-03-16,Standard,1,129.5,1554.0,Direct,HT-01,Miami,No,12,1554.0
+BK-0851,David Williams,2025-11-17,2025-11-29,Junior,2,173.6,2083.2,Web,HT-05,Punta Cana,No,12,1041.6
+BK-0852,David Peterson,2026-03-06,2026-03-18,Master,1,200.9,2410.8,Web,HT-02,Cancun,Yes,12,2410.8
+BK-0853,Kristie Conner,2025-08-26,2025-09-02,Standard,4,129.5,906.5,Phone,HT-03,Dubai,No,7,226.62
+BK-0854,Randy May,2025-03-26,2025-03-30,Junior,2,173.6,694.4,Direct,HT-01,Miami,No,4,347.2
+BK-0855,Juan Jackson,2025-03-23,2025-04-04,Standard,3,129.5,1554.0,Direct,HT-02,Cancun,Yes,12,518.0
+BK-0856,Mark James,2026-01-17,2026-01-19,Master,2,200.9,401.8,Phone,HT-01,Miami,No,2,200.9
+BK-0857,Deborah Davis,2025-04-19,2025-04-26,Master,3,200.9,1406.3,Phone,HT-03,Dubai,Yes,7,468.77
+BK-0858,Mr. Ryan Manning,2025-10-16,2025-10-28,Master,4,200.9,2410.8,Web,HT-02,Cancun,No,12,602.7
+BK-0859,Michael Tapia,2025-04-04,2025-04-16,Standard,2,129.5,1554.0,Travel Agency,HT-01,Miami,No,12,777.0
+BK-0860,Jacob Dixon,2025-12-16,2025-12-20,Junior,3,173.6,694.4,Direct,HT-05,Punta Cana,No,4,231.47
+BK-0861,Marcus Wright,2025-04-01,2025-04-13,Standard,3,129.5,1554.0,Web,HT-04,Los Angeles,No,12,518.0
+BK-0862,Leah English,2025-06-21,2025-06-27,Standard,1,129.5,777.0,Phone,HT-03,Dubai,Yes,6,777.0
+BK-0863,Joseph Castillo,2025-04-17,2025-04-29,Standard,3,129.5,1554.0,Direct,HT-02,Cancun,No,12,518.0
+BK-0864,Amanda Lucas,2025-10-31,2025-11-09,Master,1,200.9,1808.1,Travel Agency,HT-01,Miami,No,9,1808.1
+BK-0865,Kelly Mitchell,2025-07-23,2025-07-30,Standard,2,129.5,906.5,Phone,HT-01,Miami,No,7,453.25
+BK-0866,Larry Norris,2025-09-08,2025-09-19,Junior,2,173.6,1909.6,Direct,HT-05,Punta Cana,Yes,11,954.8
+BK-0867,Sonya Torres,2025-05-26,2025-05-28,Junior,2,173.6,347.2,Web,HT-03,Dubai,Yes,2,173.6
+BK-0868,Luis Bell,2026-02-14,2026-02-21,Junior,3,173.6,1215.2,Web,HT-05,Punta Cana,Yes,7,405.07
+BK-0869,Eric Elliott,2025-09-15,2025-09-21,Junior,1,173.6,1041.6,Web,HT-02,Cancun,Yes,6,1041.6
+BK-0870,Loretta Hernandez,2025-05-11,2025-05-20,Junior,1,173.6,1562.4,Web,HT-05,Punta Cana,Yes,9,1562.4
+BK-0871,Rachel Moore,2025-09-10,2025-09-20,Master,2,200.9,2009.0,Web,HT-05,Punta Cana,Yes,10,1004.5
+BK-0872,Brian Smith,2025-03-31,2025-04-13,Standard,1,129.5,1683.5,Web,HT-02,Cancun,Yes,13,1683.5
+BK-0873,Theodore Mcgrath,2025-05-09,2025-05-16,Master,3,200.9,1406.3,Web,HT-05,Punta Cana,No,7,468.77
+BK-0874,Kayla Craig,2025-06-05,2025-06-19,Standard,4,129.5,1813.0,Phone,HT-05,Punta Cana,No,14,453.25
+BK-0875,Matthew Bennett,2025-08-10,2025-08-13,Master,2,200.9,602.7,Web,HT-03,Dubai,No,3,301.35
+BK-0876,Carla Gonzalez,2025-12-07,2025-12-09,Junior,4,173.6,347.2,Direct,HT-05,Punta Cana,No,2,86.8
+BK-0877,Amanda Bonilla,2025-06-02,2025-06-03,Junior,4,173.6,173.6,Direct,HT-02,Cancun,Yes,1,43.4
+BK-0878,Anthony Flores,2025-07-02,2025-07-16,Standard,2,129.5,1813.0,Direct,HT-01,Miami,Yes,14,906.5
+BK-0879,Michael Kennedy,2025-10-14,2025-10-24,Junior,4,173.6,1736.0,Phone,HT-04,Los Angeles,No,10,434.0
+BK-0880,Richard Morales,2026-03-18,2026-03-19,Standard,3,129.5,129.5,Travel Agency,HT-03,Dubai,No,1,43.17
+BK-0881,Kimberly Kelly,2026-01-05,2026-01-11,Standard,3,129.5,777.0,Phone,HT-03,Dubai,No,6,259.0
+BK-0882,Christian Acosta,2025-12-27,2026-01-01,Junior,1,173.6,868.0,Web,HT-02,Cancun,Yes,5,868.0
+BK-0883,Jordan Alvarez,2025-07-28,2025-08-02,Standard,1,129.5,647.5,Travel Agency,HT-04,Los Angeles,Yes,5,647.5
+BK-0884,Carrie Johnson,2026-02-14,2026-02-19,Junior,3,173.6,868.0,Travel Agency,HT-02,Cancun,No,5,289.33
+BK-0885,Cody Martinez,2025-04-01,2025-04-14,Master,4,200.9,2611.7000000000003,Travel Agency,HT-05,Punta Cana,No,13,652.93
+BK-0886,Jessica Beasley,2025-06-03,2025-06-13,Junior,2,173.6,1736.0,Travel Agency,HT-03,Dubai,No,10,868.0
+BK-0887,Jason Perez,2025-03-20,2025-03-27,Master,2,200.9,1406.3,Web,HT-03,Dubai,No,7,703.15
+BK-0888,Robert Lee,2025-10-08,2025-10-19,Junior,4,173.6,1909.6,Phone,HT-02,Cancun,No,11,477.4
+BK-0889,Christine Smith,2025-12-05,2025-12-06,Master,4,200.9,200.9,Web,HT-05,Punta Cana,Yes,1,50.22
+BK-0890,Sierra White,2025-08-24,2025-08-28,Master,2,200.9,803.6,Travel Agency,HT-05,Punta Cana,Yes,4,401.8
+BK-0891,Carrie Carlson,2025-04-19,2025-04-23,Junior,4,173.6,694.4,Direct,HT-02,Cancun,Yes,4,173.6
+BK-0892,Bradley Lewis,2025-11-16,2025-11-28,Standard,4,129.5,1554.0,Travel Agency,HT-05,Punta Cana,No,12,388.5
+BK-0893,John Rodriguez,2026-02-26,2026-03-10,Standard,4,129.5,1554.0,Phone,HT-03,Dubai,Yes,12,388.5
+BK-0894,Mr. Bobby Stephenson,2025-04-21,2025-04-28,Standard,4,129.5,906.5,Direct,HT-03,Dubai,No,7,226.62
+BK-0895,Scott Fletcher,2025-09-28,2025-10-06,Master,3,200.9,1607.2,Travel Agency,HT-01,Miami,Yes,8,535.73
+BK-0896,April Petersen,2025-08-29,2025-09-12,Junior,4,173.6,2430.4,Web,HT-02,Cancun,Yes,14,607.6
+BK-0897,Taylor Thompson,2025-08-16,2025-08-26,Junior,2,173.6,1736.0,Direct,HT-04,Los Angeles,Yes,10,868.0
+BK-0898,Lori Kelly,2026-02-25,2026-03-09,Master,3,200.9,2410.8,Web,HT-02,Cancun,No,12,803.6
+BK-0899,Luis Guzman,2025-08-11,2025-08-15,Junior,4,173.6,694.4,Direct,HT-01,Miami,No,4,173.6
+BK-0900,Annette Cannon,2025-09-28,2025-10-10,Master,1,200.9,2410.8,Web,HT-03,Dubai,No,12,2410.8
+BK-0901,Megan Richard,2025-11-07,2025-11-18,Master,4,200.9,2209.9,Travel Agency,HT-05,Punta Cana,No,11,552.48
+BK-0902,Douglas Mcdonald,2025-10-04,2025-10-08,Standard,1,129.5,518.0,Phone,HT-01,Miami,Yes,4,518.0
+BK-0903,Misty Wood,2025-05-25,2025-06-05,Junior,1,173.6,1909.6,Phone,HT-04,Los Angeles,Yes,11,1909.6
+BK-0904,Heather Wheeler,2025-08-04,2025-08-07,Standard,4,129.5,388.5,Phone,HT-01,Miami,No,3,97.12
+BK-0905,Melissa Hall,2025-05-06,2025-05-13,Junior,2,173.6,1215.2,Travel Agency,HT-05,Punta Cana,No,7,607.6
+BK-0906,John Mccoy,2025-06-24,2025-07-08,Master,4,200.9,2812.6,Direct,HT-02,Cancun,Yes,14,703.15
+BK-0907,Karen Dixon,2025-04-05,2025-04-09,Standard,3,129.5,518.0,Travel Agency,HT-03,Dubai,Yes,4,172.67
+BK-0908,John Bentley Jr.,2025-05-19,2025-05-27,Master,3,200.9,1607.2,Direct,HT-04,Los Angeles,No,8,535.73
+BK-0909,Zachary Jones,2026-02-17,2026-02-20,Master,3,200.9,602.7,Direct,HT-04,Los Angeles,Yes,3,200.9
+BK-0910,Caleb Romero,2025-04-06,2025-04-09,Junior,2,173.6,520.8,Travel Agency,HT-01,Miami,Yes,3,260.4
+BK-0911,Samantha Brown,2026-03-11,2026-03-16,Standard,1,129.5,647.5,Direct,HT-02,Cancun,Yes,5,647.5
+BK-0912,Sonya Davis,2026-02-20,2026-02-24,Standard,2,129.5,518.0,Web,HT-01,Miami,Yes,4,259.0
+BK-0913,Jeremy Carroll,2026-01-16,2026-01-20,Standard,4,129.5,518.0,Direct,HT-03,Dubai,No,4,129.5
+BK-0914,Patrick Simmons,2025-09-07,2025-09-09,Standard,4,129.5,259.0,Travel Agency,HT-05,Punta Cana,Yes,2,64.75
+BK-0915,Christine Jones,2025-03-24,2025-04-05,Junior,2,173.6,2083.2,Phone,HT-02,Cancun,Yes,12,1041.6
+BK-0916,Kimberly Oliver,2025-06-06,2025-06-10,Master,2,200.9,803.6,Web,HT-01,Miami,Yes,4,401.8
+BK-0917,Cynthia Jones,2025-03-24,2025-04-05,Junior,4,173.6,2083.2,Travel Agency,HT-03,Dubai,No,12,520.8
+BK-0918,Taylor Miller,2025-05-15,2025-05-16,Standard,4,129.5,129.5,Web,HT-02,Cancun,Yes,1,32.38
+BK-0919,Dr. Audrey Smith DVM,2025-11-29,2025-12-13,Junior,1,173.6,2430.4,Web,HT-03,Dubai,Yes,14,2430.4
+BK-0920,Joseph Sherman,2025-04-11,2025-04-24,Junior,4,173.6,2256.8,Direct,HT-04,Los Angeles,Yes,13,564.2
+BK-0921,Alexandra Matthews,2026-03-13,2026-03-25,Junior,2,173.6,2083.2,Travel Agency,HT-02,Cancun,No,12,1041.6
+BK-0922,Faith Hansen,2025-08-06,2025-08-09,Master,2,200.9,602.7,Direct,HT-01,Miami,No,3,301.35
+BK-0923,Heather Johnson,2025-04-23,2025-05-06,Master,4,200.9,2611.7000000000003,Web,HT-03,Dubai,No,13,652.93
+BK-0924,Jill Burton,2025-09-19,2025-09-28,Standard,1,129.5,1165.5,Web,HT-03,Dubai,Yes,9,1165.5
+BK-0925,Melissa Walker,2025-06-22,2025-06-30,Junior,1,173.6,1388.8,Direct,HT-03,Dubai,Yes,8,1388.8
+BK-0926,Christopher Evans,2025-09-16,2025-09-30,Standard,2,129.5,1813.0,Phone,HT-03,Dubai,Yes,14,906.5
+BK-0927,Douglas Berry,2026-02-02,2026-02-14,Standard,3,129.5,1554.0,Direct,HT-04,Los Angeles,No,12,518.0
+BK-0928,Ashley Love,2025-09-09,2025-09-13,Master,2,200.9,803.6,Travel Agency,HT-03,Dubai,Yes,4,401.8
+BK-0929,Justin Barnes,2025-06-28,2025-07-10,Master,4,200.9,2410.8,Phone,HT-04,Los Angeles,No,12,602.7
+BK-0930,Steven Banks,2025-11-15,2025-11-26,Master,1,200.9,2209.9,Web,HT-02,Cancun,No,11,2209.9
+BK-0931,Makayla Patterson,2025-09-08,2025-09-16,Master,3,200.9,1607.2,Travel Agency,HT-02,Cancun,No,8,535.73
+BK-0932,Joanna Young,2026-03-11,2026-03-14,Standard,3,129.5,388.5,Direct,HT-02,Cancun,Yes,3,129.5
+BK-0933,Christopher Wilson,2025-03-26,2025-04-08,Standard,3,129.5,1683.5,Web,HT-01,Miami,No,13,561.17
+BK-0934,David Brown,2025-10-21,2025-11-04,Standard,2,129.5,1813.0,Direct,HT-02,Cancun,Yes,14,906.5
+BK-0935,Chase Sims,2025-09-24,2025-10-01,Standard,1,129.5,906.5,Travel Agency,HT-02,Cancun,Yes,7,906.5
+BK-0936,Kimberly Hansen,2025-08-20,2025-08-21,Junior,2,173.6,173.6,Direct,HT-02,Cancun,No,1,86.8
+BK-0937,Matthew Brown,2026-02-08,2026-02-09,Standard,4,129.5,129.5,Phone,HT-01,Miami,Yes,1,32.38
+BK-0938,Alexis Romero,2025-09-02,2025-09-04,Standard,4,129.5,259.0,Phone,HT-03,Dubai,No,2,64.75
+BK-0939,Amanda Ramos,2025-05-15,2025-05-21,Junior,4,173.6,1041.6,Web,HT-02,Cancun,Yes,6,260.4
+BK-0940,David Garza,2025-07-21,2025-07-24,Standard,4,129.5,388.5,Travel Agency,HT-05,Punta Cana,No,3,97.12
+BK-0941,Anne Powell,2025-03-29,2025-03-31,Junior,2,173.6,347.2,Phone,HT-04,Los Angeles,Yes,2,173.6
+BK-0942,James Nguyen,2025-09-02,2025-09-10,Junior,4,173.6,1388.8,Travel Agency,HT-03,Dubai,Yes,8,347.2
+BK-0943,Carrie Perry,2025-06-13,2025-06-16,Junior,2,173.6,520.8,Travel Agency,HT-05,Punta Cana,Yes,3,260.4
+BK-0944,Alison Russo,2025-07-14,2025-07-19,Standard,1,129.5,647.5,Direct,HT-05,Punta Cana,No,5,647.5
+BK-0945,Mr. James Washington,2026-01-21,2026-01-25,Standard,3,129.5,518.0,Phone,HT-05,Punta Cana,Yes,4,172.67
+BK-0946,Rita Whitaker,2025-08-27,2025-09-08,Master,3,200.9,2410.8,Web,HT-05,Punta Cana,Yes,12,803.6
+BK-0947,Stephen Hart,2026-01-21,2026-01-26,Standard,3,129.5,647.5,Web,HT-04,Los Angeles,Yes,5,215.83
+BK-0948,Heather Lawson,2025-03-19,2025-03-26,Standard,1,129.5,906.5,Direct,HT-02,Cancun,Yes,7,906.5
+BK-0949,Nicole Schneider,2026-03-05,2026-03-09,Junior,3,173.6,694.4,Direct,HT-04,Los Angeles,No,4,231.47
+BK-0950,Dennis Henderson,2026-01-24,2026-01-31,Junior,4,173.6,1215.2,Direct,HT-05,Punta Cana,No,7,303.8
+BK-0951,Victoria Jackson,2025-09-23,2025-09-26,Master,3,200.9,602.7,Travel Agency,HT-02,Cancun,No,3,200.9
+BK-0952,Susan Horne,2025-11-20,2025-11-23,Standard,3,129.5,388.5,Travel Agency,HT-03,Dubai,Yes,3,129.5
+BK-0953,Diana Crawford,2026-01-16,2026-01-18,Standard,4,129.5,259.0,Phone,HT-04,Los Angeles,Yes,2,64.75
+BK-0954,Andrew Green,2025-10-21,2025-10-23,Standard,2,129.5,259.0,Travel Agency,HT-02,Cancun,Yes,2,129.5
+BK-0955,Robert Greene,2026-02-01,2026-02-12,Junior,4,173.6,1909.6,Phone,HT-02,Cancun,No,11,477.4
+BK-0956,Angelica Levine,2025-05-06,2025-05-19,Standard,1,129.5,1683.5,Phone,HT-03,Dubai,No,13,1683.5
+BK-0957,Alan Brown,2025-11-30,2025-12-05,Master,4,200.9,1004.5,Direct,HT-01,Miami,No,5,251.12
+BK-0958,Dr. John Moon MD,2025-05-16,2025-05-19,Junior,3,173.6,520.8,Web,HT-01,Miami,Yes,3,173.6
+BK-0959,Adam Poole,2025-04-10,2025-04-21,Junior,2,173.6,1909.6,Direct,HT-05,Punta Cana,No,11,954.8
+BK-0960,Adam Ray,2025-10-13,2025-10-17,Junior,1,173.6,694.4,Phone,HT-04,Los Angeles,No,4,694.4
+BK-0961,Jack Torres,2025-08-08,2025-08-10,Junior,4,173.6,347.2,Direct,HT-02,Cancun,Yes,2,86.8
+BK-0962,Nicole Wilson,2025-10-23,2025-10-24,Junior,3,173.6,173.6,Phone,HT-02,Cancun,No,1,57.87
+BK-0963,Brittney Phillips,2025-06-04,2025-06-10,Standard,1,129.5,777.0,Web,HT-02,Cancun,No,6,777.0
+BK-0964,Danielle Le,2025-08-02,2025-08-05,Junior,3,173.6,520.8,Direct,HT-01,Miami,No,3,173.6
+BK-0965,Robert Allen,2025-04-13,2025-04-15,Standard,2,129.5,259.0,Direct,HT-05,Punta Cana,No,2,129.5
+BK-0966,Angelica Miller,2025-04-29,2025-05-01,Master,3,200.9,401.8,Web,HT-04,Los Angeles,No,2,133.93
+BK-0967,Joseph Lewis,2025-04-24,2025-04-26,Master,3,200.9,401.8,Phone,HT-02,Cancun,No,2,133.93
+BK-0968,Brian Coffey,2026-03-17,2026-03-26,Junior,4,173.6,1562.4,Direct,HT-03,Dubai,No,9,390.6
+BK-0969,Amber Rodriguez,2025-04-14,2025-04-28,Standard,4,129.5,1813.0,Phone,HT-04,Los Angeles,No,14,453.25
+BK-0970,Anna Thompson,2025-11-13,2025-11-18,Master,2,200.9,1004.5,Web,HT-02,Cancun,Yes,5,502.25
+BK-0971,Amanda Powell,2025-07-20,2025-07-30,Standard,4,129.5,1295.0,Travel Agency,HT-04,Los Angeles,No,10,323.75
+BK-0972,Sharon Collins,2025-10-11,2025-10-16,Junior,4,173.6,868.0,Direct,HT-03,Dubai,Yes,5,217.0
+BK-0973,James Floyd,2025-11-19,2025-11-21,Master,3,200.9,401.8,Direct,HT-05,Punta Cana,Yes,2,133.93
+BK-0974,Michael Oliver,2025-09-26,2025-09-28,Junior,2,173.6,347.2,Travel Agency,HT-05,Punta Cana,Yes,2,173.6
+BK-0975,Sandra Johnson,2025-05-22,2025-05-24,Standard,4,129.5,259.0,Travel Agency,HT-01,Miami,Yes,2,64.75
+BK-0976,Evan Rowland,2025-09-04,2025-09-11,Master,3,200.9,1406.3,Direct,HT-01,Miami,No,7,468.77
+BK-0977,Sandra Ferguson,2025-08-17,2025-08-29,Master,3,200.9,2410.8,Travel Agency,HT-02,Cancun,No,12,803.6
+BK-0978,John Davis,2025-03-23,2025-04-03,Junior,1,173.6,1909.6,Travel Agency,HT-04,Los Angeles,Yes,11,1909.6
+BK-0979,Jimmy Wang,2026-02-26,2026-03-07,Standard,1,129.5,1165.5,Direct,HT-01,Miami,No,9,1165.5
+BK-0980,Kaitlin Ford,2026-03-12,2026-03-23,Junior,4,173.6,1909.6,Phone,HT-05,Punta Cana,No,11,477.4
+BK-0981,David Collins,2025-11-26,2025-11-30,Master,4,200.9,803.6,Direct,HT-04,Los Angeles,Yes,4,200.9
+BK-0982,Michael Taylor,2026-01-25,2026-02-04,Master,3,200.9,2009.0,Web,HT-04,Los Angeles,Yes,10,669.67
+BK-0983,Kimberly Morris,2025-07-04,2025-07-16,Master,4,200.9,2410.8,Direct,HT-01,Miami,Yes,12,602.7
+BK-0984,Christie Butler,2025-08-28,2025-09-02,Junior,2,173.6,868.0,Direct,HT-02,Cancun,Yes,5,434.0
+BK-0985,Lance Ball,2025-10-18,2025-10-29,Standard,2,129.5,1424.5,Phone,HT-05,Punta Cana,No,11,712.25
+BK-0986,Aaron Fleming,2025-12-01,2025-12-08,Junior,4,173.6,1215.2,Travel Agency,HT-02,Cancun,Yes,7,303.8
+BK-0987,Erika Burton,2025-06-18,2025-06-24,Junior,3,173.6,1041.6,Phone,HT-01,Miami,Yes,6,347.2
+BK-0988,Tyler Medina,2026-03-03,2026-03-12,Junior,2,173.6,1562.4,Phone,HT-02,Cancun,No,9,781.2
+BK-0989,Kathleen Walsh,2025-05-29,2025-06-05,Junior,3,173.6,1215.2,Direct,HT-05,Punta Cana,Yes,7,405.07
+BK-0990,Karen Tran,2026-01-31,2026-02-10,Junior,2,173.6,1736.0,Web,HT-04,Los Angeles,No,10,868.0
+BK-0991,Alexandra Harris,2025-08-02,2025-08-07,Standard,3,129.5,647.5,Web,HT-05,Punta Cana,No,5,215.83
+BK-0992,Patricia Williams,2026-02-16,2026-02-17,Junior,1,173.6,173.6,Direct,HT-01,Miami,No,1,173.6
+BK-0993,Catherine Lopez,2025-04-03,2025-04-05,Master,1,200.9,401.8,Travel Agency,HT-02,Cancun,Yes,2,401.8
+BK-0994,Lindsay Carter DDS,2026-03-01,2026-03-12,Master,4,200.9,2209.9,Direct,HT-02,Cancun,Yes,11,552.48
+BK-0995,Andrew Banks,2025-04-11,2025-04-25,Master,2,200.9,2812.6,Phone,HT-04,Los Angeles,Yes,14,1406.3
+BK-0996,Jamie Cook,2026-01-06,2026-01-09,Master,3,200.9,602.7,Phone,HT-01,Miami,No,3,200.9
+BK-0997,Shannon Fox,2025-06-23,2025-06-28,Junior,4,173.6,868.0,Travel Agency,HT-04,Los Angeles,Yes,5,217.0
+BK-0998,Jeffrey Carrillo,2026-02-26,2026-03-10,Standard,1,129.5,1554.0,Direct,HT-04,Los Angeles,No,12,1554.0
+BK-0999,Jennifer Sandoval,2025-08-20,2025-08-23,Standard,2,129.5,388.5,Direct,HT-04,Los Angeles,Yes,3,194.25
+BK-1000,Kayla Roman,2026-01-29,2026-02-03,Standard,2,129.5,647.5,Travel Agency,HT-05,Punta Cana,Yes,5,323.75
+BK-1001,Mark Adams,2026-02-03,2026-02-16,Master,2,200.9,2611.7000000000003,Phone,HT-03,Dubai,Yes,13,1305.85
+BK-1002,Anne Wilkinson,2025-08-05,2025-08-14,Master,1,200.9,1808.1,Web,HT-05,Punta Cana,No,9,1808.1
+BK-1003,Michelle Smith,2025-05-18,2025-05-31,Junior,3,173.6,2256.8,Direct,HT-02,Cancun,No,13,752.27
+BK-1004,Jason Alvarado,2025-09-17,2025-10-01,Junior,3,173.6,2430.4,Travel Agency,HT-03,Dubai,Yes,14,810.13
+BK-1005,Amanda Thornton DDS,2025-10-17,2025-10-22,Standard,4,129.5,647.5,Phone,HT-02,Cancun,Yes,5,161.88
+BK-1006,Paul Mccormick,2026-02-17,2026-02-21,Standard,3,129.5,518.0,Direct,HT-03,Dubai,Yes,4,172.67
+BK-1007,Tommy Chapman,2025-09-21,2025-09-29,Master,1,200.9,1607.2,Phone,HT-04,Los Angeles,Yes,8,1607.2
+BK-1008,Kristin Sanchez,2025-11-14,2025-11-28,Master,1,200.9,2812.6,Direct,HT-03,Dubai,No,14,2812.6
+BK-1009,Jennifer Jackson,2025-08-15,2025-08-27,Master,2,200.9,2410.8,Direct,HT-04,Los Angeles,Yes,12,1205.4
+BK-1010,Debra Hayes,2025-06-25,2025-07-05,Master,3,200.9,2009.0,Travel Agency,HT-04,Los Angeles,No,10,669.67
+BK-1011,Tommy Durham,2026-02-07,2026-02-08,Master,1,200.9,200.9,Phone,HT-03,Dubai,Yes,1,200.9
+BK-1012,Kathleen Anderson,2025-09-27,2025-09-30,Master,1,200.9,602.7,Direct,HT-03,Dubai,No,3,602.7
+BK-1013,Mark Phillips,2025-04-23,2025-05-03,Master,2,200.9,2009.0,Phone,HT-04,Los Angeles,Yes,10,1004.5
+BK-1014,Christopher Morrison,2025-05-15,2025-05-24,Standard,2,129.5,1165.5,Travel Agency,HT-02,Cancun,Yes,9,582.75
+BK-1015,Mikayla Anderson,2026-02-17,2026-03-02,Standard,1,129.5,1683.5,Web,HT-01,Miami,Yes,13,1683.5
+BK-1016,Bruce Mosley,2025-11-28,2025-11-29,Master,4,200.9,200.9,Phone,HT-04,Los Angeles,Yes,1,50.22
+BK-1017,Courtney Cummings,2025-08-30,2025-08-31,Junior,2,173.6,173.6,Phone,HT-03,Dubai,No,1,86.8
+BK-1018,David Pierce,2026-01-22,2026-01-26,Master,2,200.9,803.6,Direct,HT-05,Punta Cana,Yes,4,401.8
+BK-1019,Mark Floyd,2025-08-24,2025-08-27,Junior,2,173.6,520.8,Direct,HT-05,Punta Cana,No,3,260.4
+BK-1020,Katelyn Mendez,2025-05-13,2025-05-25,Standard,2,129.5,1554.0,Direct,HT-02,Cancun,Yes,12,777.0
+BK-1021,Carol Schmidt,2025-06-13,2025-06-18,Master,2,200.9,1004.5,Web,HT-03,Dubai,Yes,5,502.25
+BK-1022,Darryl Pena,2025-07-21,2025-07-22,Standard,3,129.5,129.5,Travel Agency,HT-05,Punta Cana,Yes,1,43.17
+BK-1023,Connor Henry,2025-08-14,2025-08-21,Standard,4,129.5,906.5,Phone,HT-04,Los Angeles,No,7,226.62
+BK-1024,Tiffany James,2025-10-31,2025-11-13,Junior,4,173.6,2256.8,Web,HT-03,Dubai,Yes,13,564.2
+BK-1025,Jose Gates,2025-10-25,2025-11-08,Master,1,200.9,2812.6,Travel Agency,HT-04,Los Angeles,Yes,14,2812.6
+BK-1026,Edward Phillips,2026-02-08,2026-02-15,Master,3,200.9,1406.3,Web,HT-03,Dubai,No,7,468.77
+BK-1027,Bryan Foster,2026-02-07,2026-02-12,Standard,3,129.5,647.5,Travel Agency,HT-02,Cancun,No,5,215.83
+BK-1028,Katie Taylor,2025-05-24,2025-05-28,Junior,2,173.6,694.4,Web,HT-02,Cancun,Yes,4,347.2
+BK-1029,Paul Rodriguez,2025-07-11,2025-07-12,Junior,4,173.6,173.6,Direct,HT-05,Punta Cana,Yes,1,43.4
+BK-1030,Heather Pena,2025-05-22,2025-06-05,Master,3,200.9,2812.6,Travel Agency,HT-05,Punta Cana,No,14,937.53
+BK-1031,Alison Smith,2025-08-28,2025-09-10,Junior,4,173.6,2256.8,Web,HT-02,Cancun,Yes,13,564.2
+BK-1032,Jeffrey Fowler,2025-12-26,2025-12-30,Junior,1,173.6,694.4,Phone,HT-02,Cancun,No,4,694.4
+BK-1033,Anne Macias,2026-01-07,2026-01-21,Junior,4,173.6,2430.4,Direct,HT-05,Punta Cana,Yes,14,607.6
+BK-1034,Laura Patel,2025-03-28,2025-04-11,Junior,2,173.6,2430.4,Web,HT-04,Los Angeles,No,14,1215.2
+BK-1035,Shannon Aguilar,2025-12-04,2025-12-13,Junior,4,173.6,1562.4,Direct,HT-04,Los Angeles,Yes,9,390.6
+BK-1036,Christine Thornton,2025-05-01,2025-05-14,Standard,1,129.5,1683.5,Phone,HT-01,Miami,Yes,13,1683.5
+BK-1037,Stephen Garcia,2026-01-14,2026-01-26,Junior,4,173.6,2083.2,Direct,HT-01,Miami,No,12,520.8
+BK-1038,Tiffany Pitts,2025-10-19,2025-10-26,Standard,4,129.5,906.5,Phone,HT-01,Miami,No,7,226.62
+BK-1039,Willie Evans,2025-09-26,2025-10-02,Junior,2,173.6,1041.6,Travel Agency,HT-05,Punta Cana,Yes,6,520.8
+BK-1040,Lynn Navarro,2025-10-17,2025-10-24,Junior,4,173.6,1215.2,Phone,HT-02,Cancun,Yes,7,303.8
+BK-1041,Tammy Griffin,2025-08-02,2025-08-08,Master,1,200.9,1205.4,Travel Agency,HT-03,Dubai,No,6,1205.4
+BK-1042,Rickey Morrison,2026-03-18,2026-03-29,Master,3,200.9,2209.9,Direct,HT-05,Punta Cana,No,11,736.63
+BK-1043,Jillian Davis,2025-07-07,2025-07-17,Junior,4,173.6,1736.0,Travel Agency,HT-04,Los Angeles,No,10,434.0
+BK-1044,Jennifer Pitts,2025-12-16,2025-12-26,Junior,1,173.6,1736.0,Web,HT-01,Miami,Yes,10,1736.0
+BK-1045,Michael Hamilton,2026-01-11,2026-01-13,Junior,1,173.6,347.2,Web,HT-03,Dubai,Yes,2,347.2
+BK-1046,Dakota Cummings,2025-05-11,2025-05-20,Master,3,200.9,1808.1,Direct,HT-03,Dubai,Yes,9,602.7
+BK-1047,Zachary Parks,2025-11-28,2025-12-06,Junior,2,173.6,1388.8,Travel Agency,HT-02,Cancun,No,8,694.4
+BK-1048,Jessica Kramer,2025-11-29,2025-12-05,Master,2,200.9,1205.4,Web,HT-04,Los Angeles,No,6,602.7
+BK-1049,Laura Sanders,2025-05-26,2025-06-06,Standard,2,129.5,1424.5,Travel Agency,HT-03,Dubai,Yes,11,712.25
+BK-1050,Rhonda Foster,2025-04-22,2025-05-06,Master,4,200.9,2812.6,Travel Agency,HT-04,Los Angeles,Yes,14,703.15
+BK-1051,Andrew Berger,2025-08-17,2025-08-19,Standard,2,129.5,259.0,Travel Agency,HT-03,Dubai,No,2,129.5
+BK-1052,Mindy Jackson,2026-01-22,2026-01-28,Master,2,200.9,1205.4,Web,HT-01,Miami,Yes,6,602.7
+BK-1053,Susan Martin,2026-01-12,2026-01-13,Standard,2,129.5,129.5,Direct,HT-02,Cancun,Yes,1,64.75
+BK-1054,Kelly Kelly,2026-02-16,2026-02-20,Standard,3,129.5,518.0,Web,HT-01,Miami,No,4,172.67
+BK-1055,Francisco Haney,2025-09-16,2025-09-29,Junior,3,173.6,2256.8,Travel Agency,HT-05,Punta Cana,Yes,13,752.27
+BK-1056,Frederick Moore,2025-04-07,2025-04-09,Master,1,200.9,401.8,Travel Agency,HT-05,Punta Cana,No,2,401.8
+BK-1057,William Frey,2026-01-15,2026-01-26,Master,1,200.9,2209.9,Phone,HT-01,Miami,No,11,2209.9
+BK-1058,Emily Perry,2025-12-21,2025-12-24,Junior,2,173.6,520.8,Travel Agency,HT-01,Miami,No,3,260.4
+BK-1059,Michael Williams,2025-08-10,2025-08-22,Junior,4,173.6,2083.2,Travel Agency,HT-03,Dubai,Yes,12,520.8
+BK-1060,Tonya Gonzalez,2025-04-12,2025-04-19,Junior,1,173.6,1215.2,Phone,HT-05,Punta Cana,No,7,1215.2
+BK-1061,Shannon Avery,2025-12-18,2026-01-01,Junior,4,173.6,2430.4,Phone,HT-05,Punta Cana,No,14,607.6
+BK-1062,Marcia Moore,2025-12-06,2025-12-11,Standard,4,129.5,647.5,Travel Agency,HT-05,Punta Cana,No,5,161.88
+BK-1063,Courtney Caldwell,2025-09-29,2025-10-02,Standard,3,129.5,388.5,Travel Agency,HT-02,Cancun,No,3,129.5
+BK-1064,Jacob Hall,2025-05-21,2025-05-23,Junior,4,173.6,347.2,Phone,HT-03,Dubai,Yes,2,86.8
+BK-1065,Victoria Johnson,2026-03-02,2026-03-08,Junior,2,173.6,1041.6,Phone,HT-02,Cancun,No,6,520.8
+BK-1066,Robert Rodriguez,2025-10-07,2025-10-10,Master,3,200.9,602.7,Phone,HT-01,Miami,Yes,3,200.9
+BK-1067,Kristen Bridges,2025-11-22,2025-12-03,Junior,4,173.6,1909.6,Phone,HT-03,Dubai,No,11,477.4
+BK-1068,Kathy Wiley,2025-12-19,2025-12-28,Junior,2,173.6,1562.4,Web,HT-02,Cancun,Yes,9,781.2
+BK-1069,Tina West,2025-05-06,2025-05-11,Master,2,200.9,1004.5,Travel Agency,HT-03,Dubai,Yes,5,502.25
+BK-1070,Carla Velasquez,2025-11-19,2025-12-01,Junior,1,173.6,2083.2,Direct,HT-04,Los Angeles,No,12,2083.2
+BK-1071,Kayla Flores,2025-08-06,2025-08-13,Standard,2,129.5,906.5,Phone,HT-02,Cancun,No,7,453.25
+BK-1072,Lindsey Smith,2026-01-29,2026-02-02,Junior,2,173.6,694.4,Travel Agency,HT-02,Cancun,No,4,347.2
+BK-1073,Susan Luna,2025-12-24,2025-12-27,Junior,1,173.6,520.8,Direct,HT-05,Punta Cana,Yes,3,520.8
+BK-1074,Melissa Johnson,2025-04-10,2025-04-11,Junior,1,173.6,173.6,Direct,HT-02,Cancun,No,1,173.6
+BK-1075,Kevin Marshall,2025-12-07,2025-12-11,Standard,3,129.5,518.0,Direct,HT-05,Punta Cana,No,4,172.67
+BK-1076,Laura Greer,2025-09-01,2025-09-10,Junior,4,173.6,1562.4,Phone,HT-03,Dubai,No,9,390.6
+BK-1077,Sandra Day,2025-10-12,2025-10-20,Master,4,200.9,1607.2,Travel Agency,HT-01,Miami,Yes,8,401.8
+BK-1078,Bryan Baker,2025-08-29,2025-09-02,Standard,4,129.5,518.0,Phone,HT-02,Cancun,Yes,4,129.5
+BK-1079,Kelly Taylor,2025-11-02,2025-11-09,Master,2,200.9,1406.3,Web,HT-01,Miami,No,7,703.15
+BK-1080,Laura Black,2025-10-20,2025-10-29,Standard,3,129.5,1165.5,Travel Agency,HT-04,Los Angeles,No,9,388.5
+BK-1081,Jeremy Greene,2025-10-22,2025-11-02,Master,3,200.9,2209.9,Phone,HT-03,Dubai,No,11,736.63
+BK-1082,Angelica Becker,2026-01-12,2026-01-17,Master,1,200.9,1004.5,Phone,HT-04,Los Angeles,Yes,5,1004.5
+BK-1083,Zachary Perry,2025-04-19,2025-04-26,Junior,3,173.6,1215.2,Web,HT-03,Dubai,Yes,7,405.07
+BK-1084,Yvonne Ortiz,2025-04-23,2025-05-02,Master,4,200.9,1808.1,Direct,HT-03,Dubai,Yes,9,452.02
+BK-1085,Kathryn Nunez,2025-08-28,2025-09-04,Junior,2,173.6,1215.2,Travel Agency,HT-03,Dubai,No,7,607.6
+BK-1086,Olivia Cherry,2026-02-10,2026-02-15,Master,4,200.9,1004.5,Phone,HT-04,Los Angeles,Yes,5,251.12
+BK-1087,Emily Gibbs,2026-01-02,2026-01-04,Junior,4,173.6,347.2,Web,HT-04,Los Angeles,No,2,86.8
+BK-1088,Michael Bryant,2025-08-31,2025-09-14,Master,3,200.9,2812.6,Travel Agency,HT-03,Dubai,No,14,937.53
+BK-1089,Sherry Wilson,2025-07-25,2025-07-28,Standard,3,129.5,388.5,Web,HT-02,Cancun,No,3,129.5
+BK-1090,Sarah Barnett DVM,2025-03-20,2025-03-21,Master,2,200.9,200.9,Travel Agency,HT-05,Punta Cana,Yes,1,100.45
+BK-1091,Allison Hanson,2025-12-30,2026-01-05,Junior,1,173.6,1041.6,Phone,HT-04,Los Angeles,Yes,6,1041.6
+BK-1092,Ryan White,2026-03-03,2026-03-04,Standard,3,129.5,129.5,Phone,HT-05,Punta Cana,Yes,1,43.17
+BK-1093,Erin Jones,2025-07-21,2025-07-24,Master,3,200.9,602.7,Web,HT-03,Dubai,Yes,3,200.9
+BK-1094,Amy King,2025-09-27,2025-09-28,Junior,4,173.6,173.6,Web,HT-01,Miami,No,1,43.4
+BK-1095,Joseph Holmes,2025-11-13,2025-11-25,Master,3,200.9,2410.8,Direct,HT-02,Cancun,Yes,12,803.6
+BK-1096,Felicia Beck,2025-04-13,2025-04-27,Standard,4,129.5,1813.0,Direct,HT-04,Los Angeles,Yes,14,453.25
+BK-1097,Nicholas Patel,2025-09-27,2025-10-03,Junior,4,173.6,1041.6,Web,HT-01,Miami,No,6,260.4
+BK-1098,Vincent Morrison,2025-08-18,2025-08-19,Junior,3,173.6,173.6,Direct,HT-05,Punta Cana,Yes,1,57.87
+BK-1099,Michael Day,2025-05-20,2025-05-27,Standard,4,129.5,906.5,Web,HT-03,Dubai,No,7,226.62
+BK-1100,Casey Mills,2025-05-15,2025-05-27,Standard,3,129.5,1554.0,Travel Agency,HT-02,Cancun,Yes,12,518.0
+BK-1101,Bernard Stark,2026-02-22,2026-02-27,Standard,2,129.5,647.5,Direct,HT-04,Los Angeles,No,5,323.75
+BK-1102,Jaime Moon,2025-05-29,2025-06-09,Master,4,200.9,2209.9,Phone,HT-05,Punta Cana,No,11,552.48
+BK-1103,William Marquez,2025-10-13,2025-10-26,Standard,4,129.5,1683.5,Travel Agency,HT-01,Miami,No,13,420.88
+BK-1104,Jeremy Jefferson PhD,2025-10-16,2025-10-24,Standard,1,129.5,1036.0,Travel Agency,HT-03,Dubai,Yes,8,1036.0
+BK-1105,Daryl Walters,2025-04-15,2025-04-28,Junior,2,173.6,2256.8,Phone,HT-03,Dubai,Yes,13,1128.4
+BK-1106,Katie Soto,2025-06-04,2025-06-11,Standard,4,129.5,906.5,Travel Agency,HT-02,Cancun,No,7,226.62
+BK-1107,Stephanie Walker,2025-07-19,2025-07-23,Standard,3,129.5,518.0,Direct,HT-05,Punta Cana,Yes,4,172.67
+BK-1108,Kylie Porter,2026-02-15,2026-02-18,Master,3,200.9,602.7,Direct,HT-04,Los Angeles,Yes,3,200.9
+BK-1109,Christopher Daniel,2026-03-14,2026-03-17,Master,4,200.9,602.7,Web,HT-05,Punta Cana,No,3,150.68
+BK-1110,Victoria Mccoy,2025-09-12,2025-09-18,Master,3,200.9,1205.4,Travel Agency,HT-04,Los Angeles,No,6,401.8
+BK-1111,David Bender,2025-06-25,2025-07-09,Junior,2,173.6,2430.4,Web,HT-03,Dubai,Yes,14,1215.2
+BK-1112,Mary Gonzalez,2025-06-05,2025-06-13,Master,2,200.9,1607.2,Travel Agency,HT-04,Los Angeles,No,8,803.6
+BK-1113,James Walker,2025-10-15,2025-10-20,Junior,4,173.6,868.0,Travel Agency,HT-05,Punta Cana,No,5,217.0
+BK-1114,Steven Nelson,2025-05-22,2025-06-01,Master,2,200.9,2009.0,Travel Agency,HT-01,Miami,Yes,10,1004.5
+BK-1115,William Smith,2025-03-22,2025-03-26,Junior,4,173.6,694.4,Travel Agency,HT-03,Dubai,No,4,173.6
+BK-1116,Jennifer Carter,2026-01-16,2026-01-28,Master,4,200.9,2410.8,Phone,HT-04,Los Angeles,Yes,12,602.7
+BK-1117,James Smith,2025-04-17,2025-04-24,Standard,1,129.5,906.5,Web,HT-03,Dubai,Yes,7,906.5
+BK-1118,Jeanette Hill,2026-02-15,2026-02-27,Junior,4,173.6,2083.2,Web,HT-05,Punta Cana,No,12,520.8
+BK-1119,Douglas Smith,2025-12-02,2025-12-14,Standard,3,129.5,1554.0,Travel Agency,HT-02,Cancun,Yes,12,518.0
+BK-1120,Kerry Cruz,2025-11-16,2025-11-28,Junior,2,173.6,2083.2,Web,HT-03,Dubai,Yes,12,1041.6
+BK-1121,David Frederick,2025-04-25,2025-04-29,Master,3,200.9,803.6,Phone,HT-01,Miami,No,4,267.87
+BK-1122,Sharon Young,2025-07-17,2025-07-18,Standard,4,129.5,129.5,Web,HT-05,Punta Cana,Yes,1,32.38
+BK-1123,Cory Harvey,2025-07-12,2025-07-17,Junior,3,173.6,868.0,Phone,HT-03,Dubai,No,5,289.33
+BK-1124,Kristopher Serrano,2025-09-03,2025-09-13,Master,3,200.9,2009.0,Travel Agency,HT-04,Los Angeles,Yes,10,669.67
+BK-1125,Shawn Cameron,2025-11-25,2025-12-05,Master,2,200.9,2009.0,Phone,HT-01,Miami,Yes,10,1004.5
+BK-1126,Cindy Atkinson,2025-07-24,2025-07-26,Standard,3,129.5,259.0,Travel Agency,HT-05,Punta Cana,Yes,2,86.33
+BK-1127,Kevin Terry,2025-10-27,2025-11-01,Master,3,200.9,1004.5,Phone,HT-02,Cancun,No,5,334.83
+BK-1128,Jay Bennett,2025-05-15,2025-05-20,Master,1,200.9,1004.5,Phone,HT-03,Dubai,No,5,1004.5
+BK-1129,Lori Foster,2025-08-16,2025-08-21,Standard,1,129.5,647.5,Phone,HT-02,Cancun,No,5,647.5
+BK-1130,Alexis Payne,2026-02-06,2026-02-12,Junior,2,173.6,1041.6,Travel Agency,HT-02,Cancun,Yes,6,520.8
+BK-1131,Anthony Campbell,2026-01-14,2026-01-24,Junior,1,173.6,1736.0,Web,HT-02,Cancun,Yes,10,1736.0
+BK-1132,Brian Martin,2025-09-12,2025-09-13,Junior,3,173.6,173.6,Direct,HT-03,Dubai,Yes,1,57.87
+BK-1133,Anthony Haynes,2025-05-04,2025-05-13,Master,4,200.9,1808.1,Travel Agency,HT-02,Cancun,No,9,452.02
+BK-1134,Michelle Bentley,2025-03-21,2025-03-30,Master,3,200.9,1808.1,Direct,HT-05,Punta Cana,No,9,602.7
+BK-1135,Brittney Rodriguez,2025-10-27,2025-11-07,Standard,1,129.5,1424.5,Web,HT-04,Los Angeles,Yes,11,1424.5
+BK-1136,Kelly Jones,2025-09-01,2025-09-05,Standard,2,129.5,518.0,Travel Agency,HT-01,Miami,Yes,4,259.0
+BK-1137,Dawn Young MD,2025-04-05,2025-04-09,Master,2,200.9,803.6,Travel Agency,HT-01,Miami,No,4,401.8
+BK-1138,Brittany Torres,2025-08-27,2025-08-29,Junior,2,173.6,347.2,Phone,HT-03,Dubai,Yes,2,173.6
+BK-1139,David Schroeder,2025-07-08,2025-07-19,Master,1,200.9,2209.9,Phone,HT-05,Punta Cana,No,11,2209.9
+BK-1140,Kim Figueroa,2025-03-28,2025-03-30,Junior,3,173.6,347.2,Travel Agency,HT-03,Dubai,Yes,2,115.73
+BK-1141,Derek Scott,2025-04-26,2025-04-28,Junior,1,173.6,347.2,Travel Agency,HT-05,Punta Cana,No,2,347.2
+BK-1142,Joshua White,2025-06-17,2025-06-20,Junior,3,173.6,520.8,Phone,HT-01,Miami,No,3,173.6
+BK-1143,Shannon Gardner,2025-06-16,2025-06-21,Junior,4,173.6,868.0,Travel Agency,HT-02,Cancun,Yes,5,217.0
+BK-1144,Angela Richardson,2025-05-26,2025-06-05,Standard,4,129.5,1295.0,Phone,HT-04,Los Angeles,No,10,323.75
+BK-1145,Donald Gonzales,2025-07-31,2025-08-09,Junior,3,173.6,1562.4,Travel Agency,HT-02,Cancun,Yes,9,520.8
+BK-1146,Tiffany Thomas,2025-05-24,2025-06-02,Standard,3,129.5,1165.5,Phone,HT-04,Los Angeles,Yes,9,388.5
+BK-1147,Rebecca Melendez,2025-04-09,2025-04-18,Master,4,200.9,1808.1,Travel Agency,HT-05,Punta Cana,No,9,452.02
+BK-1148,Brian Kirby,2025-05-19,2025-05-24,Master,2,200.9,1004.5,Web,HT-05,Punta Cana,Yes,5,502.25
+BK-1149,Derek Snyder,2025-05-02,2025-05-06,Junior,1,173.6,694.4,Direct,HT-03,Dubai,Yes,4,694.4
+BK-1150,Theresa Fletcher,2025-07-09,2025-07-21,Master,2,200.9,2410.8,Phone,HT-01,Miami,Yes,12,1205.4
+BK-1151,William Smith,2026-02-14,2026-02-15,Master,4,200.9,200.9,Direct,HT-02,Cancun,Yes,1,50.22
+BK-1152,April Cummings,2026-02-07,2026-02-11,Standard,4,129.5,518.0,Direct,HT-04,Los Angeles,No,4,129.5
+BK-1153,Tina Huff,2025-09-18,2025-09-19,Standard,2,129.5,129.5,Phone,HT-02,Cancun,Yes,1,64.75
+BK-1154,Gregory Estrada,2025-10-08,2025-10-21,Master,1,200.9,2611.7000000000003,Travel Agency,HT-01,Miami,No,13,2611.7
+BK-1155,Deanna Wright,2025-10-09,2025-10-20,Master,3,200.9,2209.9,Web,HT-01,Miami,Yes,11,736.63
+BK-1156,William Mccarthy,2025-06-18,2025-06-25,Standard,1,129.5,906.5,Travel Agency,HT-05,Punta Cana,Yes,7,906.5
+BK-1157,Tiffany Miller,2026-03-16,2026-03-30,Master,1,200.9,2812.6,Web,HT-02,Cancun,Yes,14,2812.6
+BK-1158,Brendan Wilson,2025-05-13,2025-05-22,Junior,3,173.6,1562.4,Web,HT-04,Los Angeles,Yes,9,520.8
+BK-1159,Elizabeth Lozano,2025-05-17,2025-05-26,Standard,3,129.5,1165.5,Travel Agency,HT-01,Miami,No,9,388.5
+BK-1160,Casey Hunter,2025-06-08,2025-06-11,Master,2,200.9,602.7,Web,HT-05,Punta Cana,No,3,301.35
+BK-1161,Erik Mcguire,2025-05-08,2025-05-22,Master,4,200.9,2812.6,Direct,HT-04,Los Angeles,Yes,14,703.15
+BK-1162,Danny Flores,2025-03-21,2025-03-31,Standard,3,129.5,1295.0,Travel Agency,HT-02,Cancun,No,10,431.67
+BK-1163,Renee Jarvis,2025-09-25,2025-10-07,Standard,2,129.5,1554.0,Direct,HT-05,Punta Cana,No,12,777.0
+BK-1164,Andrew Taylor,2025-08-16,2025-08-23,Master,4,200.9,1406.3,Travel Agency,HT-02,Cancun,Yes,7,351.58
+BK-1165,Richard Wright,2025-06-27,2025-07-10,Junior,1,173.6,2256.8,Phone,HT-02,Cancun,No,13,2256.8
+BK-1166,Kathleen Meadows,2025-05-09,2025-05-11,Junior,2,173.6,347.2,Travel Agency,HT-01,Miami,No,2,173.6
+BK-1167,Lydia Jones,2025-08-22,2025-08-23,Master,3,200.9,200.9,Travel Agency,HT-01,Miami,Yes,1,66.97
+BK-1168,Amy Johnson,2025-09-01,2025-09-04,Master,2,200.9,602.7,Travel Agency,HT-01,Miami,No,3,301.35
+BK-1169,William Savage,2025-09-25,2025-10-02,Master,1,200.9,1406.3,Phone,HT-05,Punta Cana,No,7,1406.3
+BK-1170,Ricardo Gonzalez,2026-02-16,2026-02-26,Junior,4,173.6,1736.0,Web,HT-03,Dubai,No,10,434.0
+BK-1171,Jessica Yang,2025-04-13,2025-04-15,Junior,4,173.6,347.2,Direct,HT-04,Los Angeles,Yes,2,86.8
+BK-1172,Virginia Gardner,2026-01-14,2026-01-19,Standard,2,129.5,647.5,Web,HT-01,Miami,No,5,323.75
+BK-1173,Erica West,2025-05-20,2025-05-25,Standard,3,129.5,647.5,Direct,HT-05,Punta Cana,No,5,215.83
+BK-1174,John Morris,2025-10-24,2025-10-26,Standard,3,129.5,259.0,Phone,HT-02,Cancun,No,2,86.33
+BK-1175,Natalie Hicks,2025-12-23,2025-12-25,Junior,1,173.6,347.2,Travel Agency,HT-03,Dubai,Yes,2,347.2
+BK-1176,Leslie Thomas,2026-01-18,2026-01-28,Master,4,200.9,2009.0,Direct,HT-02,Cancun,Yes,10,502.25
+BK-1177,Jennifer Smith,2025-07-23,2025-07-26,Standard,4,129.5,388.5,Phone,HT-01,Miami,No,3,97.12
+BK-1178,Julia Orozco,2025-08-02,2025-08-13,Master,3,200.9,2209.9,Direct,HT-01,Miami,Yes,11,736.63
+BK-1179,Henry Thomas,2025-12-07,2025-12-21,Standard,3,129.5,1813.0,Phone,HT-04,Los Angeles,Yes,14,604.33
+BK-1180,Dwayne Davis,2025-05-04,2025-05-17,Master,1,200.9,2611.7000000000003,Travel Agency,HT-03,Dubai,No,13,2611.7
+BK-1181,John Haynes,2025-09-07,2025-09-21,Junior,4,173.6,2430.4,Direct,HT-03,Dubai,No,14,607.6
+BK-1182,Julia Gomez,2025-05-08,2025-05-21,Standard,1,129.5,1683.5,Direct,HT-01,Miami,No,13,1683.5
+BK-1183,Kathryn Weaver,2025-10-25,2025-11-07,Master,1,200.9,2611.7000000000003,Direct,HT-05,Punta Cana,No,13,2611.7
+BK-1184,Samantha Bailey,2025-09-01,2025-09-05,Master,2,200.9,803.6,Phone,HT-02,Cancun,No,4,401.8
+BK-1185,Jack Perkins,2025-08-23,2025-09-01,Standard,3,129.5,1165.5,Phone,HT-05,Punta Cana,Yes,9,388.5
+BK-1186,Brad Lindsey,2025-07-22,2025-07-23,Master,1,200.9,200.9,Phone,HT-04,Los Angeles,No,1,200.9
+BK-1187,Nicholas Brock,2025-11-08,2025-11-15,Master,3,200.9,1406.3,Travel Agency,HT-02,Cancun,Yes,7,468.77
+BK-1188,James Christian,2025-03-19,2025-03-25,Master,3,200.9,1205.4,Direct,HT-01,Miami,Yes,6,401.8
+BK-1189,Samuel Navarro,2025-10-08,2025-10-13,Standard,1,129.5,647.5,Phone,HT-05,Punta Cana,Yes,5,647.5
+BK-1190,Courtney Flores,2025-07-28,2025-08-01,Master,2,200.9,803.6,Travel Agency,HT-05,Punta Cana,Yes,4,401.8
+BK-1191,Christina Hernandez,2025-11-21,2025-11-28,Standard,3,129.5,906.5,Phone,HT-02,Cancun,Yes,7,302.17
+BK-1192,Emily Kerr,2026-02-27,2026-03-12,Master,2,200.9,2611.7000000000003,Travel Agency,HT-03,Dubai,No,13,1305.85
+BK-1193,Anna Conway,2026-01-06,2026-01-10,Junior,3,173.6,694.4,Direct,HT-02,Cancun,No,4,231.47
+BK-1194,Scott Thomas,2025-07-09,2025-07-21,Junior,4,173.6,2083.2,Direct,HT-04,Los Angeles,Yes,12,520.8
+BK-1195,Margaret Clark,2025-06-18,2025-06-22,Master,1,200.9,803.6,Direct,HT-04,Los Angeles,Yes,4,803.6
+BK-1196,Andrew Kirk,2025-07-11,2025-07-24,Junior,1,173.6,2256.8,Phone,HT-04,Los Angeles,Yes,13,2256.8
+BK-1197,Caleb Cervantes,2025-09-03,2025-09-08,Junior,1,173.6,868.0,Travel Agency,HT-01,Miami,Yes,5,868.0
+BK-1198,John Parks,2025-12-18,2025-12-30,Junior,4,173.6,2083.2,Web,HT-05,Punta Cana,Yes,12,520.8
+BK-1199,Loretta Dudley DVM,2025-03-24,2025-03-25,Standard,1,129.5,129.5,Web,HT-01,Miami,No,1,129.5
+BK-1200,Katherine Hunt,2025-07-16,2025-07-24,Junior,2,173.6,1388.8,Phone,HT-02,Cancun,Yes,8,694.4
+BK-1201,Justin Warren,2025-11-27,2025-12-11,Junior,4,173.6,2430.4,Web,HT-02,Cancun,No,14,607.6
+BK-1202,John Estrada,2025-06-06,2025-06-08,Junior,2,173.6,347.2,Web,HT-04,Los Angeles,Yes,2,173.6
+BK-1203,Vicki Brooks,2025-03-31,2025-04-12,Standard,4,129.5,1554.0,Travel Agency,HT-02,Cancun,No,12,388.5
+BK-1204,Erica Robinson,2025-10-12,2025-10-15,Standard,2,129.5,388.5,Phone,HT-02,Cancun,Yes,3,194.25
+BK-1205,Stacie Gamble,2025-06-10,2025-06-21,Standard,1,129.5,1424.5,Web,HT-04,Los Angeles,Yes,11,1424.5
+BK-1206,Mary Obrien,2025-05-10,2025-05-16,Standard,4,129.5,777.0,Travel Agency,HT-01,Miami,No,6,194.25
+BK-1207,Rachel Wilson,2025-06-30,2025-07-04,Junior,3,173.6,694.4,Travel Agency,HT-02,Cancun,Yes,4,231.47
+BK-1208,Edward Matthews,2025-04-25,2025-05-05,Master,2,200.9,2009.0,Travel Agency,HT-01,Miami,Yes,10,1004.5
+BK-1209,Jose Carter,2026-02-28,2026-03-08,Junior,4,173.6,1388.8,Phone,HT-02,Cancun,Yes,8,347.2
+BK-1210,Wendy Huerta,2025-11-10,2025-11-11,Master,2,200.9,200.9,Travel Agency,HT-03,Dubai,Yes,1,100.45
+BK-1211,Dr. Leah Kim,2026-01-14,2026-01-28,Junior,3,173.6,2430.4,Direct,HT-02,Cancun,No,14,810.13
+BK-1212,Shannon Hoover,2025-06-30,2025-07-05,Standard,2,129.5,647.5,Direct,HT-02,Cancun,Yes,5,323.75
+BK-1213,Brenda Gonzalez,2025-04-11,2025-04-24,Junior,3,173.6,2256.8,Phone,HT-03,Dubai,Yes,13,752.27
+BK-1214,Morgan Freeman,2026-03-19,2026-04-02,Master,1,200.9,2812.6,Travel Agency,HT-02,Cancun,No,14,2812.6
+BK-1215,Vanessa Swanson,2025-09-04,2025-09-13,Master,2,200.9,1808.1,Web,HT-01,Miami,No,9,904.05
+BK-1216,Frank Perkins,2025-03-21,2025-04-04,Master,1,200.9,2812.6,Direct,HT-03,Dubai,No,14,2812.6
+BK-1217,Kimberly Allison,2026-02-27,2026-03-01,Junior,1,173.6,347.2,Phone,HT-01,Miami,Yes,2,347.2
+BK-1218,Chad Hensley,2026-03-10,2026-03-13,Master,4,200.9,602.7,Phone,HT-04,Los Angeles,No,3,150.68
+BK-1219,Tracy Williams,2026-03-08,2026-03-18,Junior,1,173.6,1736.0,Phone,HT-03,Dubai,No,10,1736.0
+BK-1220,Austin Gamble,2025-05-06,2025-05-15,Master,2,200.9,1808.1,Travel Agency,HT-05,Punta Cana,Yes,9,904.05
+BK-1221,Angela Garcia,2025-11-21,2025-11-30,Master,3,200.9,1808.1,Web,HT-01,Miami,No,9,602.7
+BK-1222,Steve Garza,2025-12-29,2026-01-12,Standard,1,129.5,1813.0,Travel Agency,HT-01,Miami,Yes,14,1813.0
+BK-1223,Edward Montgomery,2026-01-05,2026-01-06,Junior,4,173.6,173.6,Web,HT-01,Miami,No,1,43.4
+BK-1224,Lauren George,2025-04-07,2025-04-15,Master,3,200.9,1607.2,Web,HT-01,Miami,Yes,8,535.73
+BK-1225,Stephanie Taylor,2025-10-09,2025-10-21,Junior,2,173.6,2083.2,Phone,HT-01,Miami,No,12,1041.6
+BK-1226,Thomas Johnson,2025-12-05,2025-12-16,Junior,2,173.6,1909.6,Direct,HT-04,Los Angeles,No,11,954.8
+BK-1227,Patricia Molina,2025-07-25,2025-07-29,Standard,3,129.5,518.0,Direct,HT-04,Los Angeles,No,4,172.67
+BK-1228,Cheyenne Long,2025-03-30,2025-04-01,Junior,1,173.6,347.2,Phone,HT-03,Dubai,Yes,2,347.2
+BK-1229,Kenneth Fox,2025-10-12,2025-10-25,Standard,1,129.5,1683.5,Travel Agency,HT-05,Punta Cana,Yes,13,1683.5
+BK-1230,Michael Fuentes,2026-03-19,2026-03-20,Standard,4,129.5,129.5,Web,HT-03,Dubai,No,1,32.38
+BK-1231,Megan Lara,2025-07-03,2025-07-14,Master,4,200.9,2209.9,Travel Agency,HT-02,Cancun,No,11,552.48
+BK-1232,Kristen Allen,2025-11-23,2025-12-05,Junior,3,173.6,2083.2,Direct,HT-05,Punta Cana,No,12,694.4
+BK-1233,Kristen Hendrix,2025-04-30,2025-05-01,Standard,1,129.5,129.5,Web,HT-02,Cancun,Yes,1,129.5
+BK-1234,Jeffrey Harrison,2025-05-14,2025-05-24,Master,2,200.9,2009.0,Direct,HT-05,Punta Cana,No,10,1004.5
+BK-1235,Andrew Thompson,2025-09-20,2025-09-22,Standard,1,129.5,259.0,Travel Agency,HT-01,Miami,No,2,259.0
+BK-1236,Jon Mccarty,2025-05-03,2025-05-07,Junior,1,173.6,694.4,Web,HT-04,Los Angeles,Yes,4,694.4
+BK-1237,Joshua Landry,2025-06-02,2025-06-12,Master,3,200.9,2009.0,Travel Agency,HT-02,Cancun,Yes,10,669.67
+BK-1238,Roger Gardner,2025-04-10,2025-04-14,Master,3,200.9,803.6,Travel Agency,HT-01,Miami,No,4,267.87
+BK-1239,Bill Farley,2025-04-18,2025-04-29,Standard,1,129.5,1424.5,Direct,HT-02,Cancun,Yes,11,1424.5
+BK-1240,George Hodges,2025-08-10,2025-08-19,Junior,3,173.6,1562.4,Direct,HT-04,Los Angeles,Yes,9,520.8
+BK-1241,Paul Oconnor,2025-09-02,2025-09-03,Junior,4,173.6,173.6,Web,HT-03,Dubai,No,1,43.4
+BK-1242,Cynthia Brown,2025-05-25,2025-05-26,Standard,2,129.5,129.5,Direct,HT-04,Los Angeles,Yes,1,64.75
+BK-1243,Jaime Mckinney MD,2025-09-01,2025-09-05,Master,2,200.9,803.6,Travel Agency,HT-04,Los Angeles,Yes,4,401.8
+BK-1244,Ashley Diaz,2025-05-27,2025-05-28,Junior,3,173.6,173.6,Phone,HT-01,Miami,Yes,1,57.87
+BK-1245,Dr. Derek Bernard,2025-12-15,2025-12-20,Master,4,200.9,1004.5,Direct,HT-03,Dubai,No,5,251.12
+BK-1246,William Brown,2025-09-03,2025-09-14,Standard,3,129.5,1424.5,Direct,HT-03,Dubai,Yes,11,474.83
+BK-1247,Jared Grimes,2025-07-15,2025-07-23,Master,4,200.9,1607.2,Direct,HT-03,Dubai,Yes,8,401.8
+BK-1248,Antonio Dyer,2025-04-01,2025-04-06,Master,2,200.9,1004.5,Phone,HT-05,Punta Cana,No,5,502.25
+BK-1249,Kimberly Chen,2026-01-31,2026-02-08,Junior,4,173.6,1388.8,Web,HT-02,Cancun,No,8,347.2
+BK-1250,Joseph Serrano,2025-08-13,2025-08-23,Standard,3,129.5,1295.0,Direct,HT-01,Miami,Yes,10,431.67
+BK-1251,Kiara Johnson,2025-03-27,2025-04-01,Junior,3,173.6,868.0,Phone,HT-05,Punta Cana,Yes,5,289.33
+BK-1252,Christopher Cooper,2025-07-01,2025-07-12,Standard,2,129.5,1424.5,Phone,HT-01,Miami,Yes,11,712.25
+BK-1253,Matthew Moore,2025-09-19,2025-09-21,Master,4,200.9,401.8,Phone,HT-01,Miami,Yes,2,100.45
+BK-1254,John Larson,2026-01-07,2026-01-12,Master,1,200.9,1004.5,Web,HT-03,Dubai,No,5,1004.5
+BK-1255,Jordan Davenport,2025-11-27,2025-12-04,Standard,2,129.5,906.5,Web,HT-01,Miami,Yes,7,453.25
+BK-1256,Jason Thomas,2025-11-26,2025-11-28,Junior,3,173.6,347.2,Travel Agency,HT-05,Punta Cana,No,2,115.73
+BK-1257,Gary Huang,2025-04-07,2025-04-10,Standard,3,129.5,388.5,Travel Agency,HT-04,Los Angeles,Yes,3,129.5
+BK-1258,Heidi Gomez,2025-04-17,2025-04-19,Master,4,200.9,401.8,Web,HT-03,Dubai,Yes,2,100.45
+BK-1259,Katherine Lloyd,2025-04-20,2025-04-24,Junior,3,173.6,694.4,Phone,HT-05,Punta Cana,Yes,4,231.47
+BK-1260,Tyler Paul,2025-12-10,2025-12-13,Junior,4,173.6,520.8,Web,HT-05,Punta Cana,Yes,3,130.2
+BK-1261,Jillian Rhodes,2026-03-16,2026-03-25,Junior,2,173.6,1562.4,Direct,HT-04,Los Angeles,Yes,9,781.2
+BK-1262,Alexis Hernandez,2025-07-17,2025-07-28,Junior,1,173.6,1909.6,Travel Agency,HT-04,Los Angeles,No,11,1909.6
+BK-1263,Joseph Frost,2025-11-16,2025-11-24,Master,1,200.9,1607.2,Web,HT-03,Dubai,No,8,1607.2
+BK-1264,Jessica Thomas,2026-01-07,2026-01-08,Standard,3,129.5,129.5,Phone,HT-04,Los Angeles,Yes,1,43.17
+BK-1265,Sergio Edwards,2025-04-19,2025-05-02,Junior,2,173.6,2256.8,Travel Agency,HT-02,Cancun,No,13,1128.4
+BK-1266,Shelly Munoz,2026-01-09,2026-01-11,Standard,4,129.5,259.0,Travel Agency,HT-05,Punta Cana,No,2,64.75
+BK-1267,Erin Owens,2025-05-07,2025-05-21,Junior,2,173.6,2430.4,Web,HT-03,Dubai,No,14,1215.2
+BK-1268,Angela Cruz,2025-04-04,2025-04-17,Junior,2,173.6,2256.8,Phone,HT-05,Punta Cana,Yes,13,1128.4
+BK-1269,Rebecca Jones,2025-12-05,2025-12-18,Master,3,200.9,2611.7000000000003,Phone,HT-05,Punta Cana,No,13,870.57
+BK-1270,Kathryn Lin,2025-07-10,2025-07-24,Master,2,200.9,2812.6,Phone,HT-04,Los Angeles,Yes,14,1406.3
+BK-1271,Craig Peterson,2025-05-25,2025-06-07,Standard,2,129.5,1683.5,Direct,HT-04,Los Angeles,No,13,841.75
+BK-1272,Ana Hughes DVM,2025-04-27,2025-05-11,Master,3,200.9,2812.6,Phone,HT-03,Dubai,No,14,937.53
+BK-1273,Christina Marshall,2025-10-01,2025-10-11,Standard,1,129.5,1295.0,Direct,HT-01,Miami,Yes,10,1295.0
+BK-1274,Justin Weaver,2025-10-02,2025-10-08,Junior,2,173.6,1041.6,Phone,HT-01,Miami,Yes,6,520.8
+BK-1275,Roger Rojas,2025-10-04,2025-10-08,Junior,2,173.6,694.4,Web,HT-03,Dubai,No,4,347.2
+BK-1276,Amy Bell,2025-07-05,2025-07-10,Junior,3,173.6,868.0,Web,HT-03,Dubai,No,5,289.33
+BK-1277,Patrick Hughes,2025-08-13,2025-08-14,Standard,2,129.5,129.5,Phone,HT-01,Miami,No,1,64.75
+BK-1278,John Cook,2025-07-07,2025-07-20,Junior,1,173.6,2256.8,Web,HT-05,Punta Cana,No,13,2256.8
+BK-1279,Jackie Wolf,2025-04-14,2025-04-26,Standard,4,129.5,1554.0,Phone,HT-01,Miami,Yes,12,388.5
+BK-1280,Nathan Fields,2026-03-08,2026-03-12,Standard,3,129.5,518.0,Phone,HT-03,Dubai,No,4,172.67
+BK-1281,Bethany Smith,2025-05-13,2025-05-23,Master,4,200.9,2009.0,Direct,HT-04,Los Angeles,No,10,502.25
+BK-1282,Joshua Anderson,2025-11-21,2025-11-22,Standard,2,129.5,129.5,Phone,HT-01,Miami,No,1,64.75
+BK-1283,William Taylor,2025-09-20,2025-09-23,Junior,3,173.6,520.8,Travel Agency,HT-05,Punta Cana,No,3,173.6
+BK-1284,Kari Hayes,2025-07-24,2025-07-28,Standard,2,129.5,518.0,Travel Agency,HT-02,Cancun,Yes,4,259.0
+BK-1285,William Singh,2025-09-07,2025-09-16,Junior,3,173.6,1562.4,Phone,HT-03,Dubai,Yes,9,520.8
+BK-1286,Jessica Swanson,2025-07-31,2025-08-14,Master,4,200.9,2812.6,Web,HT-05,Punta Cana,Yes,14,703.15
+BK-1287,Jane Jones,2025-08-20,2025-08-22,Junior,1,173.6,347.2,Phone,HT-05,Punta Cana,Yes,2,347.2
+BK-1288,Peter Pena,2025-08-17,2025-08-18,Master,3,200.9,200.9,Direct,HT-04,Los Angeles,No,1,66.97
+BK-1289,Benjamin White,2025-07-24,2025-08-07,Master,4,200.9,2812.6,Web,HT-05,Punta Cana,No,14,703.15
+BK-1290,Michaela Smith,2025-03-29,2025-04-05,Standard,4,129.5,906.5,Phone,HT-02,Cancun,Yes,7,226.62
+BK-1291,Gabriela Decker,2025-07-26,2025-07-31,Standard,3,129.5,647.5,Direct,HT-02,Cancun,Yes,5,215.83
+BK-1292,Laura Bowman,2026-01-13,2026-01-18,Master,1,200.9,1004.5,Phone,HT-03,Dubai,No,5,1004.5
+BK-1293,Michael Simpson,2025-04-25,2025-04-27,Standard,1,129.5,259.0,Web,HT-03,Dubai,Yes,2,259.0
+BK-1294,Sean Smith,2025-12-23,2026-01-03,Junior,1,173.6,1909.6,Phone,HT-04,Los Angeles,No,11,1909.6
+BK-1295,Alexander Farrell,2025-10-08,2025-10-20,Master,1,200.9,2410.8,Web,HT-03,Dubai,No,12,2410.8
+BK-1296,Ryan Anderson,2025-07-19,2025-07-27,Junior,2,173.6,1388.8,Direct,HT-03,Dubai,No,8,694.4
+BK-1297,Amanda Smith,2025-07-11,2025-07-25,Standard,1,129.5,1813.0,Phone,HT-04,Los Angeles,No,14,1813.0
+BK-1298,Sarah Fowler,2025-10-08,2025-10-15,Master,3,200.9,1406.3,Web,HT-05,Punta Cana,No,7,468.77
+BK-1299,Shawn Chavez,2025-10-25,2025-11-01,Junior,3,173.6,1215.2,Travel Agency,HT-04,Los Angeles,Yes,7,405.07
+BK-1300,Earl Bennett,2025-05-19,2025-06-02,Master,1,200.9,2812.6,Web,HT-01,Miami,Yes,14,2812.6
+BK-1301,Katie Yang,2025-06-16,2025-06-24,Standard,4,129.5,1036.0,Travel Agency,HT-01,Miami,Yes,8,259.0
+BK-1302,Carlos Quinn,2025-09-18,2025-09-27,Standard,2,129.5,1165.5,Phone,HT-01,Miami,Yes,9,582.75
+BK-1303,David Turner,2026-01-21,2026-01-27,Master,4,200.9,1205.4,Web,HT-05,Punta Cana,No,6,301.35
+BK-1304,Nicole Smith,2025-11-08,2025-11-22,Master,2,200.9,2812.6,Direct,HT-04,Los Angeles,Yes,14,1406.3
+BK-1305,Chase Blake,2025-05-08,2025-05-11,Standard,3,129.5,388.5,Phone,HT-03,Dubai,No,3,129.5
+BK-1306,Amanda Mcintosh,2025-06-05,2025-06-12,Standard,4,129.5,906.5,Direct,HT-05,Punta Cana,No,7,226.62
+BK-1307,Antonio Cohen,2026-02-23,2026-03-01,Junior,3,173.6,1041.6,Direct,HT-03,Dubai,No,6,347.2
+BK-1308,Ashley Jones,2025-08-19,2025-08-24,Master,1,200.9,1004.5,Web,HT-01,Miami,No,5,1004.5
+BK-1309,Maria Cunningham,2025-10-11,2025-10-20,Master,4,200.9,1808.1,Phone,HT-04,Los Angeles,Yes,9,452.02
+BK-1310,Evan Alexander,2026-02-26,2026-03-02,Master,2,200.9,803.6,Direct,HT-03,Dubai,No,4,401.8
+BK-1311,Lindsey Pierce,2025-04-20,2025-04-26,Junior,4,173.6,1041.6,Web,HT-02,Cancun,No,6,260.4
+BK-1312,Rebecca White,2025-09-01,2025-09-05,Junior,3,173.6,694.4,Direct,HT-02,Cancun,No,4,231.47
+BK-1313,Maria Shelton,2026-01-06,2026-01-10,Junior,3,173.6,694.4,Web,HT-04,Los Angeles,Yes,4,231.47
+BK-1314,Kevin Buchanan,2026-01-18,2026-01-23,Junior,4,173.6,868.0,Direct,HT-05,Punta Cana,Yes,5,217.0
+BK-1315,Lisa Thomas,2026-03-16,2026-03-27,Master,2,200.9,2209.9,Travel Agency,HT-05,Punta Cana,No,11,1104.95
+BK-1316,Jodi Graham,2026-02-14,2026-02-20,Standard,1,129.5,777.0,Web,HT-04,Los Angeles,No,6,777.0
+BK-1317,Jessica Alexander,2025-07-18,2025-07-19,Junior,1,173.6,173.6,Direct,HT-01,Miami,No,1,173.6
+BK-1318,Samantha Gordon,2025-04-28,2025-05-09,Standard,2,129.5,1424.5,Travel Agency,HT-05,Punta Cana,No,11,712.25
+BK-1319,Megan Wright,2025-07-04,2025-07-10,Junior,2,173.6,1041.6,Web,HT-01,Miami,Yes,6,520.8
+BK-1320,Christine Knox,2025-06-03,2025-06-15,Master,2,200.9,2410.8,Travel Agency,HT-03,Dubai,Yes,12,1205.4
+BK-1321,Charles Lowe,2025-03-30,2025-04-03,Standard,2,129.5,518.0,Web,HT-04,Los Angeles,No,4,259.0
+BK-1322,Melanie Lester,2025-11-09,2025-11-23,Master,4,200.9,2812.6,Travel Agency,HT-05,Punta Cana,Yes,14,703.15
+BK-1323,William Lopez,2025-08-12,2025-08-19,Junior,4,173.6,1215.2,Travel Agency,HT-02,Cancun,No,7,303.8
+BK-1324,Travis Carrillo,2025-08-24,2025-09-01,Standard,3,129.5,1036.0,Direct,HT-02,Cancun,No,8,345.33
+BK-1325,Theresa Scott,2026-02-16,2026-03-02,Standard,1,129.5,1813.0,Travel Agency,HT-05,Punta Cana,Yes,14,1813.0
+BK-1326,Jesus Mendez,2025-04-21,2025-04-30,Junior,2,173.6,1562.4,Web,HT-02,Cancun,No,9,781.2
+BK-1327,Melissa Carr,2025-10-07,2025-10-18,Standard,2,129.5,1424.5,Phone,HT-05,Punta Cana,No,11,712.25
+BK-1328,Christopher Barber,2025-07-08,2025-07-11,Master,3,200.9,602.7,Travel Agency,HT-05,Punta Cana,Yes,3,200.9
+BK-1329,Brandi Kim,2025-11-14,2025-11-24,Junior,3,173.6,1736.0,Phone,HT-01,Miami,No,10,578.67
+BK-1330,Mark Martinez,2025-06-06,2025-06-14,Junior,1,173.6,1388.8,Web,HT-01,Miami,No,8,1388.8
+BK-1331,Barbara Ellis,2025-09-01,2025-09-08,Master,2,200.9,1406.3,Direct,HT-05,Punta Cana,No,7,703.15
+BK-1332,Scott Everett,2025-07-14,2025-07-28,Standard,4,129.5,1813.0,Web,HT-02,Cancun,Yes,14,453.25
+BK-1333,Francis Alexander,2025-12-31,2026-01-11,Standard,1,129.5,1424.5,Travel Agency,HT-01,Miami,No,11,1424.5
+BK-1334,Matthew Johnson,2025-07-29,2025-08-09,Junior,2,173.6,1909.6,Travel Agency,HT-01,Miami,No,11,954.8
+BK-1335,Anthony Short,2025-12-24,2026-01-05,Master,1,200.9,2410.8,Web,HT-04,Los Angeles,No,12,2410.8
+BK-1336,Jason Bruce,2025-11-21,2025-12-01,Standard,4,129.5,1295.0,Travel Agency,HT-02,Cancun,No,10,323.75
+BK-1337,Kelly Mccann,2025-04-11,2025-04-13,Master,3,200.9,401.8,Travel Agency,HT-02,Cancun,No,2,133.93
+BK-1338,Brandon Palmer,2025-03-20,2025-03-24,Master,1,200.9,803.6,Direct,HT-02,Cancun,No,4,803.6
+BK-1339,Kristin Johnson,2026-01-20,2026-01-25,Master,1,200.9,1004.5,Direct,HT-02,Cancun,Yes,5,1004.5
+BK-1340,Rebecca Campbell,2025-10-16,2025-10-20,Junior,1,173.6,694.4,Travel Agency,HT-04,Los Angeles,Yes,4,694.4
+BK-1341,Carlos Jones,2026-01-09,2026-01-12,Junior,2,173.6,520.8,Phone,HT-02,Cancun,No,3,260.4
+BK-1342,Theodore Johnson,2025-04-21,2025-04-26,Junior,1,173.6,868.0,Direct,HT-04,Los Angeles,No,5,868.0
+BK-1343,James Blanchard,2025-07-14,2025-07-15,Standard,1,129.5,129.5,Direct,HT-04,Los Angeles,Yes,1,129.5
+BK-1344,Jacob Johnson,2025-11-25,2025-12-04,Standard,3,129.5,1165.5,Direct,HT-01,Miami,No,9,388.5
+BK-1345,Brian Boyer,2025-07-12,2025-07-13,Junior,2,173.6,173.6,Web,HT-05,Punta Cana,Yes,1,86.8
+BK-1346,Brianna Morgan,2025-09-05,2025-09-16,Master,4,200.9,2209.9,Travel Agency,HT-02,Cancun,Yes,11,552.48
+BK-1347,James Vega,2026-01-24,2026-01-30,Master,2,200.9,1205.4,Travel Agency,HT-03,Dubai,No,6,602.7
+BK-1348,Nancy Montes,2025-11-22,2025-12-05,Junior,3,173.6,2256.8,Phone,HT-04,Los Angeles,Yes,13,752.27
+BK-1349,Carrie Cantu,2025-06-15,2025-06-25,Master,4,200.9,2009.0,Direct,HT-05,Punta Cana,Yes,10,502.25
+BK-1350,Jodi Khan,2025-11-22,2025-11-27,Standard,3,129.5,647.5,Travel Agency,HT-01,Miami,Yes,5,215.83
+BK-1351,Margaret Conner,2025-05-05,2025-05-11,Junior,3,173.6,1041.6,Travel Agency,HT-04,Los Angeles,No,6,347.2
+BK-1352,Rodney Mendoza,2025-08-30,2025-09-01,Standard,1,129.5,259.0,Direct,HT-03,Dubai,No,2,259.0
+BK-1353,Catherine Luna,2025-07-27,2025-08-06,Standard,2,129.5,1295.0,Phone,HT-02,Cancun,Yes,10,647.5
+BK-1354,Mitchell Payne,2025-08-25,2025-08-28,Standard,4,129.5,388.5,Travel Agency,HT-05,Punta Cana,No,3,97.12
+BK-1355,Heather Lopez,2026-01-11,2026-01-14,Junior,1,173.6,520.8,Web,HT-02,Cancun,Yes,3,520.8
+BK-1356,John Bell,2026-02-23,2026-02-28,Standard,3,129.5,647.5,Web,HT-03,Dubai,Yes,5,215.83
+BK-1357,Tiffany Mccarthy,2025-06-29,2025-07-09,Standard,4,129.5,1295.0,Direct,HT-01,Miami,Yes,10,323.75
+BK-1358,Rebecca Hatfield,2025-06-03,2025-06-17,Junior,4,173.6,2430.4,Web,HT-03,Dubai,Yes,14,607.6
+BK-1359,Allison Garcia,2025-05-25,2025-06-05,Junior,3,173.6,1909.6,Web,HT-02,Cancun,No,11,636.53
+BK-1360,Christine Sampson,2025-11-04,2025-11-15,Junior,4,173.6,1909.6,Travel Agency,HT-05,Punta Cana,No,11,477.4
+BK-1361,Heather Johnson,2025-05-14,2025-05-28,Junior,2,173.6,2430.4,Direct,HT-01,Miami,No,14,1215.2
+BK-1362,Michael Hanson,2025-11-23,2025-11-24,Master,2,200.9,200.9,Phone,HT-05,Punta Cana,No,1,100.45
+BK-1363,Paul Mejia,2025-11-20,2025-11-25,Master,3,200.9,1004.5,Travel Agency,HT-02,Cancun,No,5,334.83
+BK-1364,Jay Walker,2025-09-03,2025-09-05,Standard,4,129.5,259.0,Travel Agency,HT-05,Punta Cana,Yes,2,64.75
+BK-1365,Samantha Davis,2025-07-01,2025-07-06,Junior,2,173.6,868.0,Web,HT-04,Los Angeles,Yes,5,434.0
+BK-1366,Craig Mcclure,2025-09-16,2025-09-29,Master,3,200.9,2611.7000000000003,Direct,HT-03,Dubai,No,13,870.57
+BK-1367,Daniel Cox,2025-07-21,2025-08-02,Junior,2,173.6,2083.2,Web,HT-02,Cancun,Yes,12,1041.6
+BK-1368,Deborah Thomas,2026-03-04,2026-03-07,Standard,1,129.5,388.5,Travel Agency,HT-05,Punta Cana,Yes,3,388.5
+BK-1369,Aaron Pennington,2025-05-29,2025-06-10,Standard,4,129.5,1554.0,Direct,HT-04,Los Angeles,Yes,12,388.5
+BK-1370,Riley Lamb,2025-12-17,2025-12-19,Master,4,200.9,401.8,Web,HT-01,Miami,Yes,2,100.45
+BK-1371,Cynthia Bernard,2025-04-28,2025-05-07,Standard,1,129.5,1165.5,Travel Agency,HT-02,Cancun,Yes,9,1165.5
+BK-1372,Luis Parker,2025-12-01,2025-12-05,Junior,4,173.6,694.4,Web,HT-04,Los Angeles,No,4,173.6
+BK-1373,Corey Mayo,2025-11-11,2025-11-21,Master,4,200.9,2009.0,Web,HT-03,Dubai,No,10,502.25
+BK-1374,Christina Browning,2025-10-29,2025-11-02,Master,4,200.9,803.6,Direct,HT-01,Miami,Yes,4,200.9
+BK-1375,Brian Freeman,2025-12-18,2026-01-01,Standard,2,129.5,1813.0,Travel Agency,HT-01,Miami,No,14,906.5
+BK-1376,Eric Castillo,2025-05-25,2025-06-07,Junior,3,173.6,2256.8,Phone,HT-03,Dubai,No,13,752.27
+BK-1377,Jennifer Jenkins,2025-05-22,2025-06-01,Junior,2,173.6,1736.0,Phone,HT-04,Los Angeles,No,10,868.0
+BK-1378,Christian Schroeder,2026-02-08,2026-02-20,Standard,3,129.5,1554.0,Travel Agency,HT-03,Dubai,Yes,12,518.0
+BK-1379,Derrick Romero,2025-05-29,2025-06-02,Standard,4,129.5,518.0,Phone,HT-01,Miami,Yes,4,129.5
+BK-1380,Christian Santos,2025-08-02,2025-08-05,Junior,4,173.6,520.8,Travel Agency,HT-04,Los Angeles,Yes,3,130.2
+BK-1381,Annette Hodge,2025-03-25,2025-04-04,Junior,4,173.6,1736.0,Direct,HT-03,Dubai,Yes,10,434.0
+BK-1382,Mrs. Elizabeth Liu,2025-11-06,2025-11-17,Standard,4,129.5,1424.5,Travel Agency,HT-04,Los Angeles,No,11,356.12
+BK-1383,Kevin Stark,2025-11-15,2025-11-17,Junior,1,173.6,347.2,Direct,HT-01,Miami,No,2,347.2
+BK-1384,Sara Huerta,2025-06-30,2025-07-14,Junior,2,173.6,2430.4,Web,HT-05,Punta Cana,No,14,1215.2
+BK-1385,Roberto Bean,2026-01-14,2026-01-18,Master,2,200.9,803.6,Phone,HT-04,Los Angeles,No,4,401.8
+BK-1386,Selena Peters,2025-03-25,2025-04-02,Junior,4,173.6,1388.8,Web,HT-05,Punta Cana,No,8,347.2
+BK-1387,John Phelps,2025-04-30,2025-05-05,Standard,1,129.5,647.5,Web,HT-05,Punta Cana,Yes,5,647.5
+BK-1388,Alexandria Lawson,2025-09-08,2025-09-16,Master,3,200.9,1607.2,Direct,HT-05,Punta Cana,No,8,535.73
+BK-1389,William Petty,2025-06-17,2025-06-18,Junior,3,173.6,173.6,Direct,HT-04,Los Angeles,No,1,57.87
+BK-1390,Karen Vargas,2025-06-14,2025-06-24,Junior,4,173.6,1736.0,Travel Agency,HT-01,Miami,Yes,10,434.0
+BK-1391,Tiffany Guerrero,2025-05-20,2025-05-21,Standard,3,129.5,129.5,Direct,HT-02,Cancun,No,1,43.17
+BK-1392,Richard Dyer,2025-12-30,2026-01-06,Junior,4,173.6,1215.2,Travel Agency,HT-01,Miami,No,7,303.8
+BK-1393,Stacie Greene,2026-02-03,2026-02-10,Master,2,200.9,1406.3,Web,HT-02,Cancun,Yes,7,703.15
+BK-1394,Denise Rodgers,2025-08-30,2025-09-06,Standard,4,129.5,906.5,Phone,HT-01,Miami,No,7,226.62
+BK-1395,Rebecca Parker,2026-01-30,2026-02-03,Standard,1,129.5,518.0,Phone,HT-05,Punta Cana,No,4,518.0
+BK-1396,Miguel Johnston,2026-01-29,2026-02-06,Standard,1,129.5,1036.0,Phone,HT-04,Los Angeles,No,8,1036.0
+BK-1397,Andrea Guerrero,2026-02-01,2026-02-12,Junior,4,173.6,1909.6,Direct,HT-04,Los Angeles,Yes,11,477.4
+BK-1398,Denise Murray,2025-10-07,2025-10-10,Junior,3,173.6,520.8,Travel Agency,HT-04,Los Angeles,No,3,173.6
+BK-1399,David Mendoza,2025-05-24,2025-05-25,Junior,4,173.6,173.6,Phone,HT-02,Cancun,No,1,43.4
+BK-1400,Christian King,2025-12-09,2025-12-22,Master,4,200.9,2611.7000000000003,Direct,HT-03,Dubai,Yes,13,652.93
+BK-1401,Ronald Walker,2025-10-11,2025-10-22,Master,3,200.9,2209.9,Phone,HT-01,Miami,Yes,11,736.63
+BK-1402,Sandra Vincent,2025-12-27,2026-01-07,Junior,3,173.6,1909.6,Direct,HT-03,Dubai,No,11,636.53
+BK-1403,Courtney Buck,2025-09-20,2025-10-02,Junior,2,173.6,2083.2,Direct,HT-05,Punta Cana,No,12,1041.6
+BK-1404,Jennifer Barker,2025-05-21,2025-05-23,Standard,2,129.5,259.0,Travel Agency,HT-01,Miami,Yes,2,129.5
+BK-1405,James Sparks,2025-12-13,2025-12-26,Standard,2,129.5,1683.5,Phone,HT-05,Punta Cana,No,13,841.75
+BK-1406,Meghan Rivera,2026-01-20,2026-02-02,Standard,1,129.5,1683.5,Direct,HT-01,Miami,Yes,13,1683.5
+BK-1407,Thomas Huff,2026-03-15,2026-03-16,Master,2,200.9,200.9,Travel Agency,HT-01,Miami,Yes,1,100.45
+BK-1408,Clifford Coleman,2025-09-28,2025-10-10,Master,1,200.9,2410.8,Travel Agency,HT-05,Punta Cana,No,12,2410.8
+BK-1409,Michelle Shaw,2025-07-03,2025-07-07,Junior,1,173.6,694.4,Phone,HT-05,Punta Cana,Yes,4,694.4
+BK-1410,Kevin Andrews,2025-05-02,2025-05-12,Standard,2,129.5,1295.0,Phone,HT-04,Los Angeles,Yes,10,647.5
+BK-1411,Olivia Allen,2025-11-28,2025-12-03,Master,3,200.9,1004.5,Direct,HT-03,Dubai,Yes,5,334.83
+BK-1412,Elizabeth Marquez,2025-04-09,2025-04-12,Standard,4,129.5,388.5,Phone,HT-03,Dubai,No,3,97.12
+BK-1413,John Villarreal,2025-04-11,2025-04-22,Junior,3,173.6,1909.6,Phone,HT-02,Cancun,Yes,11,636.53
+BK-1414,Judith Carey,2025-12-30,2026-01-04,Master,3,200.9,1004.5,Travel Agency,HT-02,Cancun,Yes,5,334.83
+BK-1415,Justin Wilson,2025-11-09,2025-11-14,Standard,1,129.5,647.5,Phone,HT-02,Cancun,No,5,647.5
+BK-1416,Nathan Coleman,2025-11-12,2025-11-14,Junior,1,173.6,347.2,Direct,HT-02,Cancun,No,2,347.2
+BK-1417,Ashley Rosales,2025-05-21,2025-05-26,Master,3,200.9,1004.5,Direct,HT-03,Dubai,No,5,334.83
+BK-1418,Michael Mueller,2025-07-22,2025-07-31,Junior,1,173.6,1562.4,Phone,HT-01,Miami,Yes,9,1562.4
+BK-1419,Lindsey Thomas,2025-03-29,2025-04-05,Standard,1,129.5,906.5,Phone,HT-04,Los Angeles,Yes,7,906.5
+BK-1420,Daniel Cervantes,2026-03-19,2026-03-24,Junior,2,173.6,868.0,Web,HT-04,Los Angeles,No,5,434.0
+BK-1421,Johnathan Smith,2026-03-12,2026-03-13,Standard,3,129.5,129.5,Direct,HT-05,Punta Cana,Yes,1,43.17
+BK-1422,David Cole,2026-03-03,2026-03-13,Junior,4,173.6,1736.0,Phone,HT-03,Dubai,No,10,434.0
+BK-1423,Haley Singh,2025-09-13,2025-09-16,Master,1,200.9,602.7,Direct,HT-02,Cancun,Yes,3,602.7
+BK-1424,Michelle Hutchinson,2025-05-09,2025-05-15,Standard,2,129.5,777.0,Direct,HT-04,Los Angeles,Yes,6,388.5
+BK-1425,Linda Griffin,2025-08-08,2025-08-20,Standard,2,129.5,1554.0,Direct,HT-04,Los Angeles,Yes,12,777.0
+BK-1426,Tara Ferguson,2025-09-21,2025-09-25,Junior,3,173.6,694.4,Web,HT-03,Dubai,No,4,231.47
+BK-1427,Michaela Rodriguez,2025-12-03,2025-12-04,Junior,4,173.6,173.6,Travel Agency,HT-05,Punta Cana,No,1,43.4
+BK-1428,Pamela Morales,2025-09-24,2025-09-25,Standard,4,129.5,129.5,Travel Agency,HT-05,Punta Cana,Yes,1,32.38
+BK-1429,Melissa Barron,2025-10-15,2025-10-20,Junior,2,173.6,868.0,Web,HT-03,Dubai,No,5,434.0
+BK-1430,Michael Carpenter,2025-08-14,2025-08-15,Junior,1,173.6,173.6,Travel Agency,HT-02,Cancun,Yes,1,173.6
+BK-1431,Kevin Kennedy,2025-09-04,2025-09-12,Master,4,200.9,1607.2,Direct,HT-05,Punta Cana,No,8,401.8
+BK-1432,Michael Joyce,2026-03-03,2026-03-11,Junior,3,173.6,1388.8,Web,HT-02,Cancun,Yes,8,462.93
+BK-1433,Anthony Stewart,2025-10-09,2025-10-19,Standard,4,129.5,1295.0,Direct,HT-04,Los Angeles,Yes,10,323.75
+BK-1434,Emma Wood,2025-12-19,2025-12-24,Standard,4,129.5,647.5,Direct,HT-05,Punta Cana,Yes,5,161.88
+BK-1435,Michael Cabrera,2026-01-12,2026-01-19,Junior,4,173.6,1215.2,Web,HT-02,Cancun,No,7,303.8
+BK-1436,Christopher Cordova,2025-10-06,2025-10-11,Standard,4,129.5,647.5,Web,HT-01,Miami,Yes,5,161.88
+BK-1437,Cheryl Robinson,2025-11-29,2025-12-12,Master,2,200.9,2611.7000000000003,Web,HT-02,Cancun,No,13,1305.85
+BK-1438,Michael Lyons,2026-02-16,2026-02-27,Junior,2,173.6,1909.6,Direct,HT-02,Cancun,Yes,11,954.8
+BK-1439,Steven Jones,2026-01-20,2026-01-23,Junior,2,173.6,520.8,Travel Agency,HT-05,Punta Cana,Yes,3,260.4
+BK-1440,Catherine Hunter,2025-07-05,2025-07-06,Standard,3,129.5,129.5,Direct,HT-04,Los Angeles,No,1,43.17
+BK-1441,Madeline Allen,2025-09-06,2025-09-11,Junior,4,173.6,868.0,Direct,HT-04,Los Angeles,No,5,217.0
+BK-1442,Alexander Johnson,2025-10-30,2025-11-13,Master,2,200.9,2812.6,Travel Agency,HT-03,Dubai,Yes,14,1406.3
+BK-1443,Francisco Burnett,2025-07-05,2025-07-19,Junior,4,173.6,2430.4,Phone,HT-04,Los Angeles,Yes,14,607.6
+BK-1444,William Francis,2025-09-20,2025-09-30,Master,2,200.9,2009.0,Direct,HT-03,Dubai,Yes,10,1004.5
+BK-1445,Linda Rose,2025-07-28,2025-08-09,Standard,1,129.5,1554.0,Direct,HT-04,Los Angeles,No,12,1554.0
+BK-1446,Krista Sanchez,2025-08-08,2025-08-16,Standard,2,129.5,1036.0,Travel Agency,HT-05,Punta Cana,Yes,8,518.0
+BK-1447,Maria Mcdowell,2025-08-26,2025-09-06,Standard,4,129.5,1424.5,Web,HT-03,Dubai,Yes,11,356.12
+BK-1448,Jessica Chambers,2025-11-17,2025-11-26,Standard,4,129.5,1165.5,Phone,HT-01,Miami,Yes,9,291.38
+BK-1449,Robert Cook,2025-11-02,2025-11-15,Master,2,200.9,2611.7000000000003,Travel Agency,HT-01,Miami,No,13,1305.85
+BK-1450,Debra Park,2025-08-01,2025-08-07,Standard,1,129.5,777.0,Direct,HT-02,Cancun,No,6,777.0
+BK-1451,Emily Johnson,2025-10-21,2025-10-28,Standard,1,129.5,906.5,Web,HT-02,Cancun,No,7,906.5
+BK-1452,Jeffery Dennis,2025-06-30,2025-07-08,Master,4,200.9,1607.2,Travel Agency,HT-03,Dubai,Yes,8,401.8
+BK-1453,Stephanie Scott,2025-06-13,2025-06-21,Junior,2,173.6,1388.8,Direct,HT-01,Miami,Yes,8,694.4
+BK-1454,Christopher Cook,2025-08-07,2025-08-19,Master,4,200.9,2410.8,Phone,HT-03,Dubai,Yes,12,602.7
+BK-1455,Joseph Mora,2025-07-26,2025-08-07,Junior,4,173.6,2083.2,Phone,HT-02,Cancun,Yes,12,520.8
+BK-1456,Amber Compton,2026-03-15,2026-03-24,Master,3,200.9,1808.1,Web,HT-01,Miami,No,9,602.7
+BK-1457,Kimberly Ross,2025-10-13,2025-10-27,Standard,4,129.5,1813.0,Phone,HT-04,Los Angeles,No,14,453.25
+BK-1458,Sean Holland,2025-10-29,2025-11-08,Junior,3,173.6,1736.0,Phone,HT-03,Dubai,No,10,578.67
+BK-1459,Nicole Diaz,2025-04-30,2025-05-12,Junior,4,173.6,2083.2,Web,HT-04,Los Angeles,No,12,520.8
+BK-1460,Pamela Barnett,2025-12-13,2025-12-25,Standard,3,129.5,1554.0,Travel Agency,HT-05,Punta Cana,Yes,12,518.0
+BK-1461,Alice Boyer,2025-11-02,2025-11-13,Standard,4,129.5,1424.5,Direct,HT-05,Punta Cana,No,11,356.12
+BK-1462,Yvonne Roman,2025-08-31,2025-09-06,Master,3,200.9,1205.4,Travel Agency,HT-05,Punta Cana,Yes,6,401.8
+BK-1463,Michael Edwards,2026-02-08,2026-02-20,Standard,3,129.5,1554.0,Web,HT-04,Los Angeles,No,12,518.0
+BK-1464,Wesley Thompson,2025-04-01,2025-04-07,Master,1,200.9,1205.4,Travel Agency,HT-02,Cancun,Yes,6,1205.4
+BK-1465,Stacey Frazier,2025-03-19,2025-04-01,Standard,1,129.5,1683.5,Direct,HT-01,Miami,No,13,1683.5
+BK-1466,Martin Larson,2025-07-23,2025-07-29,Master,2,200.9,1205.4,Direct,HT-01,Miami,No,6,602.7
+BK-1467,Dustin Haley,2025-10-14,2025-10-23,Standard,3,129.5,1165.5,Direct,HT-05,Punta Cana,No,9,388.5
+BK-1468,Ralph Harris,2025-06-22,2025-06-26,Master,1,200.9,803.6,Travel Agency,HT-03,Dubai,No,4,803.6
+BK-1469,Katherine Campbell,2025-03-27,2025-04-09,Master,1,200.9,2611.7000000000003,Travel Agency,HT-04,Los Angeles,No,13,2611.7
+BK-1470,Ashley Allen,2026-01-15,2026-01-19,Master,4,200.9,803.6,Web,HT-01,Miami,Yes,4,200.9
+BK-1471,Donna Flores,2025-12-28,2026-01-08,Master,4,200.9,2209.9,Travel Agency,HT-04,Los Angeles,No,11,552.48
+BK-1472,James Collins,2025-06-05,2025-06-10,Junior,2,173.6,868.0,Web,HT-02,Cancun,No,5,434.0
+BK-1473,Adam Chen,2025-10-15,2025-10-20,Junior,4,173.6,868.0,Phone,HT-03,Dubai,No,5,217.0
+BK-1474,Daisy Smith,2025-12-28,2026-01-08,Master,3,200.9,2209.9,Web,HT-05,Punta Cana,No,11,736.63
+BK-1475,Diane Gregory,2025-09-19,2025-09-25,Master,4,200.9,1205.4,Phone,HT-04,Los Angeles,Yes,6,301.35
+BK-1476,Robert Romero,2026-01-15,2026-01-22,Standard,1,129.5,906.5,Phone,HT-01,Miami,No,7,906.5
+BK-1477,Omar Fowler II,2025-09-12,2025-09-16,Junior,4,173.6,694.4,Web,HT-04,Los Angeles,Yes,4,173.6
+BK-1478,John Meyer,2026-01-09,2026-01-20,Junior,1,173.6,1909.6,Phone,HT-02,Cancun,Yes,11,1909.6
+BK-1479,Michael Gentry,2026-01-31,2026-02-03,Junior,1,173.6,520.8,Phone,HT-03,Dubai,Yes,3,520.8
+BK-1480,Gregory Green,2025-06-07,2025-06-19,Standard,2,129.5,1554.0,Travel Agency,HT-04,Los Angeles,No,12,777.0
+BK-1481,Holly Rodriguez,2026-02-05,2026-02-12,Standard,3,129.5,906.5,Web,HT-05,Punta Cana,Yes,7,302.17
+BK-1482,Shannon Morgan,2025-07-26,2025-07-29,Standard,4,129.5,388.5,Web,HT-01,Miami,No,3,97.12
+BK-1483,Mallory Aguirre,2025-07-17,2025-07-25,Junior,2,173.6,1388.8,Direct,HT-04,Los Angeles,No,8,694.4
+BK-1484,Brandy White,2025-06-25,2025-07-07,Junior,3,173.6,2083.2,Phone,HT-04,Los Angeles,No,12,694.4
+BK-1485,Suzanne Thompson,2025-06-01,2025-06-05,Junior,2,173.6,694.4,Direct,HT-04,Los Angeles,No,4,347.2
+BK-1486,George Williams,2025-10-21,2025-10-27,Standard,1,129.5,777.0,Web,HT-01,Miami,No,6,777.0
+BK-1487,Michael Horn,2025-06-17,2025-06-21,Standard,3,129.5,518.0,Travel Agency,HT-03,Dubai,No,4,172.67
+BK-1488,Nancy Wright,2025-04-16,2025-04-17,Standard,4,129.5,129.5,Web,HT-01,Miami,No,1,32.38
+BK-1489,Roy Young,2025-10-21,2025-11-02,Standard,4,129.5,1554.0,Travel Agency,HT-03,Dubai,Yes,12,388.5
+BK-1490,Lauren Daniels,2025-10-11,2025-10-25,Master,2,200.9,2812.6,Web,HT-03,Dubai,Yes,14,1406.3
+BK-1491,Amy Hoffman,2025-09-21,2025-09-28,Junior,3,173.6,1215.2,Direct,HT-05,Punta Cana,No,7,405.07
+BK-1492,Matthew Maldonado,2025-12-03,2025-12-07,Master,4,200.9,803.6,Travel Agency,HT-02,Cancun,Yes,4,200.9
+BK-1493,Tracy Joseph,2025-03-22,2025-04-03,Junior,1,173.6,2083.2,Phone,HT-04,Los Angeles,No,12,2083.2
+BK-1494,Michelle Decker,2025-10-29,2025-11-06,Standard,4,129.5,1036.0,Travel Agency,HT-04,Los Angeles,Yes,8,259.0
+BK-1495,Brooke Morales,2025-05-13,2025-05-27,Standard,3,129.5,1813.0,Web,HT-05,Punta Cana,No,14,604.33
+BK-1496,Kevin Shelton,2025-06-02,2025-06-04,Standard,2,129.5,259.0,Travel Agency,HT-05,Punta Cana,Yes,2,129.5
+BK-1497,Adam Sutton,2025-06-01,2025-06-03,Master,3,200.9,401.8,Direct,HT-02,Cancun,Yes,2,133.93
+BK-1498,Melody Young,2025-06-12,2025-06-22,Junior,4,173.6,1736.0,Travel Agency,HT-01,Miami,Yes,10,434.0
+BK-1499,Jean Long,2025-10-26,2025-11-03,Master,4,200.9,1607.2,Direct,HT-02,Cancun,No,8,401.8
+BK-1500,Jesse Edwards,2025-12-29,2026-01-07,Standard,4,129.5,1165.5,Travel Agency,HT-05,Punta Cana,No,9,291.38
