@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: hotel
+    schema: public
+    tables:
+      - name: bookings_facts
+models:
+  - name: fct_bookings
+    columns:
+      - name: booking_iddb
+        tests:
+          - not_null
+
+      - name: total_price
+        tests:
+          - not_null
